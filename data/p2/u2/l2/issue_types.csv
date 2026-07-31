@@ -1,0 +1,5 @@
+issue_type_id,issue_type
+I1,Account query
+I2,Payment issue
+I3,Technical fault
+I4,Complaint

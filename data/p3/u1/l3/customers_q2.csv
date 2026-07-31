@@ -1,0 +1,13 @@
+customer_id,customer_name,segment
+CUST-2001,Ferris Supplies,Enterprise
+CUST-2002,Ashby Systems,Enterprise
+CUST-2003,Glenn Services,Enterprise
+CUST-2004,Ashby Services,SME
+CUST-2005,Ferris Systems,SME
+CUST-2006,Ashby Trading,SME
+CUST-2007,Lindon Systems,Public
+CUST-2008,Cabot Systems,Public
+CUST-2009,Drummond Systems,Public
+CUST-2010,Cabot Partners,Retail
+CUST-2011,Cabot Supplies,Retail
+CUST-2012,Ferris Trading,Retail

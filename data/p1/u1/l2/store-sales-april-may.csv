@@ -1,0 +1,1221 @@
+date,store,category,units_sold,revenue_gbp
+2026-04-01,Northgate,Womenswear,41,1471.33
+2026-04-01,Northgate,Menswear,34,1065.03
+2026-04-01,Northgate,Footwear,17,885.81
+2026-04-01,Northgate,Homeware,80,2004.23
+2026-04-01,Northgate,Accessories,30,453.54
+2026-04-01,Riverbank,Womenswear,27,973.51
+2026-04-01,Riverbank,Menswear,31,1023.28
+2026-04-01,Riverbank,Footwear,13,723.94
+2026-04-01,Riverbank,Homeware,51,1348.40
+2026-04-01,Riverbank,Accessories,30,464.50
+2026-04-01,Old Quarter,Womenswear,28,999.14
+2026-04-01,Old Quarter,Menswear,21,706.06
+2026-04-01,Old Quarter,Footwear,7,394.47
+2026-04-01,Old Quarter,Homeware,43,1237.06
+2026-04-01,Old Quarter,Accessories,22,297.61
+2026-04-01,Hillview,Womenswear,29,917.11
+2026-04-01,Hillview,Menswear,27,836.86
+2026-04-01,Hillview,Footwear,12,642.90
+2026-04-01,Hillview,Homeware,44,1257.77
+2026-04-01,Hillview,Accessories,29,444.99
+2026-04-02,Northgate,Womenswear,31,1017.51
+2026-04-02,Northgate,Menswear,17,508.17
+2026-04-02,Northgate,Footwear,21,994.34
+2026-04-02,Northgate,Homeware,60,1588.76
+2026-04-02,Northgate,Accessories,30,468.65
+2026-04-02,Riverbank,Womenswear,49,1502.76
+2026-04-02,Riverbank,Menswear,31,910.88
+2026-04-02,Riverbank,Footwear,14,726.86
+2026-04-02,Riverbank,Homeware,51,1341.62
+2026-04-02,Riverbank,Accessories,25,392.40
+2026-04-02,Old Quarter,Womenswear,23,796.62
+2026-04-02,Old Quarter,Menswear,22,746.76
+2026-04-02,Old Quarter,Footwear,8,428.84
+2026-04-02,Old Quarter,Homeware,31,869.32
+2026-04-02,Old Quarter,Accessories,22,314.57
+2026-04-02,Hillview,Womenswear,30,1016.36
+2026-04-02,Hillview,Menswear,25,747.26
+2026-04-02,Hillview,Footwear,12,643.71
+2026-04-02,Hillview,Homeware,40,1139.35
+2026-04-02,Hillview,Accessories,34,463.95
+2026-04-03,Northgate,Womenswear,32,1180.93
+2026-04-03,Northgate,Menswear,33,960.80
+2026-04-03,Northgate,Footwear,13,691.89
+2026-04-03,Northgate,Homeware,49,1392.82
+2026-04-03,Northgate,Accessories,28,448.91
+2026-04-03,Riverbank,Womenswear,33,1207.22
+2026-04-03,Riverbank,Menswear,22,665.62
+2026-04-03,Riverbank,Footwear,13,633.81
+2026-04-03,Riverbank,Homeware,42,1165.18
+2026-04-03,Riverbank,Accessories,31,458.46
+2026-04-03,Old Quarter,Womenswear,30,990.05
+2026-04-03,Old Quarter,Menswear,19,627.21
+2026-04-03,Old Quarter,Footwear,11,578.13
+2026-04-03,Old Quarter,Homeware,35,957.05
+2026-04-03,Old Quarter,Accessories,28,378.70
+2026-04-03,Hillview,Womenswear,33,1199.32
+2026-04-03,Hillview,Menswear,26,746.51
+2026-04-03,Hillview,Footwear,11,607.38
+2026-04-03,Hillview,Homeware,58,1427.25
+2026-04-03,Hillview,Accessories,25,376.49
+2026-04-04,Northgate,Womenswear,68,2162.39
+2026-04-04,Northgate,Menswear,49,1527.32
+2026-04-04,Northgate,Footwear,22,1024.23
+2026-04-04,Northgate,Homeware,63,1867.22
+2026-04-04,Northgate,Accessories,51,702.94
+2026-04-04,Riverbank,Womenswear,52,1649.66
+2026-04-04,Riverbank,Menswear,39,1229.22
+2026-04-04,Riverbank,Footwear,17,815.67
+2026-04-04,Riverbank,Homeware,77,1956.76
+2026-04-04,Riverbank,Accessories,42,650.40
+2026-04-04,Old Quarter,Womenswear,42,1560.30
+2026-04-04,Old Quarter,Menswear,28,933.59
+2026-04-04,Old Quarter,Footwear,14,793.38
+2026-04-04,Old Quarter,Homeware,52,1545.42
+2026-04-04,Old Quarter,Accessories,38,550.50
+2026-04-04,Hillview,Womenswear,53,1658.70
+2026-04-04,Hillview,Menswear,31,877.08
+2026-04-04,Hillview,Footwear,21,1088.91
+2026-04-04,Hillview,Homeware,56,1538.34
+2026-04-04,Hillview,Accessories,39,563.17
+2026-04-05,Northgate,Womenswear,51,1761.04
+2026-04-05,Northgate,Menswear,43,1260.53
+2026-04-05,Northgate,Footwear,19,957.93
+2026-04-05,Northgate,Homeware,88,2543.89
+2026-04-05,Northgate,Accessories,49,643.41
+2026-04-05,Riverbank,Womenswear,50,1650.93
+2026-04-05,Riverbank,Menswear,36,1143.73
+2026-04-05,Riverbank,Footwear,22,1160.39
+2026-04-05,Riverbank,Homeware,68,1984.04
+2026-04-05,Riverbank,Accessories,26,410.83
+2026-04-05,Old Quarter,Womenswear,50,1632.82
+2026-04-05,Old Quarter,Menswear,41,1160.27
+2026-04-05,Old Quarter,Footwear,18,974.75
+2026-04-05,Old Quarter,Homeware,42,1216.77
+2026-04-05,Old Quarter,Accessories,27,419.17
+2026-04-05,Hillview,Womenswear,40,1305.88
+2026-04-05,Hillview,Menswear,34,1123.52
+2026-04-05,Hillview,Footwear,15,825.24
+2026-04-05,Hillview,Homeware,53,1343.76
+2026-04-05,Hillview,Accessories,33,463.57
+2026-04-06,Northgate,Womenswear,33,1048.59
+2026-04-06,Northgate,Menswear,35,1101.53
+2026-04-06,Northgate,Footwear,16,806.26
+2026-04-06,Northgate,Homeware,63,1750.60
+2026-04-06,Northgate,Accessories,39,536.40
+2026-04-06,Riverbank,Womenswear,37,1225.29
+2026-04-06,Riverbank,Menswear,28,894.24
+2026-04-06,Riverbank,Footwear,13,696.26
+2026-04-06,Riverbank,Homeware,50,1404.92
+2026-04-06,Riverbank,Accessories,30,431.81
+2026-04-06,Old Quarter,Womenswear,24,828.21
+2026-04-06,Old Quarter,Menswear,22,673.67
+2026-04-06,Old Quarter,Footwear,10,486.42
+2026-04-06,Old Quarter,Homeware,34,902.77
+2026-04-06,Old Quarter,Accessories,26,371.26
+2026-04-06,Hillview,Womenswear,25,863.26
+2026-04-06,Hillview,Menswear,32,932.95
+2026-04-06,Hillview,Footwear,13,661.29
+2026-04-06,Hillview,Homeware,35,985.55
+2026-04-06,Hillview,Accessories,25,387.82
+2026-04-07,Northgate,Womenswear,35,1174.97
+2026-04-07,Northgate,Menswear,28,922.68
+2026-04-07,Northgate,Footwear,7,381.72
+2026-04-07,Northgate,Homeware,47,1270.63
+2026-04-07,Northgate,Accessories,31,443.37
+2026-04-07,Riverbank,Womenswear,29,925.49
+2026-04-07,Riverbank,Menswear,28,910.59
+2026-04-07,Riverbank,Footwear,14,762.79
+2026-04-07,Riverbank,Homeware,60,1752.91
+2026-04-07,Riverbank,Accessories,24,354.45
+2026-04-07,Old Quarter,Womenswear,29,987.02
+2026-04-07,Old Quarter,Menswear,20,573.85
+2026-04-07,Old Quarter,Footwear,16,761.87
+2026-04-07,Old Quarter,Homeware,50,1246.19
+2026-04-07,Old Quarter,Accessories,25,337.20
+2026-04-07,Hillview,Womenswear,35,1238.78
+2026-04-07,Hillview,Menswear,24,723.03
+2026-04-07,Hillview,Footwear,15,754.30
+2026-04-07,Hillview,Homeware,55,1444.05
+2026-04-07,Hillview,Accessories,29,407.43
+2026-04-08,Northgate,Womenswear,39,1296.54
+2026-04-08,Northgate,Menswear,33,972.21
+2026-04-08,Northgate,Footwear,9,490.91
+2026-04-08,Northgate,Homeware,55,1360.47
+2026-04-08,Northgate,Accessories,28,431.39
+2026-04-08,Riverbank,Womenswear,36,1145.13
+2026-04-08,Riverbank,Menswear,29,976.01
+2026-04-08,Riverbank,Footwear,12,640.65
+2026-04-08,Riverbank,Homeware,44,1171.43
+2026-04-08,Riverbank,Accessories,29,444.39
+2026-04-08,Old Quarter,Womenswear,30,940.08
+2026-04-08,Old Quarter,Menswear,26,777.32
+2026-04-08,Old Quarter,Footwear,12,664.34
+2026-04-08,Old Quarter,Homeware,38,1048.60
+2026-04-08,Old Quarter,Accessories,34,497.01
+2026-04-08,Hillview,Womenswear,39,1218.30
+2026-04-08,Hillview,Menswear,20,654.89
+2026-04-08,Hillview,Footwear,19,884.77
+2026-04-08,Hillview,Homeware,43,1154.56
+2026-04-08,Hillview,Accessories,32,476.19
+2026-04-09,Northgate,Womenswear,52,1696.53
+2026-04-09,Northgate,Menswear,32,980.15
+2026-04-09,Northgate,Footwear,15,801.55
+2026-04-09,Northgate,Homeware,53,1467.17
+2026-04-09,Northgate,Accessories,24,350.96
+2026-04-09,Riverbank,Womenswear,44,1401.90
+2026-04-09,Riverbank,Menswear,26,816.11
+2026-04-09,Riverbank,Footwear,13,663.67
+2026-04-09,Riverbank,Homeware,39,1126.23
+2026-04-09,Riverbank,Accessories,20,290.90
+2026-04-09,Old Quarter,Womenswear,21,786.10
+2026-04-09,Old Quarter,Menswear,24,736.21
+2026-04-09,Old Quarter,Footwear,12,641.92
+2026-04-09,Old Quarter,Homeware,31,908.11
+2026-04-09,Old Quarter,Accessories,28,410.41
+2026-04-09,Hillview,Womenswear,30,1028.05
+2026-04-09,Hillview,Menswear,28,908.87
+2026-04-09,Hillview,Footwear,17,815.51
+2026-04-09,Hillview,Homeware,34,887.45
+2026-04-09,Hillview,Accessories,24,361.68
+2026-04-10,Northgate,Womenswear,38,1397.53
+2026-04-10,Northgate,Menswear,32,949.98
+2026-04-10,Northgate,Footwear,18,901.02
+2026-04-10,Northgate,Homeware,55,1534.35
+2026-04-10,Northgate,Accessories,23,361.81
+2026-04-10,Riverbank,Womenswear,35,1242.71
+2026-04-10,Riverbank,Menswear,28,813.94
+2026-04-10,Riverbank,Footwear,14,739.71
+2026-04-10,Riverbank,Homeware,55,1344.44
+2026-04-10,Riverbank,Accessories,38,505.27
+2026-04-10,Old Quarter,Womenswear,33,1056.28
+2026-04-10,Old Quarter,Menswear,16,518.17
+2026-04-10,Old Quarter,Footwear,13,656.99
+2026-04-10,Old Quarter,Homeware,35,965.57
+2026-04-10,Old Quarter,Accessories,25,376.01
+2026-04-10,Hillview,Womenswear,38,1378.31
+2026-04-10,Hillview,Menswear,28,812.75
+2026-04-10,Hillview,Footwear,13,686.45
+2026-04-10,Hillview,Homeware,44,1157.33
+2026-04-10,Hillview,Accessories,32,422.57
+2026-04-11,Northgate,Womenswear,50,1696.82
+2026-04-11,Northgate,Menswear,47,1476.61
+2026-04-11,Northgate,Footwear,22,1222.97
+2026-04-11,Northgate,Homeware,78,2216.26
+2026-04-11,Northgate,Accessories,41,588.18
+2026-04-11,Riverbank,Womenswear,50,1649.50
+2026-04-11,Riverbank,Menswear,29,856.81
+2026-04-11,Riverbank,Footwear,24,1329.50
+2026-04-11,Riverbank,Homeware,62,1606.07
+2026-04-11,Riverbank,Accessories,52,690.91
+2026-04-11,Old Quarter,Womenswear,40,1288.03
+2026-04-11,Old Quarter,Menswear,40,1314.11
+2026-04-11,Old Quarter,Footwear,17,911.80
+2026-04-11,Old Quarter,Homeware,65,1663.00
+2026-04-11,Old Quarter,Accessories,32,416.65
+2026-04-11,Hillview,Womenswear,65,2068.13
+2026-04-11,Hillview,Menswear,38,1132.65
+2026-04-11,Hillview,Footwear,17,921.82
+2026-04-11,Hillview,Homeware,50,1247.84
+2026-04-11,Hillview,Accessories,36,558.74
+2026-04-12,Northgate,Womenswear,48,1592.08
+2026-04-12,Northgate,Menswear,51,1655.32
+2026-04-12,Northgate,Footwear,28,1392.61
+2026-04-12,Northgate,Homeware,85,2374.78
+2026-04-12,Northgate,Accessories,51,728.27
+2026-04-12,Riverbank,Womenswear,46,1666.15
+2026-04-12,Riverbank,Menswear,45,1323.51
+2026-04-12,Riverbank,Footwear,15,828.91
+2026-04-12,Riverbank,Homeware,50,1460.64
+2026-04-12,Riverbank,Accessories,36,551.21
+2026-04-12,Old Quarter,Womenswear,44,1560.05
+2026-04-12,Old Quarter,Menswear,37,1181.65
+2026-04-12,Old Quarter,Footwear,19,960.86
+2026-04-12,Old Quarter,Homeware,65,1861.96
+2026-04-12,Old Quarter,Accessories,29,395.35
+2026-04-12,Hillview,Womenswear,52,1617.29
+2026-04-12,Hillview,Menswear,28,792.26
+2026-04-12,Hillview,Footwear,22,1170.36
+2026-04-12,Hillview,Homeware,80,2130.41
+2026-04-12,Hillview,Accessories,39,513.52
+2026-04-13,Northgate,Womenswear,45,1481.75
+2026-04-13,Northgate,Menswear,35,1073.64
+2026-04-13,Northgate,Footwear,19,1046.67
+2026-04-13,Northgate,Homeware,49,1415.27
+2026-04-13,Northgate,Accessories,36,484.43
+2026-04-13,Riverbank,Womenswear,28,907.92
+2026-04-13,Riverbank,Menswear,31,1055.40
+2026-04-13,Riverbank,Footwear,18,952.35
+2026-04-13,Riverbank,Homeware,34,967.15
+2026-04-13,Riverbank,Accessories,23,322.02
+2026-04-13,Old Quarter,Womenswear,28,1055.64
+2026-04-13,Old Quarter,Menswear,29,835.47
+2026-04-13,Old Quarter,Footwear,10,512.41
+2026-04-13,Old Quarter,Homeware,49,1216.79
+2026-04-13,Old Quarter,Accessories,32,459.44
+2026-04-13,Hillview,Womenswear,31,1018.50
+2026-04-13,Hillview,Menswear,23,770.00
+2026-04-13,Hillview,Footwear,13,616.98
+2026-04-13,Hillview,Homeware,32,916.00
+2026-04-13,Hillview,Accessories,23,364.08
+2026-04-14,Northgate,Womenswear,39,1234.10
+2026-04-14,Northgate,Menswear,43,1296.25
+2026-04-14,Northgate,Footwear,14,701.29
+2026-04-14,Northgate,Homeware,53,1357.84
+2026-04-14,Northgate,Accessories,32,500.98
+2026-04-14,Riverbank,Womenswear,36,1197.57
+2026-04-14,Riverbank,Menswear,22,736.37
+2026-04-14,Riverbank,Footwear,10,502.22
+2026-04-14,Riverbank,Homeware,42,1165.29
+2026-04-14,Riverbank,Accessories,31,416.50
+2026-04-14,Old Quarter,Womenswear,27,997.91
+2026-04-14,Old Quarter,Menswear,27,860.23
+2026-04-14,Old Quarter,Footwear,12,581.94
+2026-04-14,Old Quarter,Homeware,42,1190.66
+2026-04-14,Old Quarter,Accessories,24,343.83
+2026-04-14,Hillview,Womenswear,26,855.22
+2026-04-14,Hillview,Menswear,24,746.34
+2026-04-14,Hillview,Footwear,16,862.82
+2026-04-14,Hillview,Homeware,43,1280.21
+2026-04-14,Hillview,Accessories,23,324.82
+2026-04-15,Northgate,Womenswear,45,1394.97
+2026-04-15,Northgate,Menswear,27,792.42
+2026-04-15,Northgate,Footwear,12,645.23
+2026-04-15,Northgate,Homeware,58,1599.35
+2026-04-15,Northgate,Accessories,34,493.43
+2026-04-15,Riverbank,Womenswear,44,1442.28
+2026-04-15,Riverbank,Menswear,29,848.35
+2026-04-15,Riverbank,Footwear,11,565.83
+2026-04-15,Riverbank,Homeware,57,1393.07
+2026-04-15,Riverbank,Accessories,24,344.31
+2026-04-15,Old Quarter,Womenswear,16,549.77
+2026-04-15,Old Quarter,Menswear,25,776.71
+2026-04-15,Old Quarter,Footwear,12,606.13
+2026-04-15,Old Quarter,Homeware,46,1215.68
+2026-04-15,Old Quarter,Accessories,15,228.89
+2026-04-15,Hillview,Womenswear,39,1190.22
+2026-04-15,Hillview,Menswear,25,724.10
+2026-04-15,Hillview,Footwear,10,544.36
+2026-04-15,Hillview,Homeware,52,1311.78
+2026-04-15,Hillview,Accessories,17,253.63
+2026-04-16,Northgate,Womenswear,44,1478.49
+2026-04-16,Northgate,Menswear,32,968.16
+2026-04-16,Northgate,Footwear,16,770.15
+2026-04-16,Northgate,Homeware,73,2052.42
+2026-04-16,Northgate,Accessories,35,483.80
+2026-04-16,Riverbank,Womenswear,38,1282.42
+2026-04-16,Riverbank,Menswear,22,633.20
+2026-04-16,Riverbank,Footwear,12,655.21
+2026-04-16,Riverbank,Homeware,55,1361.69
+2026-04-16,Riverbank,Accessories,36,507.12
+2026-04-16,Old Quarter,Womenswear,27,890.25
+2026-04-16,Old Quarter,Menswear,21,704.77
+2026-04-16,Old Quarter,Footwear,13,685.44
+2026-04-16,Old Quarter,Homeware,43,1059.94
+2026-04-16,Old Quarter,Accessories,23,345.43
+2026-04-16,Hillview,Womenswear,24,841.03
+2026-04-16,Hillview,Menswear,22,695.16
+2026-04-16,Hillview,Footwear,15,793.96
+2026-04-16,Hillview,Homeware,30,864.68
+2026-04-16,Hillview,Accessories,26,378.93
+2026-04-17,Northgate,Womenswear,45,1509.85
+2026-04-17,Northgate,Menswear,35,1085.82
+2026-04-17,Northgate,Footwear,18,886.97
+2026-04-17,Northgate,Homeware,60,1601.42
+2026-04-17,Northgate,Accessories,39,581.72
+2026-04-17,Riverbank,Womenswear,38,1223.16
+2026-04-17,Riverbank,Menswear,21,618.76
+2026-04-17,Riverbank,Footwear,16,792.71
+2026-04-17,Riverbank,Homeware,62,1605.61
+2026-04-17,Riverbank,Accessories,35,483.93
+2026-04-17,Old Quarter,Womenswear,24,842.62
+2026-04-17,Old Quarter,Menswear,22,751.17
+2026-04-17,Old Quarter,Footwear,13,685.54
+2026-04-17,Old Quarter,Homeware,38,923.87
+2026-04-17,Old Quarter,Accessories,21,310.48
+2026-04-17,Hillview,Womenswear,38,1228.46
+2026-04-17,Hillview,Menswear,31,946.67
+2026-04-17,Hillview,Footwear,14,730.89
+2026-04-17,Hillview,Homeware,38,936.59
+2026-04-17,Hillview,Accessories,22,349.92
+2026-04-18,Northgate,Womenswear,60,1954.37
+2026-04-18,Northgate,Menswear,54,1796.94
+2026-04-18,Northgate,Footwear,26,1451.68
+2026-04-18,Northgate,Homeware,70,1930.27
+2026-04-18,Northgate,Accessories,34,538.13
+2026-04-18,Riverbank,Womenswear,55,1974.10
+2026-04-18,Riverbank,Menswear,45,1487.80
+2026-04-18,Riverbank,Footwear,23,1268.73
+2026-04-18,Riverbank,Homeware,54,1559.30
+2026-04-18,Riverbank,Accessories,45,596.21
+2026-04-18,Old Quarter,Womenswear,44,1417.12
+2026-04-18,Old Quarter,Menswear,30,883.55
+2026-04-18,Old Quarter,Footwear,19,920.73
+2026-04-18,Old Quarter,Homeware,52,1383.03
+2026-04-18,Old Quarter,Accessories,30,431.03
+2026-04-18,Hillview,Womenswear,45,1605.94
+2026-04-18,Hillview,Menswear,37,1118.77
+2026-04-18,Hillview,Footwear,19,994.72
+2026-04-18,Hillview,Homeware,87,2127.59
+2026-04-18,Hillview,Accessories,34,499.91
+2026-04-19,Northgate,Womenswear,48,1519.84
+2026-04-19,Northgate,Menswear,48,1509.77
+2026-04-19,Northgate,Footwear,20,1025.38
+2026-04-19,Northgate,Homeware,77,2038.88
+2026-04-19,Northgate,Accessories,35,517.26
+2026-04-19,Riverbank,Womenswear,42,1565.27
+2026-04-19,Riverbank,Menswear,30,865.02
+2026-04-19,Riverbank,Footwear,20,1065.54
+2026-04-19,Riverbank,Homeware,49,1381.63
+2026-04-19,Riverbank,Accessories,46,686.47
+2026-04-19,Old Quarter,Womenswear,28,1024.68
+2026-04-19,Old Quarter,Menswear,39,1212.20
+2026-04-19,Old Quarter,Footwear,18,934.78
+2026-04-19,Old Quarter,Homeware,45,1102.21
+2026-04-19,Old Quarter,Accessories,37,588.26
+2026-04-19,Hillview,Womenswear,40,1449.21
+2026-04-19,Hillview,Menswear,30,1029.35
+2026-04-19,Hillview,Footwear,14,732.12
+2026-04-19,Hillview,Homeware,57,1482.77
+2026-04-19,Hillview,Accessories,42,598.18
+2026-04-20,Northgate,Womenswear,31,1129.22
+2026-04-20,Northgate,Menswear,16,540.49
+2026-04-20,Northgate,Footwear,14,728.15
+2026-04-20,Northgate,Homeware,77,1882.84
+2026-04-20,Northgate,Accessories,29,441.66
+2026-04-20,Riverbank,Womenswear,35,1261.97
+2026-04-20,Riverbank,Menswear,19,630.19
+2026-04-20,Riverbank,Footwear,15,754.03
+2026-04-20,Riverbank,Homeware,30,824.38
+2026-04-20,Riverbank,Accessories,32,462.78
+2026-04-20,Old Quarter,Womenswear,30,936.04
+2026-04-20,Old Quarter,Menswear,21,667.08
+2026-04-20,Old Quarter,Footwear,15,789.21
+2026-04-20,Old Quarter,Homeware,45,1201.08
+2026-04-20,Old Quarter,Accessories,25,395.88
+2026-04-20,Hillview,Womenswear,30,1077.38
+2026-04-20,Hillview,Menswear,26,812.58
+2026-04-20,Hillview,Footwear,11,571.53
+2026-04-20,Hillview,Homeware,42,1188.24
+2026-04-20,Hillview,Accessories,28,364.21
+2026-04-21,Northgate,Womenswear,47,1656.54
+2026-04-21,Northgate,Menswear,44,1377.67
+2026-04-21,Northgate,Footwear,14,674.66
+2026-04-21,Northgate,Homeware,50,1493.15
+2026-04-21,Northgate,Accessories,32,476.46
+2026-04-21,Riverbank,Womenswear,47,1459.78
+2026-04-21,Riverbank,Menswear,22,732.42
+2026-04-21,Riverbank,Footwear,14,684.19
+2026-04-21,Riverbank,Homeware,49,1301.74
+2026-04-21,Riverbank,Accessories,28,375.12
+2026-04-21,Old Quarter,Womenswear,26,925.08
+2026-04-21,Old Quarter,Menswear,23,734.86
+2026-04-21,Old Quarter,Footwear,15,713.98
+2026-04-21,Old Quarter,Homeware,37,976.99
+2026-04-21,Old Quarter,Accessories,23,335.42
+2026-04-21,Hillview,Womenswear,25,884.00
+2026-04-21,Hillview,Menswear,17,559.82
+2026-04-21,Hillview,Footwear,9,467.50
+2026-04-21,Hillview,Homeware,34,982.19
+2026-04-21,Hillview,Accessories,22,356.66
+2026-04-22,Northgate,Womenswear,39,1313.36
+2026-04-22,Northgate,Menswear,27,880.85
+2026-04-22,Northgate,Footwear,22,1011.75
+2026-04-22,Northgate,Homeware,37,1028.91
+2026-04-22,Northgate,Accessories,21,339.61
+2026-04-22,Riverbank,Womenswear,45,1477.16
+2026-04-22,Riverbank,Menswear,21,711.73
+2026-04-22,Riverbank,Footwear,12,633.38
+2026-04-22,Riverbank,Homeware,35,1015.90
+2026-04-22,Riverbank,Accessories,25,346.12
+2026-04-22,Old Quarter,Womenswear,23,789.02
+2026-04-22,Old Quarter,Menswear,29,824.22
+2026-04-22,Old Quarter,Footwear,10,506.00
+2026-04-22,Old Quarter,Homeware,38,1088.21
+2026-04-22,Old Quarter,Accessories,24,363.31
+2026-04-22,Hillview,Womenswear,36,1142.85
+2026-04-22,Hillview,Menswear,26,781.72
+2026-04-22,Hillview,Footwear,15,711.85
+2026-04-22,Hillview,Homeware,35,998.51
+2026-04-22,Hillview,Accessories,27,366.36
+2026-04-23,Northgate,Womenswear,34,1137.11
+2026-04-23,Northgate,Menswear,25,784.11
+2026-04-23,Northgate,Footwear,21,1013.52
+2026-04-23,Northgate,Homeware,55,1392.34
+2026-04-23,Northgate,Accessories,34,520.04
+2026-04-23,Riverbank,Womenswear,29,953.60
+2026-04-23,Riverbank,Menswear,22,678.88
+2026-04-23,Riverbank,Footwear,13,672.51
+2026-04-23,Riverbank,Homeware,63,1620.06
+2026-04-23,Riverbank,Accessories,34,468.17
+2026-04-23,Old Quarter,Womenswear,28,1002.53
+2026-04-23,Old Quarter,Menswear,19,615.95
+2026-04-23,Old Quarter,Footwear,14,679.18
+2026-04-23,Old Quarter,Homeware,42,1210.81
+2026-04-23,Old Quarter,Accessories,20,295.09
+2026-04-23,Hillview,Womenswear,40,1414.38
+2026-04-23,Hillview,Menswear,26,896.45
+2026-04-23,Hillview,Footwear,15,703.47
+2026-04-23,Hillview,Homeware,55,1425.02
+2026-04-23,Hillview,Accessories,23,354.62
+2026-04-24,Northgate,Womenswear,31,1075.97
+2026-04-24,Northgate,Menswear,31,960.59
+2026-04-24,Northgate,Footwear,18,855.12
+2026-04-24,Northgate,Homeware,66,1909.59
+2026-04-24,Northgate,Accessories,32,426.19
+2026-04-24,Riverbank,Womenswear,34,1083.03
+2026-04-24,Riverbank,Menswear,29,952.21
+2026-04-24,Riverbank,Footwear,13,678.06
+2026-04-24,Riverbank,Homeware,49,1361.52
+2026-04-24,Riverbank,Accessories,24,342.94
+2026-04-24,Old Quarter,Womenswear,25,797.00
+2026-04-24,Old Quarter,Menswear,22,644.42
+2026-04-24,Old Quarter,Footwear,14,646.61
+2026-04-24,Old Quarter,Homeware,55,1350.53
+2026-04-24,Old Quarter,Accessories,24,314.05
+2026-04-24,Hillview,Womenswear,24,868.12
+2026-04-24,Hillview,Menswear,17,568.03
+2026-04-24,Hillview,Footwear,12,599.06
+2026-04-24,Hillview,Homeware,46,1220.26
+2026-04-24,Hillview,Accessories,32,446.12
+2026-04-25,Northgate,Womenswear,56,2081.61
+2026-04-25,Northgate,Menswear,38,1297.41
+2026-04-25,Northgate,Footwear,22,1171.67
+2026-04-25,Northgate,Homeware,87,2323.23
+2026-04-25,Northgate,Accessories,50,714.06
+2026-04-25,Riverbank,Womenswear,52,1813.77
+2026-04-25,Riverbank,Menswear,46,1295.40
+2026-04-25,Riverbank,Footwear,17,874.06
+2026-04-25,Riverbank,Homeware,61,1670.10
+2026-04-25,Riverbank,Accessories,37,489.48
+2026-04-25,Old Quarter,Womenswear,37,1328.39
+2026-04-25,Old Quarter,Menswear,25,705.03
+2026-04-25,Old Quarter,Footwear,20,965.28
+2026-04-25,Old Quarter,Homeware,58,1618.53
+2026-04-25,Old Quarter,Accessories,26,347.11
+2026-04-25,Hillview,Womenswear,32,1065.70
+2026-04-25,Hillview,Menswear,33,1004.09
+2026-04-25,Hillview,Footwear,17,841.23
+2026-04-25,Hillview,Homeware,69,1765.34
+2026-04-25,Hillview,Accessories,39,537.99
+2026-04-26,Northgate,Womenswear,38,1403.52
+2026-04-26,Northgate,Menswear,52,1598.29
+2026-04-26,Northgate,Footwear,27,1319.96
+2026-04-26,Northgate,Homeware,88,2143.10
+2026-04-26,Northgate,Accessories,55,746.01
+2026-04-26,Riverbank,Womenswear,48,1758.06
+2026-04-26,Riverbank,Menswear,39,1187.58
+2026-04-26,Riverbank,Footwear,20,1082.94
+2026-04-26,Riverbank,Homeware,61,1779.48
+2026-04-26,Riverbank,Accessories,41,648.17
+2026-04-26,Old Quarter,Womenswear,40,1304.52
+2026-04-26,Old Quarter,Menswear,32,1005.39
+2026-04-26,Old Quarter,Footwear,13,656.72
+2026-04-26,Old Quarter,Homeware,69,1726.62
+2026-04-26,Old Quarter,Accessories,38,538.97
+2026-04-26,Hillview,Womenswear,51,1875.03
+2026-04-26,Hillview,Menswear,37,1188.04
+2026-04-26,Hillview,Footwear,19,957.11
+2026-04-26,Hillview,Homeware,59,1723.24
+2026-04-26,Hillview,Accessories,32,490.22
+2026-04-27,Northgate,Womenswear,43,1313.04
+2026-04-27,Northgate,Menswear,30,987.24
+2026-04-27,Northgate,Footwear,12,613.77
+2026-04-27,Northgate,Homeware,49,1391.93
+2026-04-27,Northgate,Accessories,35,452.73
+2026-04-27,Riverbank,Womenswear,38,1206.56
+2026-04-27,Riverbank,Menswear,16,497.95
+2026-04-27,Riverbank,Footwear,14,716.39
+2026-04-27,Riverbank,Homeware,45,1116.88
+2026-04-27,Riverbank,Accessories,25,397.48
+2026-04-27,Old Quarter,Womenswear,28,865.07
+2026-04-27,Old Quarter,Menswear,17,522.02
+2026-04-27,Old Quarter,Footwear,15,683.37
+2026-04-27,Old Quarter,Homeware,38,1005.07
+2026-04-27,Old Quarter,Accessories,20,286.27
+2026-04-27,Hillview,Womenswear,39,1223.43
+2026-04-27,Hillview,Menswear,21,676.49
+2026-04-27,Hillview,Footwear,15,804.77
+2026-04-27,Hillview,Homeware,35,959.19
+2026-04-27,Hillview,Accessories,29,425.59
+2026-04-28,Northgate,Womenswear,43,1450.81
+2026-04-28,Northgate,Menswear,43,1210.59
+2026-04-28,Northgate,Footwear,18,850.97
+2026-04-28,Northgate,Homeware,50,1451.32
+2026-04-28,Northgate,Accessories,29,403.33
+2026-04-28,Riverbank,Womenswear,34,1170.92
+2026-04-28,Riverbank,Menswear,29,797.55
+2026-04-28,Riverbank,Footwear,16,831.23
+2026-04-28,Riverbank,Homeware,54,1572.89
+2026-04-28,Riverbank,Accessories,30,436.53
+2026-04-28,Old Quarter,Womenswear,33,1097.31
+2026-04-28,Old Quarter,Menswear,22,728.54
+2026-04-28,Old Quarter,Footwear,11,540.52
+2026-04-28,Old Quarter,Homeware,36,963.60
+2026-04-28,Old Quarter,Accessories,15,220.29
+2026-04-28,Hillview,Womenswear,34,1230.83
+2026-04-28,Hillview,Menswear,26,824.90
+2026-04-28,Hillview,Footwear,11,575.77
+2026-04-28,Hillview,Homeware,41,1163.07
+2026-04-28,Hillview,Accessories,35,492.36
+2026-04-29,Northgate,Womenswear,48,1542.36
+2026-04-29,Northgate,Menswear,30,898.38
+2026-04-29,Northgate,Footwear,17,919.14
+2026-04-29,Northgate,Homeware,36,891.99
+2026-04-29,Northgate,Accessories,30,452.00
+2026-04-29,Riverbank,Womenswear,28,988.98
+2026-04-29,Riverbank,Menswear,23,715.47
+2026-04-29,Riverbank,Footwear,15,787.03
+2026-04-29,Riverbank,Homeware,57,1400.34
+2026-04-29,Riverbank,Accessories,30,450.49
+2026-04-29,Old Quarter,Womenswear,28,987.87
+2026-04-29,Old Quarter,Menswear,23,708.53
+2026-04-29,Old Quarter,Footwear,14,694.72
+2026-04-29,Old Quarter,Homeware,37,1019.43
+2026-04-29,Old Quarter,Accessories,21,317.72
+2026-04-29,Hillview,Womenswear,27,868.00
+2026-04-29,Hillview,Menswear,17,583.10
+2026-04-29,Hillview,Footwear,10,547.10
+2026-04-29,Hillview,Homeware,49,1283.12
+2026-04-29,Hillview,Accessories,22,343.64
+2026-04-30,Northgate,Womenswear,36,1248.37
+2026-04-30,Northgate,Menswear,35,1010.51
+2026-04-30,Northgate,Footwear,12,680.25
+2026-04-30,Northgate,Homeware,65,1709.09
+2026-04-30,Northgate,Accessories,25,401.08
+2026-04-30,Riverbank,Womenswear,21,743.75
+2026-04-30,Riverbank,Menswear,29,830.21
+2026-04-30,Riverbank,Footwear,16,768.32
+2026-04-30,Riverbank,Homeware,46,1178.26
+2026-04-30,Riverbank,Accessories,29,418.49
+2026-04-30,Old Quarter,Womenswear,26,929.94
+2026-04-30,Old Quarter,Menswear,21,635.60
+2026-04-30,Old Quarter,Footwear,13,654.38
+2026-04-30,Old Quarter,Homeware,33,965.64
+2026-04-30,Old Quarter,Accessories,27,349.57
+2026-04-30,Hillview,Womenswear,25,848.09
+2026-04-30,Hillview,Menswear,26,726.36
+2026-04-30,Hillview,Footwear,10,552.84
+2026-04-30,Hillview,Homeware,38,957.58
+2026-04-30,Hillview,Accessories,19,298.51
+2026-05-01,Northgate,Womenswear,31,1076.57
+2026-05-01,Northgate,Menswear,29,907.88
+2026-05-01,Northgate,Footwear,16,899.15
+2026-05-01,Northgate,Homeware,37,1048.42
+2026-05-01,Northgate,Accessories,36,483.72
+2026-05-01,Riverbank,Womenswear,26,888.02
+2026-05-01,Riverbank,Menswear,28,828.25
+2026-05-01,Riverbank,Footwear,14,762.36
+2026-05-01,Riverbank,Homeware,23,600.63
+2026-05-01,Riverbank,Accessories,30,419.98
+2026-05-01,Old Quarter,Womenswear,24,873.64
+2026-05-01,Old Quarter,Menswear,23,659.81
+2026-05-01,Old Quarter,Footwear,13,708.66
+2026-05-01,Old Quarter,Homeware,39,1082.30
+2026-05-01,Old Quarter,Accessories,25,327.51
+2026-05-01,Hillview,Womenswear,28,990.77
+2026-05-01,Hillview,Menswear,21,674.97
+2026-05-01,Hillview,Footwear,11,579.13
+2026-05-01,Hillview,Homeware,31,832.99
+2026-05-01,Hillview,Accessories,21,299.73
+2026-05-02,Northgate,Womenswear,56,1980.78
+2026-05-02,Northgate,Menswear,43,1410.65
+2026-05-02,Northgate,Footwear,19,1058.20
+2026-05-02,Northgate,Homeware,58,1566.30
+2026-05-02,Northgate,Accessories,48,695.63
+2026-05-02,Riverbank,Womenswear,46,1630.48
+2026-05-02,Riverbank,Menswear,34,985.42
+2026-05-02,Riverbank,Footwear,15,778.59
+2026-05-02,Riverbank,Homeware,50,1463.19
+2026-05-02,Riverbank,Accessories,47,621.86
+2026-05-02,Old Quarter,Womenswear,39,1380.37
+2026-05-02,Old Quarter,Menswear,28,871.71
+2026-05-02,Old Quarter,Footwear,15,759.84
+2026-05-02,Old Quarter,Homeware,37,1030.95
+2026-05-02,Old Quarter,Accessories,28,395.54
+2026-05-02,Hillview,Womenswear,33,1199.75
+2026-05-02,Hillview,Menswear,37,1259.80
+2026-05-02,Hillview,Footwear,13,690.35
+2026-05-02,Hillview,Homeware,49,1222.84
+2026-05-02,Hillview,Accessories,32,475.16
+2026-05-03,Northgate,Womenswear,49,1764.30
+2026-05-03,Northgate,Menswear,45,1450.95
+2026-05-03,Northgate,Footwear,19,949.49
+2026-05-03,Northgate,Homeware,57,1561.17
+2026-05-03,Northgate,Accessories,38,525.09
+2026-05-03,Riverbank,Womenswear,44,1469.02
+2026-05-03,Riverbank,Menswear,42,1196.34
+2026-05-03,Riverbank,Footwear,18,986.13
+2026-05-03,Riverbank,Homeware,60,1537.39
+2026-05-03,Riverbank,Accessories,44,655.86
+2026-05-03,Old Quarter,Womenswear,30,1001.24
+2026-05-03,Old Quarter,Menswear,34,1002.35
+2026-05-03,Old Quarter,Footwear,16,752.59
+2026-05-03,Old Quarter,Homeware,37,996.47
+2026-05-03,Old Quarter,Accessories,32,471.68
+2026-05-03,Hillview,Womenswear,43,1351.83
+2026-05-03,Hillview,Menswear,34,1011.01
+2026-05-03,Hillview,Footwear,16,878.41
+2026-05-03,Hillview,Homeware,53,1434.34
+2026-05-03,Hillview,Accessories,35,461.48
+2026-05-04,Northgate,Womenswear,42,1298.27
+2026-05-04,Northgate,Menswear,33,954.00
+2026-05-04,Northgate,Footwear,18,932.83
+2026-05-04,Northgate,Homeware,35,886.26
+2026-05-04,Northgate,Accessories,26,412.03
+2026-05-04,Riverbank,Womenswear,36,1184.44
+2026-05-04,Riverbank,Menswear,27,756.12
+2026-05-04,Riverbank,Footwear,12,589.66
+2026-05-04,Riverbank,Homeware,36,948.94
+2026-05-04,Riverbank,Accessories,23,314.02
+2026-05-04,Old Quarter,Womenswear,25,925.74
+2026-05-04,Old Quarter,Menswear,25,811.98
+2026-05-04,Old Quarter,Footwear,10,517.83
+2026-05-04,Old Quarter,Homeware,32,870.88
+2026-05-04,Old Quarter,Accessories,20,284.83
+2026-05-04,Hillview,Womenswear,26,977.09
+2026-05-04,Hillview,Menswear,30,906.63
+2026-05-04,Hillview,Footwear,12,589.35
+2026-05-04,Hillview,Homeware,37,1044.94
+2026-05-04,Hillview,Accessories,25,354.27
+2026-05-05,Northgate,Womenswear,39,1465.94
+2026-05-05,Northgate,Menswear,34,995.77
+2026-05-05,Northgate,Footwear,13,730.50
+2026-05-05,Northgate,Homeware,43,1169.14
+2026-05-05,Northgate,Accessories,27,421.79
+2026-05-05,Riverbank,Womenswear,28,1003.07
+2026-05-05,Riverbank,Menswear,22,700.00
+2026-05-05,Riverbank,Footwear,13,669.71
+2026-05-05,Riverbank,Homeware,33,934.33
+2026-05-05,Riverbank,Accessories,15,215.61
+2026-05-05,Old Quarter,Womenswear,24,745.58
+2026-05-05,Old Quarter,Menswear,24,718.42
+2026-05-05,Old Quarter,Footwear,11,599.06
+2026-05-05,Old Quarter,Homeware,18,496.21
+2026-05-05,Old Quarter,Accessories,21,296.27
+2026-05-05,Hillview,Womenswear,32,1099.34
+2026-05-05,Hillview,Menswear,19,639.66
+2026-05-05,Hillview,Footwear,19,965.51
+2026-05-05,Hillview,Homeware,31,757.58
+2026-05-05,Hillview,Accessories,28,373.47
+2026-05-06,Northgate,Womenswear,26,935.68
+2026-05-06,Northgate,Menswear,36,1151.54
+2026-05-06,Northgate,Footwear,19,975.82
+2026-05-06,Northgate,Homeware,45,1177.97
+2026-05-06,Northgate,Accessories,36,474.93
+2026-05-06,Riverbank,Womenswear,35,1213.54
+2026-05-06,Riverbank,Menswear,21,633.08
+2026-05-06,Riverbank,Footwear,13,677.69
+2026-05-06,Riverbank,Homeware,26,680.12
+2026-05-06,Riverbank,Accessories,25,364.56
+2026-05-06,Old Quarter,Womenswear,19,706.51
+2026-05-06,Old Quarter,Menswear,25,815.11
+2026-05-06,Old Quarter,Footwear,11,569.57
+2026-05-06,Old Quarter,Homeware,29,798.32
+2026-05-06,Old Quarter,Accessories,20,262.49
+2026-05-06,Hillview,Womenswear,29,1074.54
+2026-05-06,Hillview,Menswear,22,674.23
+2026-05-06,Hillview,Footwear,12,628.65
+2026-05-06,Hillview,Homeware,36,1070.86
+2026-05-06,Hillview,Accessories,24,318.62
+2026-05-07,Northgate,Womenswear,42,1423.66
+2026-05-07,Northgate,Menswear,27,857.16
+2026-05-07,Northgate,Footwear,13,718.72
+2026-05-07,Northgate,Homeware,39,1009.56
+2026-05-07,Northgate,Accessories,36,508.51
+2026-05-07,Riverbank,Womenswear,39,1204.65
+2026-05-07,Riverbank,Menswear,24,808.33
+2026-05-07,Riverbank,Footwear,14,797.90
+2026-05-07,Riverbank,Homeware,27,787.01
+2026-05-07,Riverbank,Accessories,23,343.30
+2026-05-07,Old Quarter,Womenswear,31,988.39
+2026-05-07,Old Quarter,Menswear,22,653.59
+2026-05-07,Old Quarter,Footwear,8,384.52
+2026-05-07,Old Quarter,Homeware,31,820.09
+2026-05-07,Old Quarter,Accessories,22,337.50
+2026-05-07,Hillview,Womenswear,36,1196.57
+2026-05-07,Hillview,Menswear,22,702.70
+2026-05-07,Hillview,Footwear,11,635.07
+2026-05-07,Hillview,Homeware,30,797.86
+2026-05-07,Hillview,Accessories,29,391.43
+2026-05-08,Northgate,Womenswear,45,1475.77
+2026-05-08,Northgate,Menswear,40,1217.87
+2026-05-08,Northgate,Footwear,13,722.35
+2026-05-08,Northgate,Homeware,34,957.84
+2026-05-08,Northgate,Accessories,26,373.35
+2026-05-08,Riverbank,Womenswear,22,766.03
+2026-05-08,Riverbank,Menswear,26,780.28
+2026-05-08,Riverbank,Footwear,15,753.42
+2026-05-08,Riverbank,Homeware,34,985.36
+2026-05-08,Riverbank,Accessories,28,401.23
+2026-05-08,Old Quarter,Womenswear,24,884.37
+2026-05-08,Old Quarter,Menswear,19,608.80
+2026-05-08,Old Quarter,Footwear,11,560.60
+2026-05-08,Old Quarter,Homeware,16,467.71
+2026-05-08,Old Quarter,Accessories,20,282.30
+2026-05-08,Hillview,Womenswear,29,917.24
+2026-05-08,Hillview,Menswear,23,657.53
+2026-05-08,Hillview,Footwear,14,738.87
+2026-05-08,Hillview,Homeware,32,878.98
+2026-05-08,Hillview,Accessories,22,333.31
+2026-05-09,Northgate,Womenswear,48,1619.51
+2026-05-09,Northgate,Menswear,47,1497.10
+2026-05-09,Northgate,Footwear,22,1163.70
+2026-05-09,Northgate,Homeware,47,1331.11
+2026-05-09,Northgate,Accessories,37,548.39
+2026-05-09,Riverbank,Womenswear,40,1359.23
+2026-05-09,Riverbank,Menswear,46,1307.80
+2026-05-09,Riverbank,Footwear,23,1107.67
+2026-05-09,Riverbank,Homeware,31,874.21
+2026-05-09,Riverbank,Accessories,42,633.03
+2026-05-09,Old Quarter,Womenswear,31,1075.75
+2026-05-09,Old Quarter,Menswear,30,999.50
+2026-05-09,Old Quarter,Footwear,11,644.90
+2026-05-09,Old Quarter,Homeware,32,925.05
+2026-05-09,Old Quarter,Accessories,26,357.72
+2026-05-09,Hillview,Womenswear,43,1457.79
+2026-05-09,Hillview,Menswear,34,958.67
+2026-05-09,Hillview,Footwear,21,988.04
+2026-05-09,Hillview,Homeware,43,1139.19
+2026-05-09,Hillview,Accessories,48,689.84
+2026-05-10,Northgate,Womenswear,30,1089.34
+2026-05-10,Northgate,Menswear,51,1555.31
+2026-05-10,Northgate,Footwear,18,999.97
+2026-05-10,Northgate,Homeware,37,1078.51
+2026-05-10,Northgate,Accessories,39,570.50
+2026-05-10,Riverbank,Womenswear,59,2180.12
+2026-05-10,Riverbank,Menswear,29,870.89
+2026-05-10,Riverbank,Footwear,24,1101.35
+2026-05-10,Riverbank,Homeware,46,1269.29
+2026-05-10,Riverbank,Accessories,45,649.36
+2026-05-10,Old Quarter,Womenswear,27,956.19
+2026-05-10,Old Quarter,Menswear,26,819.57
+2026-05-10,Old Quarter,Footwear,14,772.35
+2026-05-10,Old Quarter,Homeware,43,1052.35
+2026-05-10,Old Quarter,Accessories,24,330.04
+2026-05-10,Hillview,Womenswear,54,1840.97
+2026-05-10,Hillview,Menswear,27,768.13
+2026-05-10,Hillview,Footwear,19,1078.06
+2026-05-10,Hillview,Homeware,40,964.91
+2026-05-10,Hillview,Accessories,30,438.79
+2026-05-11,Northgate,Womenswear,39,1421.56
+2026-05-11,Northgate,Menswear,29,955.83
+2026-05-11,Northgate,Footwear,17,906.43
+2026-05-11,Northgate,Homeware,41,1127.07
+2026-05-11,Northgate,Accessories,27,393.51
+2026-05-11,Riverbank,Womenswear,23,809.66
+2026-05-11,Riverbank,Menswear,19,636.63
+2026-05-11,Riverbank,Footwear,15,697.89
+2026-05-11,Riverbank,Homeware,51,1239.81
+2026-05-11,Riverbank,Accessories,34,451.28
+2026-05-11,Old Quarter,Womenswear,28,889.03
+2026-05-11,Old Quarter,Menswear,17,532.39
+2026-05-11,Old Quarter,Footwear,9,458.62
+2026-05-11,Old Quarter,Homeware,32,812.18
+2026-05-11,Old Quarter,Accessories,20,325.16
+2026-05-11,Hillview,Womenswear,34,1281.74
+2026-05-11,Hillview,Menswear,29,966.63
+2026-05-11,Hillview,Footwear,11,539.35
+2026-05-11,Hillview,Homeware,38,1009.49
+2026-05-11,Hillview,Accessories,28,401.67
+2026-05-12,Northgate,Womenswear,34,1166.18
+2026-05-12,Northgate,Menswear,32,971.03
+2026-05-12,Northgate,Footwear,18,910.97
+2026-05-12,Northgate,Homeware,56,1374.44
+2026-05-12,Northgate,Accessories,38,506.15
+2026-05-12,Riverbank,Womenswear,26,920.58
+2026-05-12,Riverbank,Menswear,24,782.03
+2026-05-12,Riverbank,Footwear,12,692.62
+2026-05-12,Riverbank,Homeware,41,1164.96
+2026-05-12,Riverbank,Accessories,27,419.55
+2026-05-12,Old Quarter,Womenswear,29,1071.20
+2026-05-12,Old Quarter,Menswear,19,581.13
+2026-05-12,Old Quarter,Footwear,10,491.86
+2026-05-12,Old Quarter,Homeware,33,849.88
+2026-05-12,Old Quarter,Accessories,18,275.74
+2026-05-12,Hillview,Womenswear,24,774.07
+2026-05-12,Hillview,Menswear,23,725.87
+2026-05-12,Hillview,Footwear,10,503.35
+2026-05-12,Hillview,Homeware,24,659.50
+2026-05-12,Hillview,Accessories,25,374.65
+2026-05-13,Northgate,Womenswear,41,1271.66
+2026-05-13,Northgate,Menswear,21,689.43
+2026-05-13,Northgate,Footwear,15,834.63
+2026-05-13,Northgate,Homeware,35,937.13
+2026-05-13,Northgate,Accessories,34,498.08
+2026-05-13,Riverbank,Womenswear,30,968.87
+2026-05-13,Riverbank,Menswear,30,977.33
+2026-05-13,Riverbank,Footwear,12,692.63
+2026-05-13,Riverbank,Homeware,31,886.67
+2026-05-13,Riverbank,Accessories,25,328.81
+2026-05-13,Old Quarter,Womenswear,23,736.86
+2026-05-13,Old Quarter,Menswear,18,595.03
+2026-05-13,Old Quarter,Footwear,9,454.10
+2026-05-13,Old Quarter,Homeware,29,746.76
+2026-05-13,Old Quarter,Accessories,20,295.84
+2026-05-13,Hillview,Womenswear,34,1203.29
+2026-05-13,Hillview,Menswear,24,672.05
+2026-05-13,Hillview,Footwear,13,643.03
+2026-05-13,Hillview,Homeware,33,805.55
+2026-05-13,Hillview,Accessories,24,351.30
+2026-05-14,Northgate,Womenswear,33,1189.35
+2026-05-14,Northgate,Menswear,34,1065.28
+2026-05-14,Northgate,Footwear,17,846.25
+2026-05-14,Northgate,Homeware,32,943.44
+2026-05-14,Northgate,Accessories,21,288.99
+2026-05-14,Riverbank,Womenswear,29,1031.38
+2026-05-14,Riverbank,Menswear,35,1001.64
+2026-05-14,Riverbank,Footwear,14,763.43
+2026-05-14,Riverbank,Homeware,36,992.03
+2026-05-14,Riverbank,Accessories,28,390.73
+2026-05-14,Old Quarter,Womenswear,19,590.03
+2026-05-14,Old Quarter,Menswear,18,608.49
+2026-05-14,Old Quarter,Footwear,9,470.47
+2026-05-14,Old Quarter,Homeware,22,525.59
+2026-05-14,Old Quarter,Accessories,23,337.42
+2026-05-14,Hillview,Womenswear,33,1176.91
+2026-05-14,Hillview,Menswear,26,782.70
+2026-05-14,Hillview,Footwear,13,674.19
+2026-05-14,Hillview,Homeware,20,585.66
+2026-05-14,Hillview,Accessories,20,305.34
+2026-05-15,Northgate,Womenswear,19,666.93
+2026-05-15,Northgate,Menswear,35,1059.84
+2026-05-15,Northgate,Footwear,12,694.36
+2026-05-15,Northgate,Homeware,28,780.46
+2026-05-15,Northgate,Accessories,29,458.93
+2026-05-15,Riverbank,Womenswear,28,993.71
+2026-05-15,Riverbank,Menswear,32,970.46
+2026-05-15,Riverbank,Footwear,15,800.71
+2026-05-15,Riverbank,Homeware,35,950.93
+2026-05-15,Riverbank,Accessories,25,344.87
+2026-05-15,Old Quarter,Womenswear,27,947.09
+2026-05-15,Old Quarter,Menswear,22,652.51
+2026-05-15,Old Quarter,Footwear,10,516.14
+2026-05-15,Old Quarter,Homeware,28,815.96
+2026-05-15,Old Quarter,Accessories,22,298.96
+2026-05-15,Hillview,Womenswear,32,1152.36
+2026-05-15,Hillview,Menswear,15,479.13
+2026-05-15,Hillview,Footwear,14,741.21
+2026-05-15,Hillview,Homeware,34,892.73
+2026-05-15,Hillview,Accessories,22,322.85
+2026-05-16,Northgate,Womenswear,40,1367.01
+2026-05-16,Northgate,Menswear,41,1229.56
+2026-05-16,Northgate,Footwear,23,1100.00
+2026-05-16,Northgate,Homeware,47,1308.16
+2026-05-16,Northgate,Accessories,56,798.53
+2026-05-16,Riverbank,Womenswear,42,1443.54
+2026-05-16,Riverbank,Menswear,25,741.57
+2026-05-16,Riverbank,Footwear,19,1033.69
+2026-05-16,Riverbank,Homeware,48,1224.93
+2026-05-16,Riverbank,Accessories,30,474.94
+2026-05-16,Old Quarter,Womenswear,38,1192.60
+2026-05-16,Old Quarter,Menswear,28,936.64
+2026-05-16,Old Quarter,Footwear,16,875.87
+2026-05-16,Old Quarter,Homeware,46,1124.84
+2026-05-16,Old Quarter,Accessories,22,328.09
+2026-05-16,Hillview,Womenswear,50,1720.35
+2026-05-16,Hillview,Menswear,34,1061.73
+2026-05-16,Hillview,Footwear,16,765.50
+2026-05-16,Hillview,Homeware,48,1291.37
+2026-05-16,Hillview,Accessories,41,538.27
+2026-05-17,Northgate,Womenswear,64,2012.69
+2026-05-17,Northgate,Menswear,44,1497.16
+2026-05-17,Northgate,Footwear,20,993.80
+2026-05-17,Northgate,Homeware,61,1778.27
+2026-05-17,Northgate,Accessories,30,468.24
+2026-05-17,Riverbank,Womenswear,44,1630.29
+2026-05-17,Riverbank,Menswear,34,1010.53
+2026-05-17,Riverbank,Footwear,16,895.20
+2026-05-17,Riverbank,Homeware,48,1335.11
+2026-05-17,Riverbank,Accessories,35,479.72
+2026-05-17,Old Quarter,Womenswear,36,1307.26
+2026-05-17,Old Quarter,Menswear,32,925.02
+2026-05-17,Old Quarter,Footwear,13,638.00
+2026-05-17,Old Quarter,Homeware,45,1151.21
+2026-05-17,Old Quarter,Accessories,32,429.51
+2026-05-17,Hillview,Womenswear,35,1286.10
+2026-05-17,Hillview,Menswear,34,1112.19
+2026-05-17,Hillview,Footwear,19,939.08
+2026-05-17,Hillview,Homeware,51,1439.92
+2026-05-17,Hillview,Accessories,39,623.01
+2026-05-18,Northgate,Womenswear,31,1065.88
+2026-05-18,Northgate,Menswear,31,915.82
+2026-05-18,Northgate,Footwear,16,807.42
+2026-05-18,Northgate,Homeware,37,1071.82
+2026-05-18,Northgate,Accessories,30,470.97
+2026-05-18,Riverbank,Womenswear,34,1065.64
+2026-05-18,Riverbank,Menswear,18,578.96
+2026-05-18,Riverbank,Footwear,9,451.81
+2026-05-18,Riverbank,Homeware,36,1065.29
+2026-05-18,Riverbank,Accessories,18,279.35
+2026-05-18,Old Quarter,Womenswear,25,899.72
+2026-05-18,Old Quarter,Menswear,24,747.96
+2026-05-18,Old Quarter,Footwear,8,400.75
+2026-05-18,Old Quarter,Homeware,28,810.65
+2026-05-18,Old Quarter,Accessories,20,310.21
+2026-05-18,Hillview,Womenswear,33,1215.93
+2026-05-18,Hillview,Menswear,26,738.91
+2026-05-18,Hillview,Footwear,17,819.73
+2026-05-18,Hillview,Homeware,38,1015.54
+2026-05-18,Hillview,Accessories,26,380.93
+2026-05-19,Northgate,Womenswear,33,1184.59
+2026-05-19,Northgate,Menswear,26,901.60
+2026-05-19,Northgate,Footwear,20,921.98
+2026-05-19,Northgate,Homeware,28,775.09
+2026-05-19,Northgate,Accessories,31,437.39
+2026-05-19,Riverbank,Womenswear,28,924.60
+2026-05-19,Riverbank,Menswear,28,848.33
+2026-05-19,Riverbank,Footwear,15,804.29
+2026-05-19,Riverbank,Homeware,41,1166.15
+2026-05-19,Riverbank,Accessories,22,336.63
+2026-05-19,Old Quarter,Womenswear,27,889.13
+2026-05-19,Old Quarter,Menswear,15,449.44
+2026-05-19,Old Quarter,Footwear,11,556.77
+2026-05-19,Old Quarter,Homeware,27,694.25
+2026-05-19,Old Quarter,Accessories,26,366.82
+2026-05-19,Hillview,Womenswear,29,936.93
+2026-05-19,Hillview,Menswear,25,836.69
+2026-05-19,Hillview,Footwear,8,387.98
+2026-05-19,Hillview,Homeware,32,869.49
+2026-05-19,Hillview,Accessories,18,250.22
+2026-05-20,Northgate,Womenswear,37,1337.49
+2026-05-20,Northgate,Menswear,32,907.39
+2026-05-20,Northgate,Footwear,17,913.04
+2026-05-20,Northgate,Homeware,36,978.92
+2026-05-20,Northgate,Accessories,36,498.87
+2026-05-20,Riverbank,Womenswear,30,1101.29
+2026-05-20,Riverbank,Menswear,32,1059.16
+2026-05-20,Riverbank,Footwear,13,699.42
+2026-05-20,Riverbank,Homeware,30,760.54
+2026-05-20,Riverbank,Accessories,23,338.80
+2026-05-20,Old Quarter,Womenswear,21,768.20
+2026-05-20,Old Quarter,Menswear,25,760.65
+2026-05-20,Old Quarter,Footwear,11,586.05
+2026-05-20,Old Quarter,Homeware,30,765.65
+2026-05-20,Old Quarter,Accessories,23,334.15
+2026-05-20,Hillview,Womenswear,30,1062.74
+2026-05-20,Hillview,Menswear,24,766.74
+2026-05-20,Hillview,Footwear,9,509.74
+2026-05-20,Hillview,Homeware,34,872.99
+2026-05-20,Hillview,Accessories,21,303.53
+2026-05-21,Northgate,Womenswear,29,1056.77
+2026-05-21,Northgate,Menswear,30,954.33
+2026-05-21,Northgate,Footwear,14,771.37
+2026-05-21,Northgate,Homeware,38,1010.08
+2026-05-21,Northgate,Accessories,29,438.21
+2026-05-21,Riverbank,Womenswear,27,944.13
+2026-05-21,Riverbank,Menswear,39,1188.38
+2026-05-21,Riverbank,Footwear,13,603.79
+2026-05-21,Riverbank,Homeware,38,1072.64
+2026-05-21,Riverbank,Accessories,23,341.86
+2026-05-21,Old Quarter,Womenswear,29,1008.66
+2026-05-21,Old Quarter,Menswear,17,498.15
+2026-05-21,Old Quarter,Footwear,11,567.12
+2026-05-21,Old Quarter,Homeware,29,825.25
+2026-05-21,Old Quarter,Accessories,23,308.31
+2026-05-21,Hillview,Womenswear,45,1531.57
+2026-05-21,Hillview,Menswear,26,813.08
+2026-05-21,Hillview,Footwear,5,272.60
+2026-05-21,Hillview,Homeware,32,867.62
+2026-05-21,Hillview,Accessories,32,428.43
+2026-05-22,Northgate,Womenswear,38,1352.12
+2026-05-22,Northgate,Menswear,27,851.34
+2026-05-22,Northgate,Footwear,10,557.46
+2026-05-22,Northgate,Homeware,46,1250.55
+2026-05-22,Northgate,Accessories,38,599.76
+2026-05-22,Riverbank,Womenswear,34,1058.38
+2026-05-22,Riverbank,Menswear,27,799.57
+2026-05-22,Riverbank,Footwear,10,590.34
+2026-05-22,Riverbank,Homeware,33,917.86
+2026-05-22,Riverbank,Accessories,33,432.91
+2026-05-22,Old Quarter,Womenswear,28,876.08
+2026-05-22,Old Quarter,Menswear,19,559.58
+2026-05-22,Old Quarter,Footwear,13,625.79
+2026-05-22,Old Quarter,Homeware,28,706.59
+2026-05-22,Old Quarter,Accessories,24,334.44
+2026-05-22,Hillview,Womenswear,26,929.89
+2026-05-22,Hillview,Menswear,21,664.46
+2026-05-22,Hillview,Footwear,8,456.79
+2026-05-22,Hillview,Homeware,31,849.24
+2026-05-22,Hillview,Accessories,19,279.04
+2026-05-23,Northgate,Womenswear,61,1904.60
+2026-05-23,Northgate,Menswear,51,1547.39
+2026-05-23,Northgate,Footwear,19,995.44
+2026-05-23,Northgate,Homeware,67,1645.73
+2026-05-23,Northgate,Accessories,34,499.55
+2026-05-23,Riverbank,Womenswear,41,1408.45
+2026-05-23,Riverbank,Menswear,33,972.22
+2026-05-23,Riverbank,Footwear,20,971.34
+2026-05-23,Riverbank,Homeware,49,1271.84
+2026-05-23,Riverbank,Accessories,32,472.99
+2026-05-23,Old Quarter,Womenswear,48,1523.06
+2026-05-23,Old Quarter,Menswear,27,832.88
+2026-05-23,Old Quarter,Footwear,16,790.83
+2026-05-23,Old Quarter,Homeware,33,954.93
+2026-05-23,Old Quarter,Accessories,32,460.36
+2026-05-23,Hillview,Womenswear,31,1052.29
+2026-05-23,Hillview,Menswear,35,983.34
+2026-05-23,Hillview,Footwear,20,1111.85
+2026-05-23,Hillview,Homeware,47,1235.46
+2026-05-23,Hillview,Accessories,30,449.35
+2026-05-24,Northgate,Womenswear,29,997.77
+2026-05-24,Northgate,Menswear,46,1279.48
+2026-05-24,Northgate,Footwear,14,708.26
+2026-05-24,Northgate,Homeware,60,1637.65
+2026-05-24,Northgate,Accessories,56,772.43
+2026-05-24,Riverbank,Womenswear,49,1732.33
+2026-05-24,Riverbank,Menswear,39,1253.00
+2026-05-24,Riverbank,Footwear,21,1050.78
+2026-05-24,Riverbank,Homeware,42,1219.28
+2026-05-24,Riverbank,Accessories,44,583.45
+2026-05-24,Old Quarter,Womenswear,33,1080.06
+2026-05-24,Old Quarter,Menswear,30,981.41
+2026-05-24,Old Quarter,Footwear,17,984.73
+2026-05-24,Old Quarter,Homeware,38,1000.49
+2026-05-24,Old Quarter,Accessories,30,442.63
+2026-05-24,Hillview,Womenswear,45,1649.88
+2026-05-24,Hillview,Menswear,28,893.94
+2026-05-24,Hillview,Footwear,16,923.42
+2026-05-24,Hillview,Homeware,32,940.51
+2026-05-24,Hillview,Accessories,24,371.63
+2026-05-25,Northgate,Womenswear,47,1503.32
+2026-05-25,Northgate,Menswear,34,1048.36
+2026-05-25,Northgate,Footwear,8,470.99
+2026-05-25,Northgate,Homeware,39,951.35
+2026-05-25,Northgate,Accessories,30,436.72
+2026-05-25,Riverbank,Womenswear,28,959.93
+2026-05-25,Riverbank,Menswear,26,828.63
+2026-05-25,Riverbank,Footwear,19,1014.61
+2026-05-25,Riverbank,Homeware,35,961.40
+2026-05-25,Riverbank,Accessories,21,318.84
+2026-05-25,Old Quarter,Womenswear,31,956.43
+2026-05-25,Old Quarter,Menswear,19,627.02
+2026-05-25,Old Quarter,Footwear,9,468.87
+2026-05-25,Old Quarter,Homeware,29,823.15
+2026-05-25,Old Quarter,Accessories,18,282.63
+2026-05-25,Hillview,Womenswear,28,1019.00
+2026-05-25,Hillview,Menswear,24,736.67
+2026-05-25,Hillview,Footwear,11,604.94
+2026-05-25,Hillview,Homeware,28,820.62
+2026-05-25,Hillview,Accessories,28,361.85
+2026-05-26,Northgate,Womenswear,37,1297.04
+2026-05-26,Northgate,Menswear,33,1041.26
+2026-05-26,Northgate,Footwear,12,620.04
+2026-05-26,Northgate,Homeware,47,1209.11
+2026-05-26,Northgate,Accessories,32,464.26
+2026-05-26,Riverbank,Womenswear,24,870.94
+2026-05-26,Riverbank,Menswear,27,887.74
+2026-05-26,Riverbank,Footwear,13,695.01
+2026-05-26,Riverbank,Homeware,45,1154.62
+2026-05-26,Riverbank,Accessories,22,333.57
+2026-05-26,Old Quarter,Womenswear,23,758.28
+2026-05-26,Old Quarter,Menswear,21,698.68
+2026-05-26,Old Quarter,Footwear,14,649.61
+2026-05-26,Old Quarter,Homeware,37,966.79
+2026-05-26,Old Quarter,Accessories,23,308.60
+2026-05-26,Hillview,Womenswear,39,1307.46
+2026-05-26,Hillview,Menswear,18,597.03
+2026-05-26,Hillview,Footwear,14,731.06
+2026-05-26,Hillview,Homeware,33,804.03
+2026-05-26,Hillview,Accessories,21,281.10
+2026-05-27,Northgate,Womenswear,34,1049.10
+2026-05-27,Northgate,Menswear,42,1173.94
+2026-05-27,Northgate,Footwear,19,954.07
+2026-05-27,Northgate,Homeware,25,699.37
+2026-05-27,Northgate,Accessories,33,475.80
+2026-05-27,Riverbank,Womenswear,36,1244.89
+2026-05-27,Riverbank,Menswear,30,911.81
+2026-05-27,Riverbank,Footwear,12,686.38
+2026-05-27,Riverbank,Homeware,39,1073.07
+2026-05-27,Riverbank,Accessories,27,355.33
+2026-05-27,Old Quarter,Womenswear,30,957.82
+2026-05-27,Old Quarter,Menswear,22,627.97
+2026-05-27,Old Quarter,Footwear,14,741.29
+2026-05-27,Old Quarter,Homeware,28,766.32
+2026-05-27,Old Quarter,Accessories,23,316.73
+2026-05-27,Hillview,Womenswear,25,908.90
+2026-05-27,Hillview,Menswear,25,720.98
+2026-05-27,Hillview,Footwear,11,587.19
+2026-05-27,Hillview,Homeware,35,967.55
+2026-05-27,Hillview,Accessories,23,349.95
+2026-05-28,Northgate,Womenswear,43,1575.54
+2026-05-28,Northgate,Menswear,34,1047.25
+2026-05-28,Northgate,Footwear,11,639.05
+2026-05-28,Northgate,Homeware,33,856.02
+2026-05-28,Northgate,Accessories,34,497.41
+2026-05-28,Riverbank,Womenswear,37,1232.27
+2026-05-28,Riverbank,Menswear,26,806.10
+2026-05-28,Riverbank,Footwear,18,838.33
+2026-05-28,Riverbank,Homeware,29,784.31
+2026-05-28,Riverbank,Accessories,37,520.20
+2026-05-28,Old Quarter,Womenswear,20,741.64
+2026-05-28,Old Quarter,Menswear,21,686.76
+2026-05-28,Old Quarter,Footwear,10,514.48
+2026-05-28,Old Quarter,Homeware,24,707.43
+2026-05-28,Old Quarter,Accessories,22,318.61
+2026-05-28,Hillview,Womenswear,28,865.43
+2026-05-28,Hillview,Menswear,24,753.38
+2026-05-28,Hillview,Footwear,8,425.81
+2026-05-28,Hillview,Homeware,35,1032.48
+2026-05-28,Hillview,Accessories,30,437.52
+2026-05-29,Northgate,Womenswear,48,1512.96
+2026-05-29,Northgate,Menswear,33,1006.65
+2026-05-29,Northgate,Footwear,22,1146.21
+2026-05-29,Northgate,Homeware,46,1349.19
+2026-05-29,Northgate,Accessories,26,398.04
+2026-05-29,Riverbank,Womenswear,29,956.34
+2026-05-29,Riverbank,Menswear,22,755.43
+2026-05-29,Riverbank,Footwear,15,740.54
+2026-05-29,Riverbank,Homeware,38,990.74
+2026-05-29,Riverbank,Accessories,27,387.07
+2026-05-29,Old Quarter,Womenswear,36,1234.21
+2026-05-29,Old Quarter,Menswear,21,618.81
+2026-05-29,Old Quarter,Footwear,10,460.27
+2026-05-29,Old Quarter,Homeware,42,1013.80
+2026-05-29,Old Quarter,Accessories,22,281.36
+2026-05-29,Hillview,Womenswear,35,1230.32
+2026-05-29,Hillview,Menswear,24,753.32
+2026-05-29,Hillview,Footwear,10,560.28
+2026-05-29,Hillview,Homeware,33,950.35
+2026-05-29,Hillview,Accessories,23,317.72
+2026-05-30,Northgate,Womenswear,54,2008.55
+2026-05-30,Northgate,Menswear,42,1338.77
+2026-05-30,Northgate,Footwear,20,954.15
+2026-05-30,Northgate,Homeware,65,1890.29
+2026-05-30,Northgate,Accessories,42,610.04
+2026-05-30,Riverbank,Womenswear,55,1762.24
+2026-05-30,Riverbank,Menswear,31,890.46
+2026-05-30,Riverbank,Footwear,22,1186.33
+2026-05-30,Riverbank,Homeware,58,1421.53
+2026-05-30,Riverbank,Accessories,33,459.97
+2026-05-30,Old Quarter,Womenswear,54,1703.80
+2026-05-30,Old Quarter,Menswear,29,857.09
+2026-05-30,Old Quarter,Footwear,16,764.60
+2026-05-30,Old Quarter,Homeware,44,1287.88
+2026-05-30,Old Quarter,Accessories,35,470.49
+2026-05-30,Hillview,Womenswear,41,1404.39
+2026-05-30,Hillview,Menswear,32,1025.61
+2026-05-30,Hillview,Footwear,20,1088.21
+2026-05-30,Hillview,Homeware,51,1437.45
+2026-05-30,Hillview,Accessories,33,478.94
+2026-05-31,Northgate,Womenswear,55,1954.25
+2026-05-31,Northgate,Menswear,37,1223.52
+2026-05-31,Northgate,Footwear,26,1231.22
+2026-05-31,Northgate,Homeware,42,1213.03
+2026-05-31,Northgate,Accessories,48,663.66
+2026-05-31,Riverbank,Womenswear,49,1732.02
+2026-05-31,Riverbank,Menswear,40,1274.60
+2026-05-31,Riverbank,Footwear,20,1049.22
+2026-05-31,Riverbank,Homeware,66,1906.22
+2026-05-31,Riverbank,Accessories,44,577.49
+2026-05-31,Old Quarter,Womenswear,24,872.08
+2026-05-31,Old Quarter,Menswear,30,915.59
+2026-05-31,Old Quarter,Footwear,12,679.92
+2026-05-31,Old Quarter,Homeware,39,1127.30
+2026-05-31,Old Quarter,Accessories,37,554.74
+2026-05-31,Hillview,Womenswear,46,1454.60
+2026-05-31,Hillview,Menswear,39,1162.41
+2026-05-31,Hillview,Footwear,17,859.09
+2026-05-31,Hillview,Homeware,33,969.67
+2026-05-31,Hillview,Accessories,28,424.58

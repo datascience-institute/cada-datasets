@@ -1,0 +1,17 @@
+cohort_id,start_month,schedule,enrolled,completed,status
+C01,2025-01,Daytime,28,22,Completed
+C02,2025-02,Evening,24,15,Completed
+C03,2025-03,Daytime,30,24,Completed
+C04,2025-04,Daytime,26,20,Completed
+C05,2025-06,Daytime,32,25,Completed
+C06,2025-08,Evening,22,14,Completed
+C07,2025-09,Daytime,29,23,Completed
+C08,2025-11,Daytime,27,21,Completed
+C09,2026-01,Evening,25,15,Completed
+C10,2026-01,Daytime,31,25,Completed
+C11,2026-02,Evening,8,3,Completed
+C12,2026-03,Evening,23,14,Completed
+C13,2026-03,Daytime,28,22,Completed
+C14,2026-04,Evening,26,16,Completed
+C15,2026-05,Daytime,30,,In progress
+C16,2026-06,Evening,21,,In progress

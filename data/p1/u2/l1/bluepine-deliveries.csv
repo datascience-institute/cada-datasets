@@ -1,0 +1,1241 @@
+delivery_id,delivery_date,region,depot,customer_type,product_category,promised_days,actual_days,days_late,status
+BPL-10015,2026-03-02,Central,Midholt,Consumer,Furniture,4,8,4,Late
+BPL-10120,2026-03-02,Central,Midholt,Consumer,Large parcel,4,4,0,On time
+BPL-10321,2026-03-02,East,Eastfield,Business,Large parcel,5,5,0,On time
+BPL-10389,2026-03-02,North,Caldmoor,Consumer,Large parcel,5,7,2,Late
+BPL-10439,2026-03-02,South,Southmere,Business,Pallet,4,4,0,On time
+BPL-10470,2026-03-02,South,Southmere,Business,Small parcel,4,4,0,On time
+BPL-10478,2026-03-02,East,Eastfield,Consumer,Small parcel,3,3,0,On time
+BPL-10555,2026-03-02,Central,Midholt,Consumer,Pallet,3,3,0,On time
+BPL-10575,2026-03-02,West,Wrenford,Consumer,Small parcel,4,4,0,On time
+BPL-10582,2026-03-02,South,Brenholt,Business,Large parcel,2,2,0,On time
+BPL-10613,2026-03-02,North,Ashvale,Business,Small parcel,4,4,0,On time
+BPL-10627,2026-03-02,North,Ashvale,Business,Small parcel,2,3,1,Late
+BPL-10695,2026-03-02,North,Caldmoor,Business,Pallet,3,3,0,On time
+BPL-10968,2026-03-02,South,Brenholt,Business,Small parcel,2,2,0,On time
+BPL-11032,2026-03-02,North,Caldmoor,Business,Large parcel,3,6,3,Late
+BPL-11041,2026-03-02,West,Wrenford,Business,Small parcel,3,4,1,Late
+BPL-11060,2026-03-02,Central,Midholt,Consumer,Furniture,3,3,0,On time
+BPL-11109,2026-03-02,South,Southmere,Consumer,Small parcel,2,2,0,On time
+BPL-11123,2026-03-02,West,Wrenford,Consumer,Small parcel,3,3,0,On time
+BPL-11129,2026-03-02,West,Wrenford,Consumer,Large parcel,5,5,0,On time
+BPL-11178,2026-03-02,West,Wrenford,Business,Large parcel,4,4,0,On time
+BPL-11190,2026-03-02,North,Caldmoor,Business,Large parcel,4,4,0,On time
+BPL-11196,2026-03-02,Central,Midholt,Business,Small parcel,3,3,0,On time
+BPL-10078,2026-03-03,West,Wrenford,Business,Furniture,5,5,0,On time
+BPL-10139,2026-03-03,East,Eastfield,Business,Small parcel,3,3,0,On time
+BPL-10146,2026-03-03,North,Ashvale,Consumer,Large parcel,2,9,7,Late
+BPL-10231,2026-03-03,West,Wrenford,Consumer,Large parcel,3,3,0,On time
+BPL-10237,2026-03-03,East,Eastfield,Business,Large parcel,2,2,0,On time
+BPL-10380,2026-03-03,West,Wrenford,Business,Pallet,3,3,0,On time
+BPL-10403,2026-03-03,North,Caldmoor,Business,Pallet,3,3,0,On time
+BPL-10529,2026-03-03,West,Wrenford,Consumer,Large parcel,3,3,0,On time
+BPL-10585,2026-03-03,South,Southmere,Consumer,Large parcel,3,3,0,On time
+BPL-10619,2026-03-03,East,Eastfield,Business,Small parcel,2,3,1,Late
+BPL-10661,2026-03-03,South,Southmere,Business,Small parcel,4,4,0,On time
+BPL-10664,2026-03-03,Central,Midholt,Consumer,Small parcel,3,3,0,On time
+BPL-10946,2026-03-03,West,Wrenford,Business,Pallet,2,3,1,Late
+BPL-10997,2026-03-03,South,Southmere,Business,Small parcel,3,3,0,On time
+BPL-11024,2026-03-03,North,Caldmoor,Consumer,Small parcel,3,3,0,On time
+BPL-11087,2026-03-03,Central,Midholt,Business,Furniture,3,3,0,On time
+BPL-11135,2026-03-03,West,Wrenford,Consumer,Small parcel,2,2,0,On time
+BPL-11172,2026-03-03,Central,Midholt,Business,Furniture,5,5,0,On time
+BPL-10053,2026-03-04,East,Eastfield,Business,Furniture,4,8,4,Late
+BPL-10075,2026-03-04,Central,Midholt,Business,Small parcel,4,4,0,On time
+BPL-10118,2026-03-04,West,Wrenford,Consumer,Small parcel,3,3,0,On time
+BPL-10133,2026-03-04,West,Wrenford,Consumer,Large parcel,3,3,0,On time
+BPL-10261,2026-03-04,Central,Midholt,Business,Large parcel,5,5,0,On time
+BPL-10305,2026-03-04,North,Ashvale,Consumer,Large parcel,2,2,0,On time
+BPL-10413,2026-03-04,West,Wrenford,Business,Large parcel,2,2,0,On time
+BPL-10485,2026-03-04,South,Southmere,Business,Large parcel,2,4,2,Late
+BPL-10500,2026-03-04,Central,Midholt,Business,Large parcel,4,4,0,On time
+BPL-10564,2026-03-04,East,Eastfield,Consumer,Large parcel,4,4,0,On time
+BPL-10566,2026-03-04,West,Wrenford,Business,Large parcel,4,4,0,On time
+BPL-10609,2026-03-04,East,Eastfield,Business,Large parcel,3,3,0,On time
+BPL-10638,2026-03-04,North,Ashvale,Business,Small parcel,3,3,0,On time
+BPL-10713,2026-03-04,North,Caldmoor,Business,Pallet,2,5,3,Late
+BPL-10770,2026-03-04,South,Brenholt,Consumer,Furniture,2,2,0,On time
+BPL-10779,2026-03-04,North,Caldmoor,Consumer,Small parcel,3,5,2,Late
+BPL-10804,2026-03-04,Central,Midholt,Consumer,Furniture,5,5,0,On time
+BPL-10932,2026-03-04,East,Eastfield,Business,Large parcel,3,3,0,On time
+BPL-11007,2026-03-04,Central,Midholt,Business,Large parcel,2,2,0,On time
+BPL-11197,2026-03-04,North,Ashvale,Business,Small parcel,2,3,1,Late
+BPL-11204,2026-03-04,North,Ashvale,Business,Small parcel,2,3,1,Late
+BPL-11207,2026-03-04,West,Wrenford,Business,Small parcel,2,2,0,On time
+BPL-11230,2026-03-04,South,Brenholt,Consumer,Pallet,2,2,0,On time
+BPL-10023,2026-03-05,East,Eastfield,Consumer,Small parcel,2,2,0,On time
+BPL-10026,2026-03-05,South,Southmere,Business,Pallet,3,3,0,On time
+BPL-10073,2026-03-05,North,Caldmoor,Business,Small parcel,2,3,1,Late
+BPL-10169,2026-03-05,West,Wrenford,Consumer,Small parcel,2,2,0,On time
+BPL-10214,2026-03-05,North,Caldmoor,Business,Large parcel,2,2,0,On time
+BPL-10238,2026-03-05,South,Brenholt,Business,Small parcel,2,2,0,On time
+BPL-10275,2026-03-05,East,Eastfield,Business,Furniture,3,3,0,On time
+BPL-10277,2026-03-05,North,Caldmoor,Business,Small parcel,5,9,4,Late
+BPL-10360,2026-03-05,East,Eastfield,Consumer,Pallet,2,2,0,On time
+BPL-10377,2026-03-05,South,Southmere,Consumer,Pallet,2,2,0,On time
+BPL-10488,2026-03-05,West,Wrenford,Consumer,Small parcel,5,5,0,On time
+BPL-10599,2026-03-05,North,Ashvale,Consumer,Small parcel,2,5,3,Late
+BPL-10641,2026-03-05,Central,Midholt,Consumer,Pallet,4,4,0,On time
+BPL-10655,2026-03-05,West,Wrenford,Consumer,Large parcel,3,5,2,Late
+BPL-10734,2026-03-05,West,Wrenford,Consumer,Small parcel,2,2,0,On time
+BPL-10738,2026-03-05,North,Caldmoor,Consumer,Small parcel,2,2,0,On time
+BPL-10764,2026-03-05,South,Brenholt,Consumer,Small parcel,5,5,0,On time
+BPL-10768,2026-03-05,South,Brenholt,Business,Pallet,3,3,0,On time
+BPL-10793,2026-03-05,East,Eastfield,Consumer,Small parcel,3,3,0,On time
+BPL-10810,2026-03-05,West,Wrenford,Business,Large parcel,3,3,0,On time
+BPL-10822,2026-03-05,North,Caldmoor,Consumer,Furniture,2,7,5,Late
+BPL-10843,2026-03-05,South,Brenholt,Business,Pallet,2,2,0,On time
+BPL-10888,2026-03-05,Central,Midholt,Consumer,Furniture,3,3,0,On time
+BPL-10907,2026-03-05,West,Wrenford,Business,Large parcel,3,3,0,On time
+BPL-10925,2026-03-05,West,Wrenford,Consumer,Large parcel,2,3,1,Late
+BPL-10961,2026-03-05,Central,Midholt,Business,Small parcel,5,5,0,On time
+BPL-10982,2026-03-05,North,Caldmoor,Business,Pallet,3,4,1,Late
+BPL-11027,2026-03-05,West,Wrenford,Business,Large parcel,5,5,0,On time
+BPL-11029,2026-03-05,East,Eastfield,Business,Small parcel,2,2,0,On time
+BPL-11048,2026-03-05,North,Caldmoor,Business,Pallet,3,4,1,Late
+BPL-11086,2026-03-05,South,Southmere,Consumer,Large parcel,4,4,0,On time
+BPL-11179,2026-03-05,West,Wrenford,Consumer,Small parcel,5,5,0,On time
+BPL-10036,2026-03-06,North,Caldmoor,Consumer,Large parcel,2,2,0,On time
+BPL-10079,2026-03-06,Central,Midholt,Consumer,Small parcel,3,3,0,On time
+BPL-10123,2026-03-06,Central,Midholt,Business,Pallet,2,2,0,On time
+BPL-10136,2026-03-06,South,Southmere,Business,Pallet,2,2,0,On time
+BPL-10172,2026-03-06,North,Ashvale,Business,Large parcel,4,4,0,On time
+BPL-10180,2026-03-06,East,Eastfield,Business,Large parcel,3,3,0,On time
+BPL-10185,2026-03-06,South,Southmere,Business,Large parcel,3,3,0,On time
+BPL-10225,2026-03-06,West,Wrenford,Business,Small parcel,3,3,0,On time
+BPL-10299,2026-03-06,Central,Midholt,Consumer,Large parcel,5,5,0,On time
+BPL-10300,2026-03-06,West,Wrenford,Consumer,Small parcel,4,6,2,Late
+BPL-10381,2026-03-06,East,Eastfield,Consumer,Pallet,3,3,0,On time
+BPL-10401,2026-03-06,East,Eastfield,Business,Furniture,2,2,0,On time
+BPL-10490,2026-03-06,East,Eastfield,Business,Large parcel,2,2,0,On time
+BPL-10530,2026-03-06,North,Ashvale,Business,Small parcel,3,4,1,Late
+BPL-10545,2026-03-06,Central,Midholt,Consumer,Small parcel,4,4,0,On time
+BPL-10637,2026-03-06,South,Southmere,Business,Small parcel,2,2,0,On time
+BPL-10780,2026-03-06,East,Eastfield,Business,Pallet,2,2,0,On time
+BPL-10836,2026-03-06,North,Ashvale,Consumer,Small parcel,5,5,0,On time
+BPL-10869,2026-03-06,Central,Midholt,Business,Large parcel,3,3,0,On time
+BPL-11018,2026-03-06,West,Wrenford,Business,Small parcel,2,2,0,On time
+BPL-11026,2026-03-06,North,Caldmoor,Business,Large parcel,4,4,0,On time
+BPL-11037,2026-03-06,North,Ashvale,Business,Large parcel,3,3,0,On time
+BPL-11057,2026-03-06,North,Caldmoor,Business,Furniture,3,3,0,On time
+BPL-11094,2026-03-06,North,Ashvale,Consumer,Large parcel,3,3,0,On time
+BPL-11159,2026-03-06,Central,Midholt,Business,Small parcel,4,4,0,On time
+BPL-11170,2026-03-06,Central,Midholt,Business,Furniture,3,3,0,On time
+BPL-10002,2026-03-07,Central,Midholt,Business,Large parcel,3,4,1,Late
+BPL-10084,2026-03-07,West,Wrenford,Business,Small parcel,3,3,0,On time
+BPL-10315,2026-03-07,South,Brenholt,Business,Pallet,3,3,0,On time
+BPL-10333,2026-03-07,North,Ashvale,Business,Large parcel,5,6,1,Late
+BPL-10469,2026-03-07,East,Eastfield,Consumer,Large parcel,3,3,0,On time
+BPL-10816,2026-03-07,East,Eastfield,Consumer,Small parcel,4,4,0,On time
+BPL-10855,2026-03-07,East,Eastfield,Business,Small parcel,4,4,0,On time
+BPL-10940,2026-03-07,West,Wrenford,Consumer,Large parcel,3,3,0,On time
+BPL-10975,2026-03-07,West,Wrenford,Consumer,Pallet,3,3,0,On time
+BPL-11131,2026-03-07,North,Caldmoor,Consumer,Small parcel,5,5,0,On time
+BPL-10022,2026-03-09,Central,Midholt,Business,Large parcel,2,3,1,Late
+BPL-10080,2026-03-09,North,Caldmoor,Consumer,Pallet,4,4,0,On time
+BPL-10090,2026-03-09,South,Brenholt,Business,Small parcel,4,4,0,On time
+BPL-10096,2026-03-09,North,Ashvale,Consumer,Pallet,3,3,0,On time
+BPL-10145,2026-03-09,East,Eastfield,Business,Small parcel,5,5,0,On time
+BPL-10162,2026-03-09,North,Caldmoor,Business,Small parcel,4,4,0,On time
+BPL-10170,2026-03-09,North,Ashvale,Business,Pallet,2,2,0,On time
+BPL-10196,2026-03-09,South,Brenholt,Business,Pallet,2,2,0,On time
+BPL-10222,2026-03-09,Central,Midholt,Business,Pallet,5,5,0,On time
+BPL-10249,2026-03-09,Central,Midholt,Consumer,Small parcel,2,2,0,On time
+BPL-10292,2026-03-09,East,Eastfield,Consumer,Small parcel,4,4,0,On time
+BPL-10350,2026-03-09,South,Southmere,Business,Pallet,4,4,0,On time
+BPL-10396,2026-03-09,West,Wrenford,Business,Small parcel,2,2,0,On time
+BPL-10431,2026-03-09,North,Ashvale,Consumer,Small parcel,3,3,0,On time
+BPL-10465,2026-03-09,Central,Midholt,Business,Large parcel,4,4,0,On time
+BPL-10536,2026-03-09,Central,Midholt,Consumer,Large parcel,2,2,0,On time
+BPL-10583,2026-03-09,North,Ashvale,Business,Large parcel,4,4,0,On time
+BPL-10654,2026-03-09,West,Wrenford,Consumer,Small parcel,4,4,0,On time
+BPL-10705,2026-03-09,North,Ashvale,Consumer,Small parcel,4,6,2,Late
+BPL-10714,2026-03-09,South,Southmere,Business,Small parcel,3,4,1,Late
+BPL-10849,2026-03-09,East,Eastfield,Consumer,Small parcel,4,4,0,On time
+BPL-10871,2026-03-09,West,Wrenford,Business,Furniture,3,3,0,On time
+BPL-10930,2026-03-09,Central,Midholt,Consumer,Small parcel,3,3,0,On time
+BPL-10966,2026-03-09,Central,Midholt,Business,Large parcel,4,4,0,On time
+BPL-10978,2026-03-09,East,Eastfield,Consumer,Small parcel,3,3,0,On time
+BPL-11070,2026-03-09,North,Ashvale,Business,Small parcel,2,2,0,On time
+BPL-11111,2026-03-09,East,Eastfield,Business,Small parcel,3,3,0,On time
+BPL-11139,2026-03-09,West,Wrenford,Business,Small parcel,2,2,0,On time
+BPL-11144,2026-03-09,North,Caldmoor,Consumer,Small parcel,2,2,0,On time
+BPL-11164,2026-03-09,North,Caldmoor,Business,Pallet,3,3,0,On time
+BPL-11175,2026-03-09,Central,Midholt,Consumer,Furniture,2,2,0,On time
+BPL-11220,2026-03-09,West,Wrenford,Business,Furniture,2,2,0,On time
+BPL-10001,2026-03-10,East,Eastfield,Business,Pallet,4,4,0,On time
+BPL-10027,2026-03-10,Central,Midholt,Business,Small parcel,3,3,0,On time
+BPL-10063,2026-03-10,North,Ashvale,Business,Furniture,4,4,0,On time
+BPL-10067,2026-03-10,North,Caldmoor,Business,Small parcel,2,2,0,On time
+BPL-10093,2026-03-10,South,Brenholt,Consumer,Large parcel,3,3,0,On time
+BPL-10149,2026-03-10,North,Ashvale,Consumer,Small parcel,2,2,0,On time
+BPL-10150,2026-03-10,North,Caldmoor,Business,Small parcel,4,4,0,On time
+BPL-10154,2026-03-10,South,Brenholt,Business,Small parcel,2,2,0,On time
+BPL-10159,2026-03-10,North,Ashvale,Business,Pallet,3,3,0,On time
+BPL-10188,2026-03-10,North,Caldmoor,Business,Large parcel,3,3,0,On time
+BPL-10239,2026-03-10,Central,Midholt,Business,Small parcel,4,4,0,On time
+BPL-10344,2026-03-10,East,Eastfield,Business,Large parcel,2,2,0,On time
+BPL-10354,2026-03-10,North,Caldmoor,Consumer,Furniture,4,5,1,Late
+BPL-10473,2026-03-10,South,Southmere,Consumer,Large parcel,3,3,0,On time
+BPL-10507,2026-03-10,South,Southmere,Business,Furniture,2,2,0,On time
+BPL-10591,2026-03-10,Central,Midholt,Consumer,Small parcel,2,2,0,On time
+BPL-10694,2026-03-10,South,Southmere,Business,Small parcel,5,8,3,Late
+BPL-10728,2026-03-10,Central,Midholt,Consumer,Pallet,3,3,0,On time
+BPL-10742,2026-03-10,North,Caldmoor,Consumer,Large parcel,2,2,0,On time
+BPL-10806,2026-03-10,North,Ashvale,Business,Large parcel,3,10,7,Late
+BPL-10812,2026-03-10,East,Eastfield,Consumer,Large parcel,5,5,0,On time
+BPL-10818,2026-03-10,East,Eastfield,Consumer,Small parcel,3,3,0,On time
+BPL-10915,2026-03-10,Central,Midholt,Business,Small parcel,3,3,0,On time
+BPL-11008,2026-03-10,North,Ashvale,Business,Small parcel,4,4,0,On time
+BPL-11071,2026-03-10,West,Wrenford,Consumer,Furniture,4,4,0,On time
+BPL-11163,2026-03-10,North,Caldmoor,Business,Pallet,3,3,0,On time
+BPL-11168,2026-03-10,North,Ashvale,Consumer,Small parcel,3,4,1,Late
+BPL-11184,2026-03-10,Central,Midholt,Consumer,Large parcel,3,3,0,On time
+BPL-11214,2026-03-10,East,Eastfield,Business,Small parcel,2,2,0,On time
+BPL-10012,2026-03-11,West,Wrenford,Consumer,Furniture,2,4,2,Late
+BPL-10101,2026-03-11,West,Wrenford,Business,Large parcel,5,5,0,On time
+BPL-10166,2026-03-11,South,Southmere,Consumer,Pallet,2,2,0,On time
+BPL-10179,2026-03-11,East,Eastfield,Consumer,Pallet,3,3,0,On time
+BPL-10242,2026-03-11,South,Southmere,Business,Large parcel,2,2,0,On time
+BPL-10397,2026-03-11,South,Brenholt,Consumer,Small parcel,2,2,0,On time
+BPL-10404,2026-03-11,South,Brenholt,Business,Small parcel,2,2,0,On time
+BPL-10520,2026-03-11,North,Caldmoor,Business,Pallet,5,5,0,On time
+BPL-10556,2026-03-11,North,Ashvale,Business,Large parcel,2,2,0,On time
+BPL-10650,2026-03-11,East,Eastfield,Business,Small parcel,2,2,0,On time
+BPL-10665,2026-03-11,North,Caldmoor,Consumer,Large parcel,4,4,0,On time
+BPL-10677,2026-03-11,Central,Midholt,Consumer,Small parcel,4,4,0,On time
+BPL-10715,2026-03-11,North,Ashvale,Consumer,Pallet,2,2,0,On time
+BPL-10755,2026-03-11,West,Wrenford,Business,Small parcel,3,3,0,On time
+BPL-10792,2026-03-11,West,Wrenford,Business,Small parcel,4,4,0,On time
+BPL-10817,2026-03-11,Central,Midholt,Business,Small parcel,3,3,0,On time
+BPL-10825,2026-03-11,North,Ashvale,Consumer,Large parcel,3,3,0,On time
+BPL-10897,2026-03-11,South,Southmere,Consumer,Pallet,2,2,0,On time
+BPL-10922,2026-03-11,South,Brenholt,Business,Small parcel,2,2,0,On time
+BPL-11046,2026-03-11,East,Eastfield,Business,Pallet,4,4,0,On time
+BPL-11142,2026-03-11,North,Ashvale,Business,Small parcel,4,5,1,Late
+BPL-11152,2026-03-11,North,Ashvale,Consumer,Large parcel,3,3,0,On time
+BPL-11194,2026-03-11,Central,Midholt,Business,Small parcel,4,4,0,On time
+BPL-11212,2026-03-11,Central,Midholt,Consumer,Furniture,2,4,2,Late
+BPL-11235,2026-03-11,North,Ashvale,Business,Small parcel,3,7,4,Late
+BPL-11240,2026-03-11,West,Wrenford,Consumer,Pallet,4,5,1,Late
+BPL-10046,2026-03-12,South,Brenholt,Business,Furniture,5,5,0,On time
+BPL-10173,2026-03-12,East,Eastfield,Business,Small parcel,4,4,0,On time
+BPL-10213,2026-03-12,North,Caldmoor,Consumer,Small parcel,4,4,0,On time
+BPL-10244,2026-03-12,East,Eastfield,Consumer,Small parcel,3,3,0,On time
+BPL-10259,2026-03-12,East,Eastfield,Consumer,Small parcel,3,3,0,On time
+BPL-10346,2026-03-12,West,Wrenford,Business,Pallet,2,5,3,Late
+BPL-10351,2026-03-12,West,Wrenford,Consumer,Pallet,3,3,0,On time
+BPL-10447,2026-03-12,East,Eastfield,Business,Pallet,2,2,0,On time
+BPL-10451,2026-03-12,West,Wrenford,Business,Small parcel,4,4,0,On time
+BPL-10472,2026-03-12,South,Brenholt,Consumer,Small parcel,2,7,5,Late
+BPL-10522,2026-03-12,East,Eastfield,Consumer,Large parcel,3,3,0,On time
+BPL-10542,2026-03-12,South,Brenholt,Business,Large parcel,2,2,0,On time
+BPL-10549,2026-03-12,Central,Midholt,Business,Pallet,2,2,0,On time
+BPL-10559,2026-03-12,North,Ashvale,Business,Furniture,2,7,5,Late
+BPL-10574,2026-03-12,West,Wrenford,Consumer,Large parcel,2,2,0,On time
+BPL-10625,2026-03-12,North,Caldmoor,Business,Large parcel,3,7,4,Late
+BPL-10644,2026-03-12,North,Caldmoor,Consumer,Large parcel,4,4,0,On time
+BPL-10670,2026-03-12,North,Caldmoor,Business,Small parcel,2,2,0,On time
+BPL-10676,2026-03-12,South,Brenholt,Consumer,Large parcel,3,3,0,On time
+BPL-10698,2026-03-12,West,Wrenford,Business,Small parcel,3,3,0,On time
+BPL-10800,2026-03-12,South,Brenholt,Business,Pallet,4,4,0,On time
+BPL-10864,2026-03-12,North,Ashvale,Consumer,Small parcel,2,2,0,On time
+BPL-10878,2026-03-12,Central,Midholt,Business,Pallet,2,2,0,On time
+BPL-10892,2026-03-12,Central,Midholt,Business,Large parcel,2,5,3,Late
+BPL-10924,2026-03-12,Central,Midholt,Business,Large parcel,3,3,0,On time
+BPL-10993,2026-03-12,East,Eastfield,Consumer,Pallet,4,4,0,On time
+BPL-10998,2026-03-12,North,Caldmoor,Business,Small parcel,2,5,3,Late
+BPL-11004,2026-03-12,South,Brenholt,Business,Pallet,4,4,0,On time
+BPL-11116,2026-03-12,West,Wrenford,Consumer,Small parcel,4,4,0,On time
+BPL-10085,2026-03-13,East,Eastfield,Business,Small parcel,3,3,0,On time
+BPL-10164,2026-03-13,West,Wrenford,Business,Furniture,4,4,0,On time
+BPL-10212,2026-03-13,West,Wrenford,Consumer,Large parcel,3,3,0,On time
+BPL-10220,2026-03-13,East,Eastfield,Business,Small parcel,4,4,0,On time
+BPL-10280,2026-03-13,West,Wrenford,Business,Large parcel,5,5,0,On time
+BPL-10325,2026-03-13,South,Southmere,Consumer,Small parcel,4,4,0,On time
+BPL-10385,2026-03-13,East,Eastfield,Consumer,Large parcel,2,2,0,On time
+BPL-10398,2026-03-13,South,Brenholt,Business,Large parcel,2,2,0,On time
+BPL-10417,2026-03-13,North,Ashvale,Business,Pallet,4,4,0,On time
+BPL-10418,2026-03-13,Central,Midholt,Consumer,Small parcel,3,3,0,On time
+BPL-10432,2026-03-13,East,Eastfield,Business,Small parcel,3,3,0,On time
+BPL-10436,2026-03-13,East,Eastfield,Consumer,Small parcel,5,5,0,On time
+BPL-10453,2026-03-13,Central,Midholt,Business,Large parcel,3,4,1,Late
+BPL-10484,2026-03-13,Central,Midholt,Business,Large parcel,4,4,0,On time
+BPL-10489,2026-03-13,North,Caldmoor,Consumer,Pallet,3,3,0,On time
+BPL-10544,2026-03-13,South,Southmere,Business,Pallet,3,4,1,Late
+BPL-10601,2026-03-13,North,Ashvale,Consumer,Large parcel,5,6,1,Late
+BPL-10769,2026-03-13,North,Caldmoor,Business,Small parcel,3,5,2,Late
+BPL-10823,2026-03-13,East,Eastfield,Business,Pallet,4,4,0,On time
+BPL-10845,2026-03-13,East,Eastfield,Consumer,Large parcel,4,4,0,On time
+BPL-10916,2026-03-13,North,Caldmoor,Business,Pallet,3,4,1,Late
+BPL-10943,2026-03-13,North,Ashvale,Consumer,Small parcel,4,4,0,On time
+BPL-10999,2026-03-13,North,Caldmoor,Business,Large parcel,2,3,1,Late
+BPL-11102,2026-03-13,East,Eastfield,Business,Furniture,3,3,0,On time
+BPL-11162,2026-03-13,West,Wrenford,Consumer,Furniture,4,4,0,On time
+BPL-11195,2026-03-13,East,Eastfield,Business,Small parcel,3,3,0,On time
+BPL-11208,2026-03-13,South,Southmere,Consumer,Large parcel,2,2,0,On time
+BPL-10134,2026-03-14,East,Eastfield,Business,Small parcel,3,3,0,On time
+BPL-10182,2026-03-14,East,Eastfield,Consumer,Large parcel,3,3,0,On time
+BPL-10209,2026-03-14,East,Eastfield,Consumer,Small parcel,4,6,2,Late
+BPL-10466,2026-03-14,South,Brenholt,Business,Pallet,5,5,0,On time
+BPL-10501,2026-03-14,Central,Midholt,Consumer,Small parcel,4,4,0,On time
+BPL-10541,2026-03-14,North,Ashvale,Consumer,Small parcel,3,3,0,On time
+BPL-10631,2026-03-14,South,Southmere,Business,Pallet,3,3,0,On time
+BPL-10799,2026-03-14,South,Brenholt,Consumer,Large parcel,2,2,0,On time
+BPL-10831,2026-03-14,East,Eastfield,Consumer,Pallet,3,3,0,On time
+BPL-10912,2026-03-14,Central,Midholt,Consumer,Furniture,4,6,2,Late
+BPL-10950,2026-03-14,North,Ashvale,Business,Large parcel,4,5,1,Late
+BPL-11228,2026-03-14,South,Brenholt,Consumer,Pallet,2,2,0,On time
+BPL-10013,2026-03-16,South,Southmere,Business,Furniture,5,6,1,Late
+BPL-10049,2026-03-16,North,Caldmoor,Consumer,Small parcel,2,2,0,On time
+BPL-10104,2026-03-16,Central,Midholt,Business,Large parcel,5,5,0,On time
+BPL-10190,2026-03-16,Central,Midholt,Business,Furniture,5,6,1,Late
+BPL-10197,2026-03-16,South,Brenholt,Business,Pallet,4,4,0,On time
+BPL-10227,2026-03-16,North,Ashvale,Consumer,Small parcel,3,3,0,On time
+BPL-10285,2026-03-16,Central,Midholt,Consumer,Small parcel,4,4,0,On time
+BPL-10296,2026-03-16,North,Caldmoor,Business,Small parcel,3,3,0,On time
+BPL-10313,2026-03-16,North,Caldmoor,Business,Pallet,3,3,0,On time
+BPL-10391,2026-03-16,Central,Midholt,Business,Pallet,4,4,0,On time
+BPL-10433,2026-03-16,North,Ashvale,Business,Small parcel,4,4,0,On time
+BPL-10463,2026-03-16,Central,Midholt,Business,Large parcel,4,4,0,On time
+BPL-10514,2026-03-16,North,Caldmoor,Consumer,Small parcel,4,4,0,On time
+BPL-10554,2026-03-16,West,Wrenford,Business,Large parcel,3,3,0,On time
+BPL-10672,2026-03-16,South,Brenholt,Consumer,Furniture,2,2,0,On time
+BPL-10681,2026-03-16,Central,Midholt,Business,Large parcel,2,2,0,On time
+BPL-10758,2026-03-16,South,Southmere,Consumer,Large parcel,3,3,0,On time
+BPL-10796,2026-03-16,West,Wrenford,Consumer,Small parcel,4,4,0,On time
+BPL-10797,2026-03-16,North,Caldmoor,Business,Pallet,2,2,0,On time
+BPL-10839,2026-03-16,South,Southmere,Consumer,Large parcel,2,3,1,Late
+BPL-10848,2026-03-16,Central,Midholt,Business,Small parcel,4,4,0,On time
+BPL-10851,2026-03-16,West,Wrenford,Business,Small parcel,2,2,0,On time
+BPL-10914,2026-03-16,South,Southmere,Business,Pallet,4,4,0,On time
+BPL-11014,2026-03-16,South,Brenholt,Business,Small parcel,4,4,0,On time
+BPL-11100,2026-03-16,East,Eastfield,Consumer,Pallet,3,3,0,On time
+BPL-11137,2026-03-16,West,Wrenford,Consumer,Small parcel,5,5,0,On time
+BPL-11146,2026-03-16,North,Ashvale,Consumer,Pallet,4,7,3,Late
+BPL-11236,2026-03-16,West,Wrenford,Consumer,Large parcel,2,2,0,On time
+BPL-10059,2026-03-17,South,Southmere,Consumer,Small parcel,3,3,0,On time
+BPL-10087,2026-03-17,North,Ashvale,Business,Pallet,4,4,0,On time
+BPL-10174,2026-03-17,Central,Midholt,Consumer,Small parcel,3,3,0,On time
+BPL-10198,2026-03-17,Central,Midholt,Business,Small parcel,3,4,1,Late
+BPL-10253,2026-03-17,Central,Midholt,Business,Large parcel,2,2,0,On time
+BPL-10267,2026-03-17,North,Ashvale,Business,Small parcel,2,2,0,On time
+BPL-10342,2026-03-17,Central,Midholt,Business,Large parcel,3,3,0,On time
+BPL-10349,2026-03-17,West,Wrenford,Consumer,Large parcel,2,2,0,On time
+BPL-10387,2026-03-17,South,Southmere,Consumer,Small parcel,3,3,0,On time
+BPL-10390,2026-03-17,Central,Midholt,Business,Small parcel,3,3,0,On time
+BPL-10393,2026-03-17,North,Ashvale,Consumer,Large parcel,2,2,0,On time
+BPL-10421,2026-03-17,East,Eastfield,Consumer,Small parcel,3,3,0,On time
+BPL-10448,2026-03-17,South,Brenholt,Consumer,Small parcel,2,3,1,Late
+BPL-10471,2026-03-17,East,Eastfield,Consumer,Large parcel,2,2,0,On time
+BPL-10524,2026-03-17,East,Eastfield,Business,Small parcel,5,5,0,On time
+BPL-10739,2026-03-17,Central,Midholt,Consumer,Pallet,3,3,0,On time
+BPL-10781,2026-03-17,West,Wrenford,Consumer,Furniture,4,5,1,Late
+BPL-10803,2026-03-17,East,Eastfield,Consumer,Small parcel,3,3,0,On time
+BPL-10877,2026-03-17,South,Southmere,Business,Small parcel,3,3,0,On time
+BPL-10901,2026-03-17,West,Wrenford,Consumer,Large parcel,2,2,0,On time
+BPL-10902,2026-03-17,East,Eastfield,Consumer,Furniture,4,4,0,On time
+BPL-10929,2026-03-17,East,Eastfield,Consumer,Large parcel,4,4,0,On time
+BPL-10934,2026-03-17,Central,Midholt,Business,Small parcel,5,5,0,On time
+BPL-11040,2026-03-17,Central,Midholt,Business,Large parcel,3,3,0,On time
+BPL-11096,2026-03-17,North,Ashvale,Consumer,Small parcel,3,4,1,Late
+BPL-11097,2026-03-17,South,Brenholt,Consumer,Small parcel,5,5,0,On time
+BPL-11134,2026-03-17,Central,Midholt,Business,Large parcel,2,2,0,On time
+BPL-11165,2026-03-17,East,Eastfield,Consumer,Furniture,3,3,0,On time
+BPL-10037,2026-03-18,East,Eastfield,Business,Small parcel,2,2,0,On time
+BPL-10042,2026-03-18,North,Caldmoor,Consumer,Pallet,2,2,0,On time
+BPL-10051,2026-03-18,West,Wrenford,Business,Furniture,2,2,0,On time
+BPL-10100,2026-03-18,West,Wrenford,Business,Small parcel,4,4,0,On time
+BPL-10121,2026-03-18,West,Wrenford,Consumer,Small parcel,3,3,0,On time
+BPL-10132,2026-03-18,West,Wrenford,Business,Small parcel,3,3,0,On time
+BPL-10195,2026-03-18,North,Ashvale,Business,Pallet,2,2,0,On time
+BPL-10265,2026-03-18,South,Brenholt,Consumer,Small parcel,4,5,1,Late
+BPL-10373,2026-03-18,West,Wrenford,Business,Small parcel,2,2,0,On time
+BPL-10459,2026-03-18,North,Ashvale,Consumer,Large parcel,5,5,0,On time
+BPL-10483,2026-03-18,West,Wrenford,Business,Pallet,3,3,0,On time
+BPL-10761,2026-03-18,Central,Midholt,Business,Small parcel,3,3,0,On time
+BPL-10766,2026-03-18,East,Eastfield,Consumer,Furniture,2,2,0,On time
+BPL-10890,2026-03-18,Central,Midholt,Consumer,Pallet,4,4,0,On time
+BPL-11059,2026-03-18,West,Wrenford,Consumer,Furniture,2,2,0,On time
+BPL-11114,2026-03-18,South,Brenholt,Consumer,Large parcel,3,3,0,On time
+BPL-11202,2026-03-18,East,Eastfield,Consumer,Small parcel,5,5,0,On time
+BPL-11224,2026-03-18,West,Wrenford,Consumer,Pallet,4,4,0,On time
+BPL-10050,2026-03-19,South,Southmere,Consumer,Pallet,3,3,0,On time
+BPL-10086,2026-03-19,North,Caldmoor,Consumer,Furniture,3,3,0,On time
+BPL-10105,2026-03-19,East,Eastfield,Consumer,Furniture,3,3,0,On time
+BPL-10143,2026-03-19,North,Caldmoor,Consumer,Large parcel,2,2,0,On time
+BPL-10148,2026-03-19,South,Brenholt,Consumer,Pallet,4,5,1,Late
+BPL-10257,2026-03-19,West,Wrenford,Consumer,Small parcel,5,5,0,On time
+BPL-10319,2026-03-19,East,Eastfield,Business,Large parcel,3,3,0,On time
+BPL-10338,2026-03-19,North,Caldmoor,Consumer,Small parcel,4,4,0,On time
+BPL-10362,2026-03-19,South,Brenholt,Business,Furniture,2,2,0,On time
+BPL-10452,2026-03-19,North,Ashvale,Consumer,Large parcel,3,3,0,On time
+BPL-10454,2026-03-19,West,Wrenford,Consumer,Pallet,3,3,0,On time
+BPL-10468,2026-03-19,Central,Midholt,Business,Large parcel,2,2,0,On time
+BPL-10594,2026-03-19,South,Southmere,Business,Small parcel,3,3,0,On time
+BPL-10610,2026-03-19,South,Southmere,Consumer,Large parcel,3,8,5,Late
+BPL-10678,2026-03-19,Central,Midholt,Business,Furniture,2,3,1,Late
+BPL-10814,2026-03-19,North,Caldmoor,Business,Furniture,2,3,1,Late
+BPL-10879,2026-03-19,South,Southmere,Consumer,Large parcel,2,2,0,On time
+BPL-10899,2026-03-19,North,Caldmoor,Business,Large parcel,4,4,0,On time
+BPL-11055,2026-03-19,South,Southmere,Business,Small parcel,3,3,0,On time
+BPL-11156,2026-03-19,North,Caldmoor,Consumer,Pallet,3,3,0,On time
+BPL-11174,2026-03-19,South,Southmere,Consumer,Small parcel,2,2,0,On time
+BPL-11206,2026-03-19,East,Eastfield,Business,Large parcel,3,3,0,On time
+BPL-11219,2026-03-19,East,Eastfield,Business,Small parcel,5,5,0,On time
+BPL-10040,2026-03-20,South,Brenholt,Business,Pallet,3,3,0,On time
+BPL-10155,2026-03-20,East,Eastfield,Consumer,Small parcel,3,3,0,On time
+BPL-10235,2026-03-20,North,Caldmoor,Business,Small parcel,5,5,0,On time
+BPL-10260,2026-03-20,Central,Midholt,Consumer,Large parcel,3,3,0,On time
+BPL-10270,2026-03-20,Central,Midholt,Consumer,Large parcel,3,3,0,On time
+BPL-10359,2026-03-20,South,Brenholt,Business,Large parcel,3,3,0,On time
+BPL-10386,2026-03-20,North,Caldmoor,Business,Small parcel,4,5,1,Late
+BPL-10441,2026-03-20,Central,Midholt,Business,Large parcel,4,4,0,On time
+BPL-10456,2026-03-20,Central,Midholt,Consumer,Large parcel,2,3,1,Late
+BPL-10511,2026-03-20,East,Eastfield,Consumer,Large parcel,4,4,0,On time
+BPL-10602,2026-03-20,East,Eastfield,Business,Furniture,3,3,0,On time
+BPL-10614,2026-03-20,West,Wrenford,Business,Small parcel,3,3,0,On time
+BPL-10632,2026-03-20,North,Ashvale,Business,Large parcel,3,3,0,On time
+BPL-10686,2026-03-20,West,Wrenford,Business,Small parcel,3,3,0,On time
+BPL-10759,2026-03-20,East,Eastfield,Business,Large parcel,5,5,0,On time
+BPL-10840,2026-03-20,Central,Midholt,Consumer,Small parcel,3,3,0,On time
+BPL-10857,2026-03-20,North,Ashvale,Consumer,Large parcel,2,2,0,On time
+BPL-10875,2026-03-20,East,Eastfield,Business,Large parcel,3,4,1,Late
+BPL-10923,2026-03-20,Central,Midholt,Consumer,Pallet,5,5,0,On time
+BPL-10933,2026-03-20,South,Brenholt,Business,Small parcel,3,4,1,Late
+BPL-10935,2026-03-20,North,Ashvale,Consumer,Small parcel,3,3,0,On time
+BPL-10987,2026-03-20,East,Eastfield,Business,Small parcel,2,2,0,On time
+BPL-11035,2026-03-20,West,Wrenford,Consumer,Large parcel,3,5,2,Late
+BPL-11183,2026-03-20,Central,Midholt,Business,Large parcel,3,3,0,On time
+BPL-10201,2026-03-21,Central,Midholt,Business,Small parcel,2,2,0,On time
+BPL-10269,2026-03-21,South,Brenholt,Business,Small parcel,4,4,0,On time
+BPL-10327,2026-03-21,West,Wrenford,Business,Large parcel,3,3,0,On time
+BPL-10366,2026-03-21,West,Wrenford,Business,Small parcel,4,4,0,On time
+BPL-10370,2026-03-21,North,Caldmoor,Consumer,Pallet,3,4,1,Late
+BPL-10435,2026-03-21,East,Eastfield,Business,Large parcel,5,5,0,On time
+BPL-10444,2026-03-21,South,Southmere,Consumer,Small parcel,4,4,0,On time
+BPL-10903,2026-03-21,Central,Midholt,Consumer,Furniture,4,4,0,On time
+BPL-10908,2026-03-21,South,Brenholt,Business,Small parcel,2,2,0,On time
+BPL-11065,2026-03-21,West,Wrenford,Consumer,Pallet,2,2,0,On time
+BPL-11068,2026-03-21,East,Eastfield,Business,Large parcel,2,2,0,On time
+BPL-11118,2026-03-21,West,Wrenford,Business,Small parcel,2,2,0,On time
+BPL-10004,2026-03-23,North,Caldmoor,Business,Small parcel,2,2,0,On time
+BPL-10081,2026-03-23,North,Caldmoor,Business,Large parcel,2,2,0,On time
+BPL-10089,2026-03-23,South,Southmere,Consumer,Large parcel,3,3,0,On time
+BPL-10206,2026-03-23,South,Brenholt,Consumer,Pallet,2,2,0,On time
+BPL-10233,2026-03-23,West,Wrenford,Business,Large parcel,3,3,0,On time
+BPL-10252,2026-03-23,East,Eastfield,Business,Furniture,3,3,0,On time
+BPL-10336,2026-03-23,Central,Midholt,Consumer,Large parcel,3,3,0,On time
+BPL-10402,2026-03-23,West,Wrenford,Consumer,Furniture,2,2,0,On time
+BPL-10414,2026-03-23,North,Caldmoor,Consumer,Small parcel,4,4,0,On time
+BPL-10443,2026-03-23,South,Southmere,Consumer,Small parcel,4,5,1,Late
+BPL-10491,2026-03-23,West,Wrenford,Consumer,Furniture,3,3,0,On time
+BPL-10494,2026-03-23,Central,Midholt,Business,Pallet,5,6,1,Late
+BPL-10523,2026-03-23,North,Ashvale,Consumer,Furniture,3,5,2,Late
+BPL-10557,2026-03-23,West,Wrenford,Business,Large parcel,4,4,0,On time
+BPL-10674,2026-03-23,North,Ashvale,Business,Large parcel,3,5,2,Late
+BPL-10709,2026-03-23,Central,Midholt,Business,Large parcel,3,3,0,On time
+BPL-10721,2026-03-23,Central,Midholt,Business,Large parcel,3,4,1,Late
+BPL-10775,2026-03-23,North,Ashvale,Consumer,Small parcel,2,2,0,On time
+BPL-10785,2026-03-23,Central,Midholt,Consumer,Pallet,2,2,0,On time
+BPL-10963,2026-03-23,East,Eastfield,Business,Large parcel,4,4,0,On time
+BPL-11010,2026-03-23,Central,Midholt,Consumer,Small parcel,2,2,0,On time
+BPL-11031,2026-03-23,South,Southmere,Consumer,Pallet,3,3,0,On time
+BPL-11122,2026-03-23,North,Ashvale,Business,Small parcel,2,3,1,Late
+BPL-11125,2026-03-23,South,Southmere,Business,Large parcel,3,3,0,On time
+BPL-11173,2026-03-23,South,Brenholt,Business,Large parcel,3,3,0,On time
+BPL-10045,2026-03-24,Central,Midholt,Business,Small parcel,4,4,0,On time
+BPL-10161,2026-03-24,Central,Midholt,Consumer,Furniture,2,2,0,On time
+BPL-10203,2026-03-24,East,Eastfield,Business,Small parcel,2,2,0,On time
+BPL-10311,2026-03-24,West,Wrenford,Consumer,Pallet,2,2,0,On time
+BPL-10492,2026-03-24,East,Eastfield,Business,Large parcel,3,3,0,On time
+BPL-10509,2026-03-24,North,Ashvale,Business,Large parcel,5,7,2,Late
+BPL-10521,2026-03-24,West,Wrenford,Consumer,Large parcel,2,2,0,On time
+BPL-10550,2026-03-24,West,Wrenford,Business,Pallet,2,2,0,On time
+BPL-10645,2026-03-24,East,Eastfield,Consumer,Large parcel,5,5,0,On time
+BPL-10697,2026-03-24,East,Eastfield,Business,Small parcel,2,2,0,On time
+BPL-10711,2026-03-24,North,Caldmoor,Consumer,Pallet,2,5,3,Late
+BPL-10720,2026-03-24,South,Brenholt,Consumer,Furniture,3,3,0,On time
+BPL-10760,2026-03-24,West,Wrenford,Business,Small parcel,5,5,0,On time
+BPL-10774,2026-03-24,South,Southmere,Business,Small parcel,3,3,0,On time
+BPL-10790,2026-03-24,West,Wrenford,Consumer,Large parcel,3,3,0,On time
+BPL-10830,2026-03-24,South,Southmere,Business,Large parcel,2,4,2,Late
+BPL-10844,2026-03-24,West,Wrenford,Business,Small parcel,2,2,0,On time
+BPL-10956,2026-03-24,South,Southmere,Consumer,Small parcel,3,3,0,On time
+BPL-10973,2026-03-24,South,Southmere,Consumer,Furniture,2,2,0,On time
+BPL-11034,2026-03-24,North,Caldmoor,Business,Large parcel,3,3,0,On time
+BPL-11064,2026-03-24,South,Brenholt,Consumer,Large parcel,3,3,0,On time
+BPL-11090,2026-03-24,Central,Midholt,Business,Furniture,3,5,2,Late
+BPL-11148,2026-03-24,Central,Midholt,Consumer,Small parcel,4,4,0,On time
+BPL-10006,2026-03-25,North,Caldmoor,Consumer,Pallet,3,3,0,On time
+BPL-10044,2026-03-25,Central,Midholt,Business,Large parcel,4,4,0,On time
+BPL-10092,2026-03-25,East,Eastfield,Business,Pallet,2,4,2,Late
+BPL-10125,2026-03-25,North,Caldmoor,Business,Pallet,3,4,1,Late
+BPL-10137,2026-03-25,Central,Midholt,Consumer,Furniture,2,2,0,On time
+BPL-10189,2026-03-25,West,Wrenford,Business,Large parcel,2,2,0,On time
+BPL-10192,2026-03-25,North,Ashvale,Business,Pallet,3,4,1,Late
+BPL-10205,2026-03-25,South,Southmere,Business,Small parcel,2,5,3,Late
+BPL-10223,2026-03-25,North,Caldmoor,Consumer,Small parcel,3,3,0,On time
+BPL-10234,2026-03-25,West,Wrenford,Business,Furniture,3,4,1,Late
+BPL-10329,2026-03-25,Central,Midholt,Consumer,Large parcel,4,4,0,On time
+BPL-10339,2026-03-25,North,Ashvale,Business,Pallet,3,3,0,On time
+BPL-10517,2026-03-25,Central,Midholt,Consumer,Furniture,4,4,0,On time
+BPL-10551,2026-03-25,North,Caldmoor,Business,Small parcel,3,3,0,On time
+BPL-10570,2026-03-25,South,Brenholt,Business,Large parcel,2,2,0,On time
+BPL-10571,2026-03-25,East,Eastfield,Business,Pallet,3,3,0,On time
+BPL-10576,2026-03-25,East,Eastfield,Business,Small parcel,2,3,1,Late
+BPL-10579,2026-03-25,East,Eastfield,Consumer,Large parcel,2,3,1,Late
+BPL-10595,2026-03-25,South,Southmere,Business,Large parcel,3,3,0,On time
+BPL-10612,2026-03-25,East,Eastfield,Business,Large parcel,3,3,0,On time
+BPL-10626,2026-03-25,East,Eastfield,Business,Large parcel,4,4,0,On time
+BPL-10634,2026-03-25,North,Ashvale,Consumer,Large parcel,3,3,0,On time
+BPL-10635,2026-03-25,East,Eastfield,Consumer,Furniture,4,4,0,On time
+BPL-10667,2026-03-25,Central,Midholt,Business,Small parcel,4,7,3,Late
+BPL-10699,2026-03-25,West,Wrenford,Consumer,Furniture,5,6,1,Late
+BPL-10726,2026-03-25,Central,Midholt,Consumer,Pallet,3,3,0,On time
+BPL-10745,2026-03-25,West,Wrenford,Business,Small parcel,2,3,1,Late
+BPL-10833,2026-03-25,Central,Midholt,Consumer,Small parcel,3,4,1,Late
+BPL-10858,2026-03-25,North,Ashvale,Consumer,Furniture,4,6,2,Late
+BPL-10860,2026-03-25,North,Ashvale,Business,Large parcel,4,4,0,On time
+BPL-11042,2026-03-25,North,Caldmoor,Consumer,Large parcel,2,3,1,Late
+BPL-11053,2026-03-25,South,Southmere,Consumer,Large parcel,2,4,2,Late
+BPL-11141,2026-03-25,East,Eastfield,Business,Furniture,4,4,0,On time
+BPL-11226,2026-03-25,South,Southmere,Consumer,Small parcel,2,2,0,On time
+BPL-11239,2026-03-25,South,Brenholt,Business,Small parcel,5,5,0,On time
+BPL-10030,2026-03-26,Central,Midholt,Business,Small parcel,2,2,0,On time
+BPL-10048,2026-03-26,Central,Midholt,Consumer,Small parcel,4,4,0,On time
+BPL-10069,2026-03-26,Central,Midholt,Consumer,Pallet,3,3,0,On time
+BPL-10117,2026-03-26,North,Caldmoor,Consumer,Small parcel,3,4,1,Late
+BPL-10122,2026-03-26,East,Eastfield,Consumer,Pallet,5,5,0,On time
+BPL-10126,2026-03-26,West,Wrenford,Business,Small parcel,3,3,0,On time
+BPL-10129,2026-03-26,West,Wrenford,Business,Pallet,4,5,1,Late
+BPL-10165,2026-03-26,South,Brenholt,Consumer,Pallet,3,3,0,On time
+BPL-10194,2026-03-26,North,Caldmoor,Business,Large parcel,3,3,0,On time
+BPL-10216,2026-03-26,North,Ashvale,Business,Pallet,5,6,1,Late
+BPL-10255,2026-03-26,South,Southmere,Consumer,Small parcel,4,4,0,On time
+BPL-10279,2026-03-26,Central,Midholt,Consumer,Large parcel,3,3,0,On time
+BPL-10343,2026-03-26,West,Wrenford,Business,Small parcel,3,3,0,On time
+BPL-10383,2026-03-26,North,Ashvale,Business,Small parcel,5,10,5,Late
+BPL-10424,2026-03-26,West,Wrenford,Business,Furniture,3,3,0,On time
+BPL-10515,2026-03-26,North,Caldmoor,Business,Large parcel,3,3,0,On time
+BPL-10533,2026-03-26,South,Brenholt,Consumer,Small parcel,3,3,0,On time
+BPL-10553,2026-03-26,South,Southmere,Consumer,Large parcel,3,3,0,On time
+BPL-10608,2026-03-26,North,Ashvale,Consumer,Small parcel,3,4,1,Late
+BPL-10765,2026-03-26,Central,Midholt,Business,Pallet,3,3,0,On time
+BPL-10776,2026-03-26,West,Wrenford,Business,Small parcel,3,3,0,On time
+BPL-10873,2026-03-26,West,Wrenford,Business,Large parcel,3,5,2,Late
+BPL-10920,2026-03-26,Central,Midholt,Business,Small parcel,3,3,0,On time
+BPL-11001,2026-03-26,East,Eastfield,Consumer,Large parcel,5,5,0,On time
+BPL-11044,2026-03-26,South,Brenholt,Consumer,Small parcel,3,3,0,On time
+BPL-11069,2026-03-26,North,Caldmoor,Business,Small parcel,2,4,2,Late
+BPL-11108,2026-03-26,North,Caldmoor,Business,Large parcel,3,3,0,On time
+BPL-11126,2026-03-26,Central,Midholt,Consumer,Furniture,3,3,0,On time
+BPL-11140,2026-03-26,Central,Midholt,Business,Large parcel,3,4,1,Late
+BPL-11145,2026-03-26,East,Eastfield,Consumer,Large parcel,2,2,0,On time
+BPL-11169,2026-03-26,North,Caldmoor,Business,Small parcel,3,4,1,Late
+BPL-11177,2026-03-26,East,Eastfield,Consumer,Small parcel,2,2,0,On time
+BPL-10055,2026-03-27,West,Wrenford,Business,Pallet,4,4,0,On time
+BPL-10061,2026-03-27,East,Eastfield,Business,Pallet,2,2,0,On time
+BPL-10072,2026-03-27,Central,Midholt,Business,Furniture,3,3,0,On time
+BPL-10157,2026-03-27,South,Brenholt,Consumer,Small parcel,3,4,1,Late
+BPL-10266,2026-03-27,South,Brenholt,Consumer,Small parcel,4,4,0,On time
+BPL-10276,2026-03-27,South,Brenholt,Consumer,Large parcel,2,3,1,Late
+BPL-10429,2026-03-27,South,Southmere,Business,Small parcel,3,3,0,On time
+BPL-10455,2026-03-27,South,Southmere,Business,Small parcel,3,10,7,Late
+BPL-10496,2026-03-27,Central,Midholt,Consumer,Small parcel,3,3,0,On time
+BPL-10547,2026-03-27,East,Eastfield,Business,Large parcel,2,2,0,On time
+BPL-10573,2026-03-27,East,Eastfield,Consumer,Large parcel,4,4,0,On time
+BPL-10603,2026-03-27,Central,Midholt,Consumer,Large parcel,4,5,1,Late
+BPL-10607,2026-03-27,North,Caldmoor,Business,Large parcel,3,3,0,On time
+BPL-10615,2026-03-27,East,Eastfield,Consumer,Small parcel,2,2,0,On time
+BPL-10656,2026-03-27,North,Ashvale,Consumer,Small parcel,5,5,0,On time
+BPL-10657,2026-03-27,East,Eastfield,Business,Small parcel,2,2,0,On time
+BPL-10658,2026-03-27,East,Eastfield,Business,Large parcel,3,3,0,On time
+BPL-10659,2026-03-27,North,Ashvale,Business,Large parcel,3,5,2,Late
+BPL-10685,2026-03-27,South,Brenholt,Business,Pallet,5,6,1,Late
+BPL-10722,2026-03-27,Central,Midholt,Business,Small parcel,2,2,0,On time
+BPL-10733,2026-03-27,South,Brenholt,Business,Pallet,2,5,3,Late
+BPL-10863,2026-03-27,South,Brenholt,Business,Furniture,3,3,0,On time
+BPL-10866,2026-03-27,West,Wrenford,Consumer,Pallet,3,3,0,On time
+BPL-10883,2026-03-27,North,Caldmoor,Consumer,Small parcel,4,4,0,On time
+BPL-10952,2026-03-27,East,Eastfield,Consumer,Small parcel,2,4,2,Late
+BPL-10983,2026-03-27,North,Caldmoor,Business,Large parcel,4,4,0,On time
+BPL-11067,2026-03-27,East,Eastfield,Business,Furniture,2,2,0,On time
+BPL-11083,2026-03-27,East,Eastfield,Business,Small parcel,2,2,0,On time
+BPL-11105,2026-03-27,South,Southmere,Consumer,Small parcel,3,3,0,On time
+BPL-11110,2026-03-27,West,Wrenford,Business,Small parcel,5,5,0,On time
+BPL-11127,2026-03-27,Central,Midholt,Consumer,Small parcel,4,4,0,On time
+BPL-11154,2026-03-27,West,Wrenford,Consumer,Furniture,2,3,1,Late
+BPL-10025,2026-03-28,Central,Midholt,Business,Small parcel,2,2,0,On time
+BPL-10074,2026-03-28,South,Southmere,Consumer,Small parcel,2,4,2,Late
+BPL-10112,2026-03-28,West,Wrenford,Business,Small parcel,5,5,0,On time
+BPL-10295,2026-03-28,West,Wrenford,Business,Furniture,4,4,0,On time
+BPL-10502,2026-03-28,Central,Midholt,Business,Pallet,3,3,0,On time
+BPL-10558,2026-03-28,East,Eastfield,Consumer,Large parcel,2,2,0,On time
+BPL-10837,2026-03-28,South,Brenholt,Consumer,Small parcel,3,3,0,On time
+BPL-10094,2026-03-30,North,Ashvale,Business,Large parcel,3,3,0,On time
+BPL-10097,2026-03-30,East,Eastfield,Business,Pallet,2,2,0,On time
+BPL-10124,2026-03-30,South,Brenholt,Business,Pallet,2,2,0,On time
+BPL-10210,2026-03-30,South,Southmere,Business,Large parcel,4,4,0,On time
+BPL-10274,2026-03-30,East,Eastfield,Consumer,Small parcel,2,2,0,On time
+BPL-10284,2026-03-30,West,Wrenford,Business,Small parcel,2,2,0,On time
+BPL-10334,2026-03-30,South,Brenholt,Business,Large parcel,4,4,0,On time
+BPL-10361,2026-03-30,Central,Midholt,Consumer,Small parcel,3,3,0,On time
+BPL-10368,2026-03-30,West,Wrenford,Consumer,Furniture,4,5,1,Late
+BPL-10394,2026-03-30,Central,Midholt,Consumer,Pallet,2,3,1,Late
+BPL-10445,2026-03-30,West,Wrenford,Consumer,Small parcel,4,4,0,On time
+BPL-10477,2026-03-30,West,Wrenford,Business,Small parcel,3,3,0,On time
+BPL-10495,2026-03-30,East,Eastfield,Business,Pallet,4,4,0,On time
+BPL-10605,2026-03-30,Central,Midholt,Business,Pallet,3,3,0,On time
+BPL-10735,2026-03-30,Central,Midholt,Consumer,Pallet,3,3,0,On time
+BPL-10756,2026-03-30,Central,Midholt,Business,Pallet,4,4,0,On time
+BPL-10777,2026-03-30,South,Brenholt,Business,Large parcel,4,5,1,Late
+BPL-10786,2026-03-30,West,Wrenford,Consumer,Large parcel,2,2,0,On time
+BPL-10850,2026-03-30,East,Eastfield,Business,Large parcel,4,4,0,On time
+BPL-11022,2026-03-30,North,Ashvale,Consumer,Small parcel,3,3,0,On time
+BPL-11052,2026-03-30,East,Eastfield,Consumer,Small parcel,4,4,0,On time
+BPL-11120,2026-03-30,North,Caldmoor,Consumer,Small parcel,3,4,1,Late
+BPL-10009,2026-03-31,East,Eastfield,Business,Large parcel,3,3,0,On time
+BPL-10016,2026-03-31,West,Wrenford,Business,Small parcel,2,2,0,On time
+BPL-10068,2026-03-31,North,Ashvale,Business,Small parcel,3,4,1,Late
+BPL-10127,2026-03-31,Central,Midholt,Consumer,Small parcel,2,5,3,Late
+BPL-10140,2026-03-31,South,Brenholt,Consumer,Large parcel,5,5,0,On time
+BPL-10304,2026-03-31,South,Southmere,Consumer,Small parcel,3,3,0,On time
+BPL-10395,2026-03-31,West,Wrenford,Business,Small parcel,3,4,1,Late
+BPL-10464,2026-03-31,West,Wrenford,Consumer,Small parcel,4,4,0,On time
+BPL-10562,2026-03-31,West,Wrenford,Consumer,Small parcel,3,4,1,Late
+BPL-10624,2026-03-31,Central,Midholt,Business,Pallet,4,6,2,Late
+BPL-10640,2026-03-31,North,Caldmoor,Consumer,Furniture,4,6,2,Late
+BPL-10669,2026-03-31,Central,Midholt,Business,Small parcel,3,3,0,On time
+BPL-10683,2026-03-31,North,Caldmoor,Business,Pallet,4,4,0,On time
+BPL-10687,2026-03-31,East,Eastfield,Consumer,Large parcel,4,4,0,On time
+BPL-10724,2026-03-31,West,Wrenford,Consumer,Furniture,3,6,3,Late
+BPL-10794,2026-03-31,South,Southmere,Consumer,Large parcel,2,2,0,On time
+BPL-10798,2026-03-31,North,Caldmoor,Consumer,Small parcel,2,2,0,On time
+BPL-10861,2026-03-31,North,Caldmoor,Business,Large parcel,3,9,6,Late
+BPL-10867,2026-03-31,Central,Midholt,Business,Large parcel,2,2,0,On time
+BPL-10886,2026-03-31,South,Southmere,Consumer,Small parcel,3,3,0,On time
+BPL-10939,2026-03-31,East,Eastfield,Business,Small parcel,3,3,0,On time
+BPL-10991,2026-03-31,Central,Midholt,Business,Pallet,4,4,0,On time
+BPL-11021,2026-03-31,South,Southmere,Consumer,Small parcel,3,3,0,On time
+BPL-11103,2026-03-31,Central,Midholt,Business,Large parcel,3,3,0,On time
+BPL-11150,2026-03-31,North,Ashvale,Consumer,Pallet,3,3,0,On time
+BPL-11180,2026-03-31,South,Brenholt,Business,Large parcel,2,2,0,On time
+BPL-11192,2026-03-31,East,Eastfield,Business,Small parcel,3,3,0,On time
+BPL-10065,2026-04-01,South,Southmere,Consumer,Furniture,3,3,0,On time
+BPL-10076,2026-04-01,North,Ashvale,Business,Large parcel,3,3,0,On time
+BPL-10158,2026-04-01,West,Wrenford,Consumer,Furniture,2,2,0,On time
+BPL-10288,2026-04-01,East,Eastfield,Business,Pallet,2,2,0,On time
+BPL-10323,2026-04-01,North,Caldmoor,Consumer,Large parcel,3,3,0,On time
+BPL-10405,2026-04-01,North,Caldmoor,Consumer,Large parcel,2,3,1,Late
+BPL-10427,2026-04-01,Central,Midholt,Consumer,Large parcel,4,4,0,On time
+BPL-10572,2026-04-01,South,Brenholt,Consumer,Small parcel,2,2,0,On time
+BPL-10587,2026-04-01,North,Caldmoor,Consumer,Small parcel,3,5,2,Late
+BPL-10622,2026-04-01,North,Caldmoor,Business,Pallet,2,2,0,On time
+BPL-10680,2026-04-01,South,Southmere,Consumer,Small parcel,4,4,0,On time
+BPL-10727,2026-04-01,West,Wrenford,Business,Large parcel,2,2,0,On time
+BPL-10730,2026-04-01,East,Eastfield,Business,Large parcel,3,3,0,On time
+BPL-10829,2026-04-01,West,Wrenford,Business,Small parcel,5,7,2,Late
+BPL-10842,2026-04-01,East,Eastfield,Consumer,Pallet,5,5,0,On time
+BPL-10919,2026-04-01,North,Ashvale,Consumer,Small parcel,5,5,0,On time
+BPL-10995,2026-04-01,East,Eastfield,Business,Furniture,3,5,2,Late
+BPL-11011,2026-04-01,South,Brenholt,Business,Large parcel,2,3,1,Late
+BPL-11025,2026-04-01,East,Eastfield,Business,Pallet,2,2,0,On time
+BPL-11049,2026-04-01,East,Eastfield,Business,Small parcel,4,4,0,On time
+BPL-11136,2026-04-01,Central,Midholt,Business,Small parcel,5,5,0,On time
+BPL-11153,2026-04-01,West,Wrenford,Business,Furniture,2,8,6,Late
+BPL-10024,2026-04-02,Central,Midholt,Business,Large parcel,2,2,0,On time
+BPL-10095,2026-04-02,North,Caldmoor,Business,Small parcel,2,2,0,On time
+BPL-10103,2026-04-02,West,Wrenford,Business,Furniture,3,3,0,On time
+BPL-10110,2026-04-02,South,Brenholt,Business,Small parcel,3,3,0,On time
+BPL-10141,2026-04-02,South,Brenholt,Business,Small parcel,2,2,0,On time
+BPL-10245,2026-04-02,Central,Midholt,Business,Large parcel,4,4,0,On time
+BPL-10264,2026-04-02,South,Southmere,Business,Furniture,4,6,2,Late
+BPL-10287,2026-04-02,South,Brenholt,Business,Large parcel,2,2,0,On time
+BPL-10294,2026-04-02,East,Eastfield,Business,Small parcel,3,3,0,On time
+BPL-10298,2026-04-02,North,Caldmoor,Consumer,Small parcel,2,2,0,On time
+BPL-10355,2026-04-02,South,Brenholt,Consumer,Pallet,2,2,0,On time
+BPL-10371,2026-04-02,East,Eastfield,Business,Large parcel,3,7,4,Late
+BPL-10620,2026-04-02,West,Wrenford,Business,Small parcel,2,2,0,On time
+BPL-10787,2026-04-02,North,Caldmoor,Business,Pallet,2,6,4,Late
+BPL-10802,2026-04-02,East,Eastfield,Consumer,Small parcel,4,4,0,On time
+BPL-10826,2026-04-02,North,Caldmoor,Business,Small parcel,4,4,0,On time
+BPL-10832,2026-04-02,West,Wrenford,Business,Furniture,3,3,0,On time
+BPL-10841,2026-04-02,West,Wrenford,Consumer,Small parcel,5,7,2,Late
+BPL-10870,2026-04-02,East,Eastfield,Consumer,Small parcel,3,3,0,On time
+BPL-10898,2026-04-02,South,Southmere,Consumer,Small parcel,3,3,0,On time
+BPL-10926,2026-04-02,East,Eastfield,Business,Pallet,2,2,0,On time
+BPL-10951,2026-04-02,North,Ashvale,Business,Pallet,3,3,0,On time
+BPL-10967,2026-04-02,North,Caldmoor,Consumer,Pallet,4,6,2,Late
+BPL-11051,2026-04-02,North,Caldmoor,Business,Large parcel,3,3,0,On time
+BPL-11081,2026-04-02,West,Wrenford,Consumer,Small parcel,3,5,2,Late
+BPL-11092,2026-04-02,North,Ashvale,Consumer,Small parcel,5,7,2,Late
+BPL-11101,2026-04-02,South,Southmere,Business,Large parcel,2,2,0,On time
+BPL-11193,2026-04-02,North,Ashvale,Business,Small parcel,2,2,0,On time
+BPL-11198,2026-04-02,West,Wrenford,Business,Small parcel,4,4,0,On time
+BPL-11201,2026-04-02,South,Brenholt,Business,Large parcel,2,2,0,On time
+BPL-10109,2026-04-03,North,Ashvale,Business,Furniture,4,7,3,Late
+BPL-10226,2026-04-03,South,Brenholt,Business,Pallet,5,6,1,Late
+BPL-10353,2026-04-03,West,Wrenford,Consumer,Large parcel,5,5,0,On time
+BPL-10374,2026-04-03,Central,Midholt,Consumer,Large parcel,4,4,0,On time
+BPL-10375,2026-04-03,South,Brenholt,Business,Small parcel,5,5,0,On time
+BPL-10475,2026-04-03,West,Wrenford,Business,Small parcel,2,2,0,On time
+BPL-10479,2026-04-03,West,Wrenford,Consumer,Large parcel,4,5,1,Late
+BPL-10493,2026-04-03,North,Ashvale,Consumer,Small parcel,4,4,0,On time
+BPL-10503,2026-04-03,North,Caldmoor,Consumer,Large parcel,2,2,0,On time
+BPL-10527,2026-04-03,South,Brenholt,Consumer,Small parcel,2,8,6,Late
+BPL-10532,2026-04-03,North,Ashvale,Business,Pallet,2,2,0,On time
+BPL-10548,2026-04-03,West,Wrenford,Business,Small parcel,2,2,0,On time
+BPL-10563,2026-04-03,North,Ashvale,Consumer,Small parcel,4,4,0,On time
+BPL-10671,2026-04-03,South,Southmere,Consumer,Small parcel,2,3,1,Late
+BPL-10752,2026-04-03,West,Wrenford,Business,Small parcel,2,2,0,On time
+BPL-10772,2026-04-03,North,Caldmoor,Consumer,Furniture,4,4,0,On time
+BPL-10791,2026-04-03,North,Ashvale,Consumer,Large parcel,2,2,0,On time
+BPL-10795,2026-04-03,Central,Midholt,Business,Small parcel,2,2,0,On time
+BPL-10827,2026-04-03,Central,Midholt,Consumer,Small parcel,3,3,0,On time
+BPL-10853,2026-04-03,South,Brenholt,Consumer,Small parcel,3,3,0,On time
+BPL-10859,2026-04-03,North,Caldmoor,Business,Furniture,2,8,6,Late
+BPL-10874,2026-04-03,West,Wrenford,Consumer,Large parcel,2,2,0,On time
+BPL-10895,2026-04-03,West,Wrenford,Consumer,Small parcel,5,5,0,On time
+BPL-10906,2026-04-03,Central,Midholt,Consumer,Pallet,2,2,0,On time
+BPL-10921,2026-04-03,South,Brenholt,Business,Large parcel,3,3,0,On time
+BPL-10937,2026-04-03,East,Eastfield,Consumer,Large parcel,2,2,0,On time
+BPL-10957,2026-04-03,North,Ashvale,Business,Large parcel,2,2,0,On time
+BPL-10962,2026-04-03,South,Brenholt,Consumer,Small parcel,2,3,1,Late
+BPL-10964,2026-04-03,West,Wrenford,Consumer,Furniture,3,4,1,Late
+BPL-10977,2026-04-03,East,Eastfield,Business,Pallet,2,3,1,Late
+BPL-11017,2026-04-03,North,Caldmoor,Business,Small parcel,3,3,0,On time
+BPL-11050,2026-04-03,North,Caldmoor,Consumer,Pallet,3,3,0,On time
+BPL-11054,2026-04-03,South,Southmere,Business,Small parcel,3,3,0,On time
+BPL-11072,2026-04-03,West,Wrenford,Consumer,Small parcel,4,4,0,On time
+BPL-11079,2026-04-03,West,Wrenford,Business,Small parcel,2,4,2,Late
+BPL-11095,2026-04-03,East,Eastfield,Consumer,Large parcel,3,3,0,On time
+BPL-11188,2026-04-03,Central,Midholt,Consumer,Small parcel,3,4,1,Late
+BPL-11191,2026-04-03,North,Caldmoor,Consumer,Furniture,4,5,1,Late
+BPL-11234,2026-04-03,North,Ashvale,Business,Small parcel,4,4,0,On time
+BPL-10258,2026-04-04,North,Ashvale,Consumer,Small parcel,2,3,1,Late
+BPL-10578,2026-04-04,South,Brenholt,Consumer,Pallet,2,2,0,On time
+BPL-10642,2026-04-04,North,Ashvale,Business,Pallet,4,4,0,On time
+BPL-10648,2026-04-04,South,Brenholt,Consumer,Furniture,4,10,6,Late
+BPL-10763,2026-04-04,East,Eastfield,Business,Pallet,3,3,0,On time
+BPL-10847,2026-04-04,South,Southmere,Business,Pallet,4,4,0,On time
+BPL-10020,2026-04-06,North,Ashvale,Business,Small parcel,2,2,0,On time
+BPL-10028,2026-04-06,North,Ashvale,Consumer,Large parcel,2,2,0,On time
+BPL-10114,2026-04-06,South,Southmere,Business,Furniture,2,4,2,Late
+BPL-10171,2026-04-06,North,Caldmoor,Business,Large parcel,4,4,0,On time
+BPL-10221,2026-04-06,North,Caldmoor,Consumer,Large parcel,3,3,0,On time
+BPL-10228,2026-04-06,Central,Midholt,Consumer,Small parcel,2,2,0,On time
+BPL-10240,2026-04-06,West,Wrenford,Business,Small parcel,2,2,0,On time
+BPL-10251,2026-04-06,Central,Midholt,Business,Pallet,3,3,0,On time
+BPL-10289,2026-04-06,Central,Midholt,Consumer,Pallet,3,3,0,On time
+BPL-10301,2026-04-06,South,Southmere,Business,Large parcel,3,5,2,Late
+BPL-10316,2026-04-06,South,Brenholt,Business,Small parcel,3,3,0,On time
+BPL-10318,2026-04-06,South,Southmere,Consumer,Pallet,5,5,0,On time
+BPL-10345,2026-04-06,East,Eastfield,Business,Furniture,3,3,0,On time
+BPL-10428,2026-04-06,West,Wrenford,Business,Small parcel,4,4,0,On time
+BPL-10450,2026-04-06,East,Eastfield,Business,Furniture,3,7,4,Late
+BPL-10498,2026-04-06,Central,Midholt,Consumer,Pallet,4,4,0,On time
+BPL-10519,2026-04-06,West,Wrenford,Business,Small parcel,2,5,3,Late
+BPL-10539,2026-04-06,East,Eastfield,Consumer,Pallet,3,3,0,On time
+BPL-10600,2026-04-06,North,Caldmoor,Business,Small parcel,5,6,1,Late
+BPL-10643,2026-04-06,North,Ashvale,Consumer,Large parcel,4,4,0,On time
+BPL-10838,2026-04-06,Central,Midholt,Business,Small parcel,3,3,0,On time
+BPL-10986,2026-04-06,West,Wrenford,Consumer,Large parcel,3,3,0,On time
+BPL-10994,2026-04-06,West,Wrenford,Business,Large parcel,2,2,0,On time
+BPL-11036,2026-04-06,West,Wrenford,Consumer,Small parcel,4,4,0,On time
+BPL-11043,2026-04-06,North,Caldmoor,Business,Pallet,2,3,1,Late
+BPL-11063,2026-04-06,South,Southmere,Business,Small parcel,2,5,3,Late
+BPL-11078,2026-04-06,West,Wrenford,Business,Furniture,2,2,0,On time
+BPL-11089,2026-04-06,West,Wrenford,Business,Small parcel,3,3,0,On time
+BPL-11133,2026-04-06,North,Ashvale,Consumer,Small parcel,5,5,0,On time
+BPL-11160,2026-04-06,East,Eastfield,Business,Pallet,4,4,0,On time
+BPL-11209,2026-04-06,South,Brenholt,Business,Small parcel,4,5,1,Late
+BPL-11221,2026-04-06,East,Eastfield,Consumer,Small parcel,2,2,0,On time
+BPL-10011,2026-04-07,West,Wrenford,Business,Small parcel,4,4,0,On time
+BPL-10019,2026-04-07,Central,Midholt,Business,Small parcel,5,6,1,Late
+BPL-10217,2026-04-07,South,Southmere,Consumer,Small parcel,2,2,0,On time
+BPL-10263,2026-04-07,Central,Midholt,Business,Pallet,3,3,0,On time
+BPL-10308,2026-04-07,North,Ashvale,Business,Large parcel,3,6,3,Late
+BPL-10324,2026-04-07,Central,Midholt,Consumer,Pallet,4,4,0,On time
+BPL-10382,2026-04-07,North,Ashvale,Business,Small parcel,3,5,2,Late
+BPL-10407,2026-04-07,West,Wrenford,Business,Large parcel,3,3,0,On time
+BPL-10410,2026-04-07,West,Wrenford,Consumer,Pallet,4,4,0,On time
+BPL-10412,2026-04-07,East,Eastfield,Consumer,Furniture,5,5,0,On time
+BPL-10419,2026-04-07,South,Brenholt,Consumer,Pallet,3,3,0,On time
+BPL-10440,2026-04-07,East,Eastfield,Business,Small parcel,3,3,0,On time
+BPL-10569,2026-04-07,South,Southmere,Business,Small parcel,3,3,0,On time
+BPL-10584,2026-04-07,Central,Midholt,Consumer,Large parcel,3,3,0,On time
+BPL-10590,2026-04-07,Central,Midholt,Business,Small parcel,4,4,0,On time
+BPL-10611,2026-04-07,East,Eastfield,Consumer,Large parcel,3,3,0,On time
+BPL-10651,2026-04-07,East,Eastfield,Business,Small parcel,3,3,0,On time
+BPL-10712,2026-04-07,South,Southmere,Consumer,Large parcel,3,3,0,On time
+BPL-10749,2026-04-07,West,Wrenford,Consumer,Large parcel,4,4,0,On time
+BPL-10751,2026-04-07,East,Eastfield,Consumer,Large parcel,2,2,0,On time
+BPL-10784,2026-04-07,South,Southmere,Consumer,Small parcel,3,3,0,On time
+BPL-10807,2026-04-07,North,Caldmoor,Business,Small parcel,4,5,1,Late
+BPL-10824,2026-04-07,West,Wrenford,Business,Small parcel,2,2,0,On time
+BPL-10828,2026-04-07,East,Eastfield,Consumer,Furniture,3,3,0,On time
+BPL-10880,2026-04-07,North,Caldmoor,Business,Small parcel,2,2,0,On time
+BPL-10884,2026-04-07,Central,Midholt,Business,Large parcel,4,4,0,On time
+BPL-10913,2026-04-07,East,Eastfield,Business,Small parcel,2,2,0,On time
+BPL-10941,2026-04-07,East,Eastfield,Consumer,Furniture,2,3,1,Late
+BPL-10955,2026-04-07,Central,Midholt,Business,Pallet,3,7,4,Late
+BPL-10990,2026-04-07,North,Ashvale,Consumer,Small parcel,3,4,1,Late
+BPL-11066,2026-04-07,Central,Midholt,Consumer,Furniture,3,3,0,On time
+BPL-11104,2026-04-07,North,Ashvale,Business,Large parcel,3,3,0,On time
+BPL-11166,2026-04-07,East,Eastfield,Business,Large parcel,3,3,0,On time
+BPL-11176,2026-04-07,South,Southmere,Business,Small parcel,4,4,0,On time
+BPL-11232,2026-04-07,South,Brenholt,Business,Small parcel,4,4,0,On time
+BPL-10034,2026-04-08,North,Ashvale,Consumer,Furniture,3,3,0,On time
+BPL-10057,2026-04-08,Central,Midholt,Business,Small parcel,3,3,0,On time
+BPL-10106,2026-04-08,North,Caldmoor,Business,Furniture,3,3,0,On time
+BPL-10116,2026-04-08,West,Wrenford,Business,Pallet,5,5,0,On time
+BPL-10128,2026-04-08,Central,Midholt,Consumer,Small parcel,2,2,0,On time
+BPL-10147,2026-04-08,West,Wrenford,Consumer,Small parcel,2,2,0,On time
+BPL-10151,2026-04-08,West,Wrenford,Business,Large parcel,2,2,0,On time
+BPL-10178,2026-04-08,North,Caldmoor,Consumer,Large parcel,3,3,0,On time
+BPL-10229,2026-04-08,East,Eastfield,Business,Large parcel,2,2,0,On time
+BPL-10291,2026-04-08,East,Eastfield,Business,Pallet,4,4,0,On time
+BPL-10328,2026-04-08,West,Wrenford,Consumer,Large parcel,3,3,0,On time
+BPL-10357,2026-04-08,South,Southmere,Business,Large parcel,2,2,0,On time
+BPL-10364,2026-04-08,West,Wrenford,Business,Small parcel,2,2,0,On time
+BPL-10392,2026-04-08,West,Wrenford,Consumer,Large parcel,2,5,3,Late
+BPL-10434,2026-04-08,North,Ashvale,Business,Small parcel,2,3,1,Late
+BPL-10504,2026-04-08,East,Eastfield,Business,Large parcel,3,3,0,On time
+BPL-10540,2026-04-08,South,Brenholt,Business,Small parcel,3,3,0,On time
+BPL-10567,2026-04-08,Central,Midholt,Business,Pallet,4,4,0,On time
+BPL-10580,2026-04-08,Central,Midholt,Business,Small parcel,2,4,2,Late
+BPL-10581,2026-04-08,Central,Midholt,Consumer,Pallet,3,3,0,On time
+BPL-10748,2026-04-08,West,Wrenford,Business,Large parcel,3,4,1,Late
+BPL-10944,2026-04-08,North,Caldmoor,Business,Pallet,4,4,0,On time
+BPL-10979,2026-04-08,North,Caldmoor,Consumer,Furniture,3,3,0,On time
+BPL-11038,2026-04-08,West,Wrenford,Business,Large parcel,3,3,0,On time
+BPL-11210,2026-04-08,West,Wrenford,Business,Small parcel,3,3,0,On time
+BPL-11225,2026-04-08,East,Eastfield,Business,Small parcel,3,3,0,On time
+BPL-10018,2026-04-09,North,Ashvale,Consumer,Large parcel,3,7,4,Late
+BPL-10070,2026-04-09,South,Southmere,Consumer,Pallet,4,4,0,On time
+BPL-10077,2026-04-09,North,Caldmoor,Business,Pallet,5,5,0,On time
+BPL-10167,2026-04-09,West,Wrenford,Business,Large parcel,3,3,0,On time
+BPL-10177,2026-04-09,North,Ashvale,Business,Small parcel,2,2,0,On time
+BPL-10186,2026-04-09,South,Southmere,Consumer,Pallet,4,4,0,On time
+BPL-10202,2026-04-09,East,Eastfield,Consumer,Small parcel,3,3,0,On time
+BPL-10215,2026-04-09,South,Brenholt,Business,Furniture,3,3,0,On time
+BPL-10271,2026-04-09,Central,Midholt,Consumer,Small parcel,3,3,0,On time
+BPL-10272,2026-04-09,Central,Midholt,Consumer,Pallet,4,5,1,Late
+BPL-10283,2026-04-09,East,Eastfield,Business,Small parcel,2,2,0,On time
+BPL-10312,2026-04-09,Central,Midholt,Consumer,Large parcel,3,3,0,On time
+BPL-10340,2026-04-09,South,Southmere,Consumer,Large parcel,3,3,0,On time
+BPL-10352,2026-04-09,West,Wrenford,Business,Large parcel,3,3,0,On time
+BPL-10442,2026-04-09,Central,Midholt,Business,Small parcel,3,3,0,On time
+BPL-10506,2026-04-09,East,Eastfield,Business,Large parcel,5,5,0,On time
+BPL-10561,2026-04-09,Central,Midholt,Consumer,Small parcel,2,2,0,On time
+BPL-10565,2026-04-09,West,Wrenford,Business,Large parcel,3,7,4,Late
+BPL-10604,2026-04-09,North,Caldmoor,Consumer,Large parcel,3,4,1,Late
+BPL-10679,2026-04-09,North,Caldmoor,Consumer,Large parcel,2,2,0,On time
+BPL-10696,2026-04-09,North,Caldmoor,Business,Large parcel,3,5,2,Late
+BPL-10744,2026-04-09,East,Eastfield,Business,Small parcel,2,2,0,On time
+BPL-10750,2026-04-09,Central,Midholt,Business,Small parcel,4,4,0,On time
+BPL-10896,2026-04-09,Central,Midholt,Business,Large parcel,2,2,0,On time
+BPL-10900,2026-04-09,South,Southmere,Business,Pallet,2,2,0,On time
+BPL-10947,2026-04-09,East,Eastfield,Consumer,Pallet,4,4,0,On time
+BPL-10953,2026-04-09,West,Wrenford,Consumer,Pallet,4,4,0,On time
+BPL-10960,2026-04-09,North,Caldmoor,Business,Small parcel,3,3,0,On time
+BPL-11006,2026-04-09,North,Ashvale,Business,Furniture,2,2,0,On time
+BPL-11073,2026-04-09,North,Ashvale,Consumer,Large parcel,4,4,0,On time
+BPL-11107,2026-04-09,South,Brenholt,Consumer,Pallet,3,3,0,On time
+BPL-11124,2026-04-09,North,Ashvale,Business,Large parcel,3,3,0,On time
+BPL-11237,2026-04-09,South,Southmere,Consumer,Small parcel,2,2,0,On time
+BPL-10056,2026-04-10,North,Caldmoor,Consumer,Large parcel,3,3,0,On time
+BPL-10060,2026-04-10,North,Ashvale,Consumer,Small parcel,4,5,1,Late
+BPL-10064,2026-04-10,Central,Midholt,Consumer,Furniture,4,4,0,On time
+BPL-10184,2026-04-10,North,Caldmoor,Business,Furniture,2,3,1,Late
+BPL-10191,2026-04-10,West,Wrenford,Consumer,Large parcel,2,2,0,On time
+BPL-10200,2026-04-10,East,Eastfield,Business,Pallet,2,3,1,Late
+BPL-10219,2026-04-10,North,Caldmoor,Business,Pallet,2,2,0,On time
+BPL-10241,2026-04-10,North,Caldmoor,Business,Pallet,4,10,6,Late
+BPL-10248,2026-04-10,North,Caldmoor,Consumer,Small parcel,4,4,0,On time
+BPL-10303,2026-04-10,North,Ashvale,Business,Large parcel,3,3,0,On time
+BPL-10367,2026-04-10,North,Ashvale,Consumer,Small parcel,3,3,0,On time
+BPL-10618,2026-04-10,North,Ashvale,Consumer,Small parcel,3,3,0,On time
+BPL-10663,2026-04-10,North,Ashvale,Business,Small parcel,5,5,0,On time
+BPL-10666,2026-04-10,South,Brenholt,Business,Small parcel,2,2,0,On time
+BPL-10703,2026-04-10,East,Eastfield,Consumer,Small parcel,3,5,2,Late
+BPL-10704,2026-04-10,East,Eastfield,Business,Large parcel,2,2,0,On time
+BPL-10737,2026-04-10,South,Southmere,Consumer,Furniture,5,5,0,On time
+BPL-10743,2026-04-10,South,Southmere,Consumer,Furniture,2,2,0,On time
+BPL-10747,2026-04-10,Central,Midholt,Business,Large parcel,2,2,0,On time
+BPL-10782,2026-04-10,North,Caldmoor,Business,Pallet,2,2,0,On time
+BPL-10783,2026-04-10,West,Wrenford,Consumer,Small parcel,2,2,0,On time
+BPL-10789,2026-04-10,South,Southmere,Consumer,Small parcel,4,4,0,On time
+BPL-10801,2026-04-10,South,Brenholt,Consumer,Pallet,5,5,0,On time
+BPL-10811,2026-04-10,South,Brenholt,Business,Small parcel,2,2,0,On time
+BPL-10954,2026-04-10,North,Caldmoor,Consumer,Large parcel,5,5,0,On time
+BPL-10974,2026-04-10,East,Eastfield,Business,Pallet,4,4,0,On time
+BPL-10992,2026-04-10,North,Caldmoor,Consumer,Small parcel,3,4,1,Late
+BPL-11033,2026-04-10,North,Ashvale,Business,Large parcel,3,6,3,Late
+BPL-11121,2026-04-10,West,Wrenford,Consumer,Small parcel,2,2,0,On time
+BPL-10017,2026-04-11,West,Wrenford,Business,Large parcel,3,3,0,On time
+BPL-10066,2026-04-11,Central,Midholt,Business,Pallet,3,3,0,On time
+BPL-10098,2026-04-11,South,Brenholt,Consumer,Large parcel,3,3,0,On time
+BPL-10497,2026-04-11,North,Ashvale,Consumer,Pallet,3,5,2,Late
+BPL-10616,2026-04-11,East,Eastfield,Business,Small parcel,4,4,0,On time
+BPL-10706,2026-04-11,South,Brenholt,Consumer,Small parcel,3,3,0,On time
+BPL-10771,2026-04-11,North,Caldmoor,Business,Small parcel,2,2,0,On time
+BPL-10808,2026-04-11,West,Wrenford,Consumer,Small parcel,3,3,0,On time
+BPL-10876,2026-04-11,Central,Midholt,Consumer,Pallet,2,2,0,On time
+BPL-10976,2026-04-11,West,Wrenford,Business,Large parcel,2,2,0,On time
+BPL-11002,2026-04-11,South,Southmere,Business,Small parcel,4,4,0,On time
+BPL-11015,2026-04-11,West,Wrenford,Consumer,Small parcel,4,4,0,On time
+BPL-11047,2026-04-11,North,Caldmoor,Business,Large parcel,2,2,0,On time
+BPL-10039,2026-04-13,West,Wrenford,Consumer,Large parcel,2,2,0,On time
+BPL-10054,2026-04-13,East,Eastfield,Business,Small parcel,5,5,0,On time
+BPL-10107,2026-04-13,Central,Midholt,Business,Small parcel,2,2,0,On time
+BPL-10152,2026-04-13,Central,Midholt,Consumer,Pallet,3,3,0,On time
+BPL-10160,2026-04-13,East,Eastfield,Business,Large parcel,5,5,0,On time
+BPL-10286,2026-04-13,South,Southmere,Consumer,Small parcel,3,3,0,On time
+BPL-10330,2026-04-13,East,Eastfield,Business,Small parcel,3,3,0,On time
+BPL-10337,2026-04-13,North,Caldmoor,Business,Large parcel,3,5,2,Late
+BPL-10409,2026-04-13,East,Eastfield,Business,Furniture,2,2,0,On time
+BPL-10416,2026-04-13,Central,Midholt,Business,Furniture,3,4,1,Late
+BPL-10482,2026-04-13,North,Ashvale,Consumer,Furniture,3,3,0,On time
+BPL-10499,2026-04-13,West,Wrenford,Business,Pallet,2,2,0,On time
+BPL-10512,2026-04-13,North,Ashvale,Business,Small parcel,2,5,3,Late
+BPL-10589,2026-04-13,Central,Midholt,Business,Small parcel,3,6,3,Late
+BPL-10682,2026-04-13,North,Caldmoor,Business,Furniture,5,5,0,On time
+BPL-10740,2026-04-13,East,Eastfield,Business,Small parcel,2,2,0,On time
+BPL-10741,2026-04-13,East,Eastfield,Business,Pallet,2,4,2,Late
+BPL-10872,2026-04-13,South,Southmere,Business,Small parcel,4,4,0,On time
+BPL-10881,2026-04-13,West,Wrenford,Business,Small parcel,3,3,0,On time
+BPL-10894,2026-04-13,North,Caldmoor,Consumer,Pallet,3,8,5,Late
+BPL-10969,2026-04-13,South,Brenholt,Business,Small parcel,2,2,0,On time
+BPL-11030,2026-04-13,North,Caldmoor,Consumer,Small parcel,3,3,0,On time
+BPL-11077,2026-04-13,Central,Midholt,Business,Furniture,5,5,0,On time
+BPL-11085,2026-04-13,North,Ashvale,Consumer,Pallet,4,4,0,On time
+BPL-11143,2026-04-13,West,Wrenford,Business,Large parcel,4,4,0,On time
+BPL-11157,2026-04-13,North,Ashvale,Business,Small parcel,5,7,2,Late
+BPL-11223,2026-04-13,West,Wrenford,Consumer,Small parcel,5,5,0,On time
+BPL-11238,2026-04-13,South,Brenholt,Business,Large parcel,4,4,0,On time
+BPL-10014,2026-04-14,West,Wrenford,Business,Small parcel,3,4,1,Late
+BPL-10071,2026-04-14,South,Southmere,Business,Small parcel,4,4,0,On time
+BPL-10138,2026-04-14,South,Brenholt,Consumer,Large parcel,2,2,0,On time
+BPL-10144,2026-04-14,South,Brenholt,Business,Pallet,3,3,0,On time
+BPL-10153,2026-04-14,Central,Midholt,Consumer,Furniture,2,2,0,On time
+BPL-10168,2026-04-14,West,Wrenford,Business,Small parcel,3,3,0,On time
+BPL-10232,2026-04-14,South,Southmere,Consumer,Large parcel,3,3,0,On time
+BPL-10302,2026-04-14,East,Eastfield,Consumer,Small parcel,3,3,0,On time
+BPL-10310,2026-04-14,South,Brenholt,Consumer,Large parcel,4,4,0,On time
+BPL-10400,2026-04-14,Central,Midholt,Business,Small parcel,3,3,0,On time
+BPL-10437,2026-04-14,North,Ashvale,Business,Small parcel,3,3,0,On time
+BPL-10449,2026-04-14,North,Caldmoor,Business,Pallet,2,2,0,On time
+BPL-10460,2026-04-14,West,Wrenford,Consumer,Small parcel,3,3,0,On time
+BPL-10518,2026-04-14,East,Eastfield,Business,Small parcel,2,2,0,On time
+BPL-10528,2026-04-14,West,Wrenford,Business,Large parcel,3,5,2,Late
+BPL-10531,2026-04-14,South,Southmere,Business,Large parcel,2,4,2,Late
+BPL-10543,2026-04-14,North,Caldmoor,Business,Small parcel,4,4,0,On time
+BPL-10592,2026-04-14,East,Eastfield,Business,Large parcel,4,4,0,On time
+BPL-10593,2026-04-14,North,Caldmoor,Business,Small parcel,2,2,0,On time
+BPL-10629,2026-04-14,South,Brenholt,Business,Small parcel,3,3,0,On time
+BPL-10660,2026-04-14,West,Wrenford,Business,Small parcel,5,7,2,Late
+BPL-10673,2026-04-14,West,Wrenford,Business,Pallet,3,3,0,On time
+BPL-10736,2026-04-14,East,Eastfield,Consumer,Small parcel,3,3,0,On time
+BPL-10762,2026-04-14,West,Wrenford,Consumer,Pallet,4,4,0,On time
+BPL-10846,2026-04-14,North,Caldmoor,Consumer,Pallet,4,6,2,Late
+BPL-10917,2026-04-14,South,Southmere,Business,Furniture,3,4,1,Late
+BPL-10948,2026-04-14,West,Wrenford,Consumer,Large parcel,3,3,0,On time
+BPL-10970,2026-04-14,East,Eastfield,Business,Small parcel,3,4,1,Late
+BPL-11009,2026-04-14,Central,Midholt,Consumer,Large parcel,5,5,0,On time
+BPL-11020,2026-04-14,West,Wrenford,Business,Small parcel,5,9,4,Late
+BPL-11093,2026-04-14,Central,Midholt,Business,Small parcel,5,5,0,On time
+BPL-11187,2026-04-14,West,Wrenford,Consumer,Large parcel,5,5,0,On time
+BPL-11215,2026-04-14,North,Ashvale,Business,Pallet,3,3,0,On time
+BPL-10008,2026-04-15,South,Southmere,Consumer,Small parcel,5,5,0,On time
+BPL-10021,2026-04-15,East,Eastfield,Consumer,Furniture,2,2,0,On time
+BPL-10043,2026-04-15,West,Wrenford,Consumer,Small parcel,5,5,0,On time
+BPL-10088,2026-04-15,East,Eastfield,Business,Small parcel,2,2,0,On time
+BPL-10099,2026-04-15,North,Ashvale,Business,Small parcel,3,4,1,Late
+BPL-10111,2026-04-15,North,Ashvale,Business,Furniture,3,5,2,Late
+BPL-10163,2026-04-15,West,Wrenford,Consumer,Large parcel,2,2,0,On time
+BPL-10187,2026-04-15,East,Eastfield,Business,Furniture,3,5,2,Late
+BPL-10207,2026-04-15,South,Brenholt,Consumer,Pallet,3,3,0,On time
+BPL-10254,2026-04-15,Central,Midholt,Consumer,Pallet,4,4,0,On time
+BPL-10307,2026-04-15,Central,Midholt,Consumer,Small parcel,4,4,0,On time
+BPL-10365,2026-04-15,North,Caldmoor,Consumer,Pallet,2,3,1,Late
+BPL-10481,2026-04-15,South,Brenholt,Consumer,Large parcel,5,5,0,On time
+BPL-10586,2026-04-15,South,Brenholt,Business,Large parcel,4,4,0,On time
+BPL-10606,2026-04-15,North,Ashvale,Consumer,Large parcel,4,5,1,Late
+BPL-10628,2026-04-15,West,Wrenford,Consumer,Furniture,3,3,0,On time
+BPL-10630,2026-04-15,Central,Midholt,Consumer,Small parcel,3,4,1,Late
+BPL-10649,2026-04-15,North,Caldmoor,Consumer,Small parcel,4,4,0,On time
+BPL-10688,2026-04-15,West,Wrenford,Consumer,Small parcel,3,3,0,On time
+BPL-10701,2026-04-15,North,Caldmoor,Business,Small parcel,2,4,2,Late
+BPL-10767,2026-04-15,North,Caldmoor,Business,Furniture,5,5,0,On time
+BPL-10809,2026-04-15,West,Wrenford,Consumer,Small parcel,5,5,0,On time
+BPL-10813,2026-04-15,North,Caldmoor,Consumer,Pallet,2,2,0,On time
+BPL-10949,2026-04-15,North,Ashvale,Consumer,Small parcel,5,5,0,On time
+BPL-11019,2026-04-15,Central,Midholt,Consumer,Small parcel,3,3,0,On time
+BPL-11023,2026-04-15,South,Brenholt,Business,Furniture,3,4,1,Late
+BPL-11076,2026-04-15,West,Wrenford,Consumer,Small parcel,3,3,0,On time
+BPL-11128,2026-04-15,North,Ashvale,Business,Pallet,4,5,1,Late
+BPL-11149,2026-04-15,East,Eastfield,Consumer,Small parcel,4,4,0,On time
+BPL-11155,2026-04-15,South,Brenholt,Business,Large parcel,5,5,0,On time
+BPL-11167,2026-04-15,Central,Midholt,Business,Large parcel,2,2,0,On time
+BPL-11203,2026-04-15,Central,Midholt,Consumer,Large parcel,4,4,0,On time
+BPL-11205,2026-04-15,North,Ashvale,Business,Small parcel,3,4,1,Late
+BPL-11217,2026-04-15,North,Ashvale,Business,Small parcel,2,2,0,On time
+BPL-11233,2026-04-15,South,Southmere,Business,Small parcel,2,2,0,On time
+BPL-10035,2026-04-16,South,Southmere,Business,Furniture,3,3,0,On time
+BPL-10113,2026-04-16,South,Brenholt,Business,Large parcel,2,2,0,On time
+BPL-10183,2026-04-16,North,Ashvale,Consumer,Pallet,2,2,0,On time
+BPL-10224,2026-04-16,North,Ashvale,Business,Small parcel,4,4,0,On time
+BPL-10256,2026-04-16,South,Brenholt,Business,Small parcel,2,2,0,On time
+BPL-10309,2026-04-16,North,Ashvale,Consumer,Large parcel,4,4,0,On time
+BPL-10415,2026-04-16,Central,Midholt,Business,Small parcel,5,5,0,On time
+BPL-10457,2026-04-16,Central,Midholt,Business,Pallet,5,5,0,On time
+BPL-10508,2026-04-16,Central,Midholt,Business,Pallet,4,4,0,On time
+BPL-10510,2026-04-16,Central,Midholt,Consumer,Large parcel,2,2,0,On time
+BPL-10552,2026-04-16,Central,Midholt,Business,Furniture,5,5,0,On time
+BPL-10639,2026-04-16,West,Wrenford,Business,Small parcel,2,2,0,On time
+BPL-10668,2026-04-16,East,Eastfield,Business,Furniture,2,2,0,On time
+BPL-10675,2026-04-16,East,Eastfield,Business,Pallet,4,4,0,On time
+BPL-10684,2026-04-16,West,Wrenford,Business,Pallet,4,4,0,On time
+BPL-10689,2026-04-16,South,Brenholt,Consumer,Small parcel,4,4,0,On time
+BPL-10691,2026-04-16,North,Caldmoor,Business,Large parcel,3,3,0,On time
+BPL-10717,2026-04-16,Central,Midholt,Business,Pallet,4,5,1,Late
+BPL-10725,2026-04-16,West,Wrenford,Consumer,Large parcel,4,4,0,On time
+BPL-10918,2026-04-16,Central,Midholt,Consumer,Large parcel,3,3,0,On time
+BPL-10958,2026-04-16,South,Southmere,Business,Small parcel,3,3,0,On time
+BPL-10985,2026-04-16,North,Ashvale,Business,Large parcel,3,3,0,On time
+BPL-11016,2026-04-16,East,Eastfield,Business,Small parcel,4,4,0,On time
+BPL-11084,2026-04-16,North,Caldmoor,Business,Small parcel,2,2,0,On time
+BPL-11161,2026-04-16,East,Eastfield,Consumer,Large parcel,4,4,0,On time
+BPL-11181,2026-04-16,West,Wrenford,Business,Small parcel,4,4,0,On time
+BPL-11213,2026-04-16,North,Caldmoor,Business,Furniture,2,3,1,Late
+BPL-11218,2026-04-16,East,Eastfield,Business,Small parcel,2,3,1,Late
+BPL-10005,2026-04-17,South,Southmere,Consumer,Large parcel,3,7,4,Late
+BPL-10091,2026-04-17,West,Wrenford,Business,Small parcel,3,3,0,On time
+BPL-10142,2026-04-17,East,Eastfield,Consumer,Large parcel,2,2,0,On time
+BPL-10176,2026-04-17,North,Ashvale,Business,Furniture,5,5,0,On time
+BPL-10236,2026-04-17,South,Brenholt,Consumer,Pallet,3,3,0,On time
+BPL-10268,2026-04-17,South,Southmere,Business,Furniture,3,3,0,On time
+BPL-10278,2026-04-17,North,Caldmoor,Business,Small parcel,3,3,0,On time
+BPL-10281,2026-04-17,North,Ashvale,Consumer,Pallet,3,3,0,On time
+BPL-10282,2026-04-17,Central,Midholt,Business,Large parcel,4,6,2,Late
+BPL-10290,2026-04-17,East,Eastfield,Business,Small parcel,4,5,1,Late
+BPL-10297,2026-04-17,East,Eastfield,Consumer,Small parcel,3,3,0,On time
+BPL-10363,2026-04-17,North,Ashvale,Consumer,Small parcel,4,6,2,Late
+BPL-10379,2026-04-17,East,Eastfield,Consumer,Large parcel,2,2,0,On time
+BPL-10384,2026-04-17,North,Caldmoor,Business,Small parcel,3,3,0,On time
+BPL-10422,2026-04-17,East,Eastfield,Consumer,Pallet,4,4,0,On time
+BPL-10426,2026-04-17,North,Caldmoor,Business,Small parcel,2,2,0,On time
+BPL-10486,2026-04-17,South,Southmere,Business,Furniture,2,2,0,On time
+BPL-10537,2026-04-17,South,Brenholt,Consumer,Small parcel,3,3,0,On time
+BPL-10598,2026-04-17,North,Caldmoor,Consumer,Small parcel,3,3,0,On time
+BPL-10653,2026-04-17,West,Wrenford,Business,Large parcel,4,4,0,On time
+BPL-10710,2026-04-17,Central,Midholt,Business,Pallet,3,3,0,On time
+BPL-10746,2026-04-17,South,Southmere,Business,Furniture,4,4,0,On time
+BPL-10834,2026-04-17,South,Southmere,Business,Pallet,4,4,0,On time
+BPL-10835,2026-04-17,South,Southmere,Consumer,Small parcel,4,6,2,Late
+BPL-10856,2026-04-17,East,Eastfield,Business,Small parcel,3,3,0,On time
+BPL-10865,2026-04-17,South,Southmere,Consumer,Small parcel,3,3,0,On time
+BPL-10893,2026-04-17,South,Brenholt,Business,Large parcel,3,6,3,Late
+BPL-10927,2026-04-17,West,Wrenford,Business,Large parcel,4,5,1,Late
+BPL-10942,2026-04-17,North,Caldmoor,Business,Small parcel,3,4,1,Late
+BPL-10984,2026-04-17,East,Eastfield,Consumer,Large parcel,5,5,0,On time
+BPL-11061,2026-04-17,West,Wrenford,Business,Pallet,4,4,0,On time
+BPL-11099,2026-04-17,Central,Midholt,Business,Pallet,3,3,0,On time
+BPL-11112,2026-04-17,North,Caldmoor,Consumer,Furniture,3,3,0,On time
+BPL-11117,2026-04-17,South,Southmere,Consumer,Large parcel,4,6,2,Late
+BPL-11119,2026-04-17,North,Caldmoor,Consumer,Large parcel,3,4,1,Late
+BPL-11227,2026-04-17,East,Eastfield,Consumer,Small parcel,2,2,0,On time
+BPL-11229,2026-04-17,Central,Midholt,Business,Small parcel,4,5,1,Late
+BPL-10032,2026-04-18,North,Caldmoor,Business,Small parcel,2,2,0,On time
+BPL-10218,2026-04-18,South,Southmere,Business,Small parcel,3,3,0,On time
+BPL-10378,2026-04-18,North,Ashvale,Consumer,Small parcel,2,3,1,Late
+BPL-10516,2026-04-18,Central,Midholt,Business,Furniture,3,3,0,On time
+BPL-10588,2026-04-18,North,Ashvale,Business,Large parcel,2,5,3,Late
+BPL-10647,2026-04-18,East,Eastfield,Consumer,Small parcel,5,5,0,On time
+BPL-10718,2026-04-18,North,Ashvale,Consumer,Small parcel,3,7,4,Late
+BPL-10753,2026-04-18,North,Caldmoor,Business,Small parcel,2,2,0,On time
+BPL-11074,2026-04-18,Central,Midholt,Consumer,Large parcel,3,3,0,On time
+BPL-11113,2026-04-18,East,Eastfield,Consumer,Large parcel,3,3,0,On time
+BPL-10010,2026-04-20,East,Eastfield,Consumer,Large parcel,2,2,0,On time
+BPL-10083,2026-04-20,East,Eastfield,Consumer,Large parcel,3,3,0,On time
+BPL-10156,2026-04-20,North,Ashvale,Consumer,Pallet,3,3,0,On time
+BPL-10175,2026-04-20,North,Caldmoor,Business,Pallet,2,2,0,On time
+BPL-10247,2026-04-20,East,Eastfield,Consumer,Small parcel,3,3,0,On time
+BPL-10250,2026-04-20,South,Southmere,Business,Large parcel,3,3,0,On time
+BPL-10293,2026-04-20,Central,Midholt,Business,Small parcel,2,2,0,On time
+BPL-10332,2026-04-20,East,Eastfield,Business,Large parcel,3,3,0,On time
+BPL-10347,2026-04-20,South,Southmere,Business,Small parcel,3,3,0,On time
+BPL-10356,2026-04-20,East,Eastfield,Consumer,Large parcel,2,2,0,On time
+BPL-10467,2026-04-20,Central,Midholt,Consumer,Small parcel,2,2,0,On time
+BPL-10476,2026-04-20,West,Wrenford,Consumer,Small parcel,3,10,7,Late
+BPL-10526,2026-04-20,East,Eastfield,Business,Small parcel,3,3,0,On time
+BPL-10546,2026-04-20,Central,Midholt,Consumer,Pallet,3,3,0,On time
+BPL-10568,2026-04-20,Central,Midholt,Business,Large parcel,2,2,0,On time
+BPL-10577,2026-04-20,Central,Midholt,Consumer,Pallet,4,4,0,On time
+BPL-10623,2026-04-20,North,Caldmoor,Business,Pallet,4,4,0,On time
+BPL-10636,2026-04-20,West,Wrenford,Consumer,Small parcel,3,3,0,On time
+BPL-10692,2026-04-20,East,Eastfield,Business,Small parcel,2,2,0,On time
+BPL-10693,2026-04-20,Central,Midholt,Business,Small parcel,4,4,0,On time
+BPL-10707,2026-04-20,North,Ashvale,Business,Small parcel,2,2,0,On time
+BPL-10719,2026-04-20,South,Brenholt,Business,Small parcel,3,4,1,Late
+BPL-10788,2026-04-20,West,Wrenford,Consumer,Small parcel,3,4,1,Late
+BPL-10971,2026-04-20,North,Ashvale,Business,Small parcel,2,5,3,Late
+BPL-11058,2026-04-20,South,Southmere,Consumer,Small parcel,4,4,0,On time
+BPL-11200,2026-04-20,West,Wrenford,Business,Small parcel,4,7,3,Late
+BPL-11216,2026-04-20,North,Caldmoor,Business,Pallet,3,3,0,On time
+BPL-10031,2026-04-21,South,Southmere,Consumer,Large parcel,3,3,0,On time
+BPL-10047,2026-04-21,Central,Midholt,Consumer,Small parcel,5,5,0,On time
+BPL-10052,2026-04-21,South,Brenholt,Business,Large parcel,3,3,0,On time
+BPL-10058,2026-04-21,South,Brenholt,Consumer,Large parcel,4,4,0,On time
+BPL-10115,2026-04-21,West,Wrenford,Business,Pallet,4,4,0,On time
+BPL-10199,2026-04-21,South,Brenholt,Consumer,Pallet,2,6,4,Late
+BPL-10204,2026-04-21,West,Wrenford,Business,Large parcel,5,5,0,On time
+BPL-10208,2026-04-21,North,Caldmoor,Business,Small parcel,2,6,4,Late
+BPL-10246,2026-04-21,West,Wrenford,Business,Small parcel,4,4,0,On time
+BPL-10306,2026-04-21,East,Eastfield,Consumer,Large parcel,3,3,0,On time
+BPL-10317,2026-04-21,North,Caldmoor,Consumer,Large parcel,3,3,0,On time
+BPL-10320,2026-04-21,North,Caldmoor,Business,Small parcel,2,3,1,Late
+BPL-10331,2026-04-21,North,Caldmoor,Business,Furniture,3,4,1,Late
+BPL-10369,2026-04-21,West,Wrenford,Business,Small parcel,2,2,0,On time
+BPL-10388,2026-04-21,East,Eastfield,Business,Pallet,2,3,1,Late
+BPL-10399,2026-04-21,South,Brenholt,Business,Small parcel,2,5,3,Late
+BPL-10406,2026-04-21,North,Ashvale,Consumer,Large parcel,2,2,0,On time
+BPL-10423,2026-04-21,South,Brenholt,Business,Large parcel,2,3,1,Late
+BPL-10513,2026-04-21,Central,Midholt,Business,Small parcel,2,2,0,On time
+BPL-10525,2026-04-21,East,Eastfield,Business,Large parcel,5,5,0,On time
+BPL-10535,2026-04-21,East,Eastfield,Consumer,Large parcel,4,4,0,On time
+BPL-10621,2026-04-21,West,Wrenford,Business,Furniture,2,4,2,Late
+BPL-10690,2026-04-21,North,Caldmoor,Consumer,Large parcel,2,2,0,On time
+BPL-10702,2026-04-21,Central,Midholt,Consumer,Large parcel,5,5,0,On time
+BPL-10729,2026-04-21,West,Wrenford,Consumer,Small parcel,3,3,0,On time
+BPL-10731,2026-04-21,West,Wrenford,Business,Pallet,3,3,0,On time
+BPL-10754,2026-04-21,North,Caldmoor,Business,Small parcel,4,4,0,On time
+BPL-10773,2026-04-21,East,Eastfield,Consumer,Pallet,2,2,0,On time
+BPL-10820,2026-04-21,East,Eastfield,Consumer,Large parcel,3,3,0,On time
+BPL-10821,2026-04-21,West,Wrenford,Consumer,Large parcel,3,3,0,On time
+BPL-10852,2026-04-21,West,Wrenford,Business,Small parcel,2,3,1,Late
+BPL-10854,2026-04-21,Central,Midholt,Consumer,Small parcel,2,2,0,On time
+BPL-10882,2026-04-21,South,Southmere,Consumer,Small parcel,2,2,0,On time
+BPL-10909,2026-04-21,East,Eastfield,Consumer,Pallet,5,5,0,On time
+BPL-10965,2026-04-21,Central,Midholt,Consumer,Furniture,3,3,0,On time
+BPL-10980,2026-04-21,East,Eastfield,Business,Small parcel,4,4,0,On time
+BPL-10988,2026-04-21,South,Southmere,Business,Small parcel,2,2,0,On time
+BPL-11003,2026-04-21,Central,Midholt,Consumer,Small parcel,2,2,0,On time
+BPL-11012,2026-04-21,East,Eastfield,Business,Pallet,4,4,0,On time
+BPL-11039,2026-04-21,South,Southmere,Business,Small parcel,5,5,0,On time
+BPL-11062,2026-04-21,East,Eastfield,Business,Pallet,2,2,0,On time
+BPL-11098,2026-04-21,Central,Midholt,Business,Small parcel,4,4,0,On time
+BPL-11106,2026-04-21,South,Southmere,Consumer,Pallet,3,3,0,On time
+BPL-11132,2026-04-21,East,Eastfield,Business,Pallet,4,4,0,On time
+BPL-11138,2026-04-21,East,Eastfield,Consumer,Small parcel,3,3,0,On time
+BPL-11158,2026-04-21,Central,Midholt,Consumer,Small parcel,3,3,0,On time
+BPL-11231,2026-04-21,South,Brenholt,Business,Pallet,2,2,0,On time
+BPL-10003,2026-04-22,East,Eastfield,Consumer,Small parcel,4,4,0,On time
+BPL-10062,2026-04-22,North,Ashvale,Business,Pallet,5,5,0,On time
+BPL-10193,2026-04-22,South,Southmere,Business,Small parcel,4,4,0,On time
+BPL-10211,2026-04-22,Central,Midholt,Business,Large parcel,3,3,0,On time
+BPL-10243,2026-04-22,East,Eastfield,Consumer,Small parcel,3,3,0,On time
+BPL-10314,2026-04-22,South,Southmere,Consumer,Small parcel,2,3,1,Late
+BPL-10326,2026-04-22,Central,Midholt,Business,Furniture,2,2,0,On time
+BPL-10408,2026-04-22,North,Caldmoor,Business,Large parcel,4,11,7,Late
+BPL-10411,2026-04-22,South,Brenholt,Consumer,Small parcel,4,4,0,On time
+BPL-10420,2026-04-22,Central,Midholt,Business,Small parcel,5,5,0,On time
+BPL-10438,2026-04-22,East,Eastfield,Consumer,Small parcel,2,2,0,On time
+BPL-10458,2026-04-22,North,Ashvale,Consumer,Furniture,4,5,1,Late
+BPL-10462,2026-04-22,South,Southmere,Business,Small parcel,3,3,0,On time
+BPL-10474,2026-04-22,South,Brenholt,Consumer,Small parcel,3,3,0,On time
+BPL-10534,2026-04-22,East,Eastfield,Business,Small parcel,4,4,0,On time
+BPL-10597,2026-04-22,North,Caldmoor,Business,Pallet,5,8,3,Late
+BPL-10617,2026-04-22,West,Wrenford,Consumer,Small parcel,2,2,0,On time
+BPL-10805,2026-04-22,East,Eastfield,Business,Large parcel,4,5,1,Late
+BPL-10819,2026-04-22,West,Wrenford,Business,Small parcel,2,2,0,On time
+BPL-10885,2026-04-22,North,Ashvale,Business,Large parcel,2,2,0,On time
+BPL-10904,2026-04-22,North,Ashvale,Consumer,Furniture,4,5,1,Late
+BPL-10936,2026-04-22,North,Caldmoor,Business,Large parcel,5,5,0,On time
+BPL-10938,2026-04-22,South,Southmere,Business,Large parcel,3,3,0,On time
+BPL-10945,2026-04-22,South,Southmere,Consumer,Small parcel,2,2,0,On time
+BPL-10972,2026-04-22,West,Wrenford,Business,Furniture,3,3,0,On time
+BPL-11028,2026-04-22,Central,Midholt,Business,Pallet,3,3,0,On time
+BPL-11045,2026-04-22,South,Brenholt,Business,Small parcel,3,3,0,On time
+BPL-11088,2026-04-22,South,Brenholt,Business,Large parcel,4,4,0,On time
+BPL-11130,2026-04-22,West,Wrenford,Consumer,Large parcel,4,4,0,On time
+BPL-11151,2026-04-22,South,Southmere,Business,Small parcel,4,4,0,On time
+BPL-10102,2026-04-23,North,Ashvale,Consumer,Pallet,3,4,1,Late
+BPL-10108,2026-04-23,South,Southmere,Consumer,Small parcel,4,5,1,Late
+BPL-10119,2026-04-23,Central,Midholt,Consumer,Small parcel,3,3,0,On time
+BPL-10135,2026-04-23,East,Eastfield,Business,Pallet,5,5,0,On time
+BPL-10230,2026-04-23,West,Wrenford,Consumer,Pallet,4,9,5,Late
+BPL-10322,2026-04-23,East,Eastfield,Business,Large parcel,4,4,0,On time
+BPL-10341,2026-04-23,North,Caldmoor,Consumer,Pallet,3,3,0,On time
+BPL-10348,2026-04-23,West,Wrenford,Business,Large parcel,5,5,0,On time
+BPL-10430,2026-04-23,North,Caldmoor,Business,Small parcel,3,3,0,On time
+BPL-10446,2026-04-23,West,Wrenford,Business,Small parcel,3,3,0,On time
+BPL-10505,2026-04-23,Central,Midholt,Business,Large parcel,2,2,0,On time
+BPL-10560,2026-04-23,East,Eastfield,Consumer,Pallet,2,3,1,Late
+BPL-10596,2026-04-23,South,Brenholt,Consumer,Furniture,2,2,0,On time
+BPL-10646,2026-04-23,Central,Midholt,Consumer,Small parcel,4,4,0,On time
+BPL-10652,2026-04-23,West,Wrenford,Business,Pallet,4,4,0,On time
+BPL-10662,2026-04-23,South,Southmere,Business,Large parcel,2,2,0,On time
+BPL-10716,2026-04-23,West,Wrenford,Business,Pallet,5,5,0,On time
+BPL-10723,2026-04-23,East,Eastfield,Business,Large parcel,2,2,0,On time
+BPL-10757,2026-04-23,East,Eastfield,Business,Small parcel,2,2,0,On time
+BPL-10815,2026-04-23,East,Eastfield,Business,Large parcel,3,3,0,On time
+BPL-10887,2026-04-23,Central,Midholt,Business,Large parcel,4,4,0,On time
+BPL-10891,2026-04-23,North,Ashvale,Business,Small parcel,3,3,0,On time
+BPL-10910,2026-04-23,Central,Midholt,Consumer,Small parcel,3,3,0,On time
+BPL-10928,2026-04-23,Central,Midholt,Consumer,Pallet,2,2,0,On time
+BPL-10981,2026-04-23,North,Caldmoor,Business,Large parcel,4,4,0,On time
+BPL-10989,2026-04-23,South,Southmere,Business,Furniture,4,6,2,Late
+BPL-11000,2026-04-23,South,Southmere,Business,Furniture,4,5,1,Late
+BPL-11013,2026-04-23,East,Eastfield,Business,Large parcel,3,3,0,On time
+BPL-11091,2026-04-23,North,Ashvale,Business,Large parcel,2,2,0,On time
+BPL-11147,2026-04-23,North,Caldmoor,Business,Pallet,3,3,0,On time
+BPL-11171,2026-04-23,East,Eastfield,Consumer,Pallet,3,3,0,On time
+BPL-11186,2026-04-23,West,Wrenford,Consumer,Small parcel,5,5,0,On time
+BPL-11211,2026-04-23,North,Ashvale,Consumer,Small parcel,2,2,0,On time
+BPL-11222,2026-04-23,Central,Midholt,Business,Small parcel,2,2,0,On time
+BPL-10038,2026-04-24,North,Ashvale,Business,Small parcel,3,9,6,Late
+BPL-10082,2026-04-24,East,Eastfield,Consumer,Furniture,3,4,1,Late
+BPL-10130,2026-04-24,South,Southmere,Business,Furniture,3,3,0,On time
+BPL-10131,2026-04-24,East,Eastfield,Consumer,Furniture,5,5,0,On time
+BPL-10262,2026-04-24,Central,Midholt,Business,Furniture,3,3,0,On time
+BPL-10273,2026-04-24,West,Wrenford,Business,Furniture,3,3,0,On time
+BPL-10372,2026-04-24,North,Caldmoor,Business,Furniture,3,5,2,Late
+BPL-10376,2026-04-24,North,Caldmoor,Consumer,Small parcel,3,3,0,On time
+BPL-10461,2026-04-24,Central,Midholt,Consumer,Large parcel,3,3,0,On time
+BPL-10480,2026-04-24,North,Ashvale,Consumer,Large parcel,3,5,2,Late
+BPL-10487,2026-04-24,North,Caldmoor,Business,Small parcel,3,3,0,On time
+BPL-10538,2026-04-24,East,Eastfield,Business,Small parcel,2,4,2,Late
+BPL-10633,2026-04-24,East,Eastfield,Business,Small parcel,3,3,0,On time
+BPL-10700,2026-04-24,South,Southmere,Consumer,Pallet,3,3,0,On time
+BPL-10708,2026-04-24,South,Brenholt,Business,Pallet,3,3,0,On time
+BPL-10732,2026-04-24,North,Ashvale,Consumer,Pallet,3,3,0,On time
+BPL-10778,2026-04-24,West,Wrenford,Business,Large parcel,4,4,0,On time
+BPL-10862,2026-04-24,South,Southmere,Consumer,Small parcel,4,4,0,On time
+BPL-10868,2026-04-24,East,Eastfield,Consumer,Small parcel,2,2,0,On time
+BPL-10889,2026-04-24,North,Ashvale,Consumer,Pallet,5,5,0,On time
+BPL-10905,2026-04-24,Central,Midholt,Business,Large parcel,3,3,0,On time
+BPL-10911,2026-04-24,North,Caldmoor,Consumer,Small parcel,4,9,5,Late
+BPL-10931,2026-04-24,Central,Midholt,Business,Small parcel,4,4,0,On time
+BPL-10996,2026-04-24,East,Eastfield,Business,Small parcel,4,4,0,On time
+BPL-11005,2026-04-24,South,Southmere,Consumer,Small parcel,3,3,0,On time
+BPL-11056,2026-04-24,North,Ashvale,Business,Small parcel,3,3,0,On time
+BPL-11082,2026-04-24,West,Wrenford,Consumer,Small parcel,2,2,0,On time
+BPL-11115,2026-04-24,North,Ashvale,Consumer,Large parcel,2,3,1,Late
+BPL-11185,2026-04-24,Central,Midholt,Consumer,Small parcel,4,4,0,On time
+BPL-11189,2026-04-24,North,Ashvale,Consumer,Small parcel,3,3,0,On time
+BPL-11199,2026-04-24,South,Southmere,Consumer,Large parcel,4,9,5,Late
+BPL-10007,2026-04-25,North,Ashvale,Consumer,Pallet,2,4,2,Late
+BPL-10029,2026-04-25,East,Eastfield,Consumer,Furniture,3,3,0,On time
+BPL-10033,2026-04-25,Central,Midholt,Business,Small parcel,3,3,0,On time
+BPL-10041,2026-04-25,North,Caldmoor,Business,Large parcel,3,3,0,On time
+BPL-10181,2026-04-25,North,Caldmoor,Consumer,Small parcel,3,3,0,On time
+BPL-10335,2026-04-25,North,Ashvale,Business,Pallet,2,2,0,On time
+BPL-10358,2026-04-25,West,Wrenford,Consumer,Large parcel,3,3,0,On time
+BPL-10425,2026-04-25,Central,Midholt,Business,Small parcel,2,2,0,On time
+BPL-10959,2026-04-25,Central,Midholt,Consumer,Pallet,2,2,0,On time
+BPL-11075,2026-04-25,South,Southmere,Consumer,Small parcel,2,2,0,On time
+BPL-11080,2026-04-25,West,Wrenford,Consumer,Small parcel,2,2,0,On time
+BPL-11182,2026-04-25,South,Brenholt,Business,Furniture,2,2,0,On time

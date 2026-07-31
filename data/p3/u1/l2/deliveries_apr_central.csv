@@ -1,0 +1,18 @@
+delivery_id,dispatch_date,region,carrier,planned_days,actual_days
+DP-5019,"Apr 20, 2026",Sth,Cargo24,2,2
+DP-5020,"Apr 12, 2026",W,Cargo24,2,5
+DP-5021,"Apr 22, 2026",Sth,Cargo24,2,1
+DP-5022,"Apr 4, 2026",E,Cargo24,3,3
+DP-5023,"Apr 22, 2026",South,Swiftline,3,2
+DP-5024,"Apr 17, 2026",N,RegioFreight,4,4
+DP-5025,"Apr 2, 2026",East,Cargo24,4,4
+DP-5026,"Apr 19, 2026",E,RegioFreight,2,1
+DP-5027,"Apr 17, 2026",East,RegioFreight,4,3
+DP-5028,"Apr 19, 2026",North,Swiftline,4,3
+DP-5029,"Apr 17, 2026",West,Swiftline,4,3
+DP-5030,"Apr 11, 2026",Sth,RegioFreight,2,2
+DP-5031,"Apr 8, 2026",North,Cargo24,4,6
+DP-5032,"Apr 21, 2026",W,Swiftline,4,4
+DP-5033,"Apr 19, 2026",N,Swiftline,2,4
+DP-5034,"Apr 8, 2026",West,Swiftline,4,3
+DP-5035,"Apr 16, 2026",South,Cargo24,4,3

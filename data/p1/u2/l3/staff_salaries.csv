@@ -1,0 +1,125 @@
+employee_id,department,grade,annual_salary_eur,snapshot
+E-1001,Client Services,Junior,26200,2026-01
+E-1002,Client Services,Junior,27400,2026-01
+E-1003,Client Services,Junior,28900,2026-01
+E-1004,Client Services,Associate,30100,2026-01
+E-1005,Client Services,Associate,31000,2026-01
+E-1006,Client Services,Associate,32000,2026-01
+E-1007,Client Services,Associate,33700,2026-01
+E-1008,Client Services,Associate,34600,2026-01
+E-1009,Client Services,Associate,35100,2026-01
+E-1010,Finance,Junior,26700,2026-01
+E-1011,Finance,Associate,30200,2026-01
+E-1012,Finance,Associate,34500,2026-01
+E-1013,Finance,Associate,37100,2026-01
+E-1014,Finance,Senior,38200,2026-01
+E-1015,Finance,Senior,46900,2026-01
+E-1016,Finance,Manager,51600,2026-01
+E-1017,Finance,Manager,51800,2026-01
+E-1018,Finance,Manager,55300,2026-01
+E-1019,Finance,Manager,58800,2026-01
+E-1020,Finance,Manager,66200,2026-01
+E-1021,Operations,Junior,24300,2026-01
+E-1022,Operations,Junior,27800,2026-01
+E-1023,Operations,Junior,29600,2026-01
+E-1024,Operations,Associate,31600,2026-01
+E-1025,Operations,Associate,33400,2026-01
+E-1026,Operations,Associate,35200,2026-01
+E-1027,Operations,Associate,36400,2026-01
+E-1028,Operations,Associate,37900,2026-01
+E-1029,Operations,Senior,44900,2026-01
+E-1030,Operations,Senior,46900,2026-01
+E-1031,Operations,Senior,47800,2026-01
+E-1032,Operations,Manager,50800,2026-01
+E-1033,Operations,Manager,54600,2026-01
+E-1034,Operations,Manager,59300,2026-01
+E-1035,Operations,Manager,61800,2026-01
+E-1036,People,Junior,27100,2026-01
+E-1037,People,Associate,31900,2026-01
+E-1038,People,Senior,40700,2026-01
+E-1039,People,Manager,48900,2026-01
+E-1040,People,Manager,49100,2026-01
+E-1041,People,Director,77600,2026-01
+E-1042,Sales,Junior,29200,2026-01
+E-1043,Sales,Associate,32700,2026-01
+E-1044,Sales,Associate,36100,2026-01
+E-1045,Sales,Senior,38400,2026-01
+E-1046,Sales,Manager,48300,2026-01
+E-1047,Sales,Manager,53100,2026-01
+E-1048,Technology,Junior,28400,2026-01
+E-1049,Technology,Associate,30900,2026-01
+E-1050,Technology,Associate,33800,2026-01
+E-1051,Technology,Associate,36800,2026-01
+E-1052,Technology,Senior,38100,2026-01
+E-1053,Technology,Senior,45300,2026-01
+E-1054,Technology,Manager,48700,2026-01
+E-1055,Technology,Manager,49600,2026-01
+E-1056,Technology,Manager,52400,2026-01
+E-1057,Technology,Manager,55900,2026-01
+E-1058,Technology,Manager,57600,2026-01
+E-1059,Technology,Manager,59400,2026-01
+E-1060,Technology,Manager,71400,2026-01
+E-1001,Client Services,Junior,26200,2026-12
+E-1002,Client Services,Junior,27400,2026-12
+E-1003,Client Services,Junior,28900,2026-12
+E-1004,Client Services,Associate,30100,2026-12
+E-1005,Client Services,Associate,31000,2026-12
+E-1006,Client Services,Associate,32000,2026-12
+E-1007,Client Services,Associate,33700,2026-12
+E-1008,Client Services,Associate,34600,2026-12
+E-1009,Client Services,Associate,35100,2026-12
+E-1010,Finance,Junior,26700,2026-12
+E-1011,Finance,Associate,30200,2026-12
+E-1012,Finance,Associate,34500,2026-12
+E-1013,Finance,Associate,37100,2026-12
+E-1014,Finance,Senior,38200,2026-12
+E-1015,Finance,Senior,46900,2026-12
+E-1016,Finance,Manager,51600,2026-12
+E-1017,Finance,Manager,51800,2026-12
+E-1018,Finance,Manager,55300,2026-12
+E-1019,Finance,Manager,58800,2026-12
+E-1020,Finance,Manager,66200,2026-12
+E-1021,Operations,Junior,24300,2026-12
+E-1022,Operations,Junior,27800,2026-12
+E-1023,Operations,Junior,29600,2026-12
+E-1024,Operations,Associate,31600,2026-12
+E-1025,Operations,Associate,33400,2026-12
+E-1026,Operations,Associate,35200,2026-12
+E-1027,Operations,Associate,36400,2026-12
+E-1028,Operations,Associate,37900,2026-12
+E-1029,Operations,Senior,44900,2026-12
+E-1030,Operations,Senior,46900,2026-12
+E-1031,Operations,Senior,47800,2026-12
+E-1032,Operations,Manager,50800,2026-12
+E-1033,Operations,Manager,54600,2026-12
+E-1034,Operations,Manager,59300,2026-12
+E-1035,Operations,Manager,61800,2026-12
+E-1036,People,Junior,27100,2026-12
+E-1037,People,Associate,31900,2026-12
+E-1038,People,Senior,40700,2026-12
+E-1039,People,Manager,48900,2026-12
+E-1040,People,Manager,49100,2026-12
+E-1041,People,Director,77600,2026-12
+E-1042,Sales,Junior,29200,2026-12
+E-1043,Sales,Associate,32700,2026-12
+E-1044,Sales,Associate,36100,2026-12
+E-1045,Sales,Senior,38400,2026-12
+E-1046,Sales,Manager,48300,2026-12
+E-1047,Sales,Manager,53100,2026-12
+E-1048,Technology,Junior,28400,2026-12
+E-1049,Technology,Associate,30900,2026-12
+E-1050,Technology,Associate,33800,2026-12
+E-1051,Technology,Associate,36800,2026-12
+E-1052,Technology,Senior,38100,2026-12
+E-1053,Technology,Senior,45300,2026-12
+E-1054,Technology,Manager,48700,2026-12
+E-1055,Technology,Manager,49600,2026-12
+E-1056,Technology,Manager,52400,2026-12
+E-1057,Technology,Manager,55900,2026-12
+E-1058,Technology,Manager,57600,2026-12
+E-1059,Technology,Manager,59400,2026-12
+E-1060,Technology,Manager,71400,2026-12
+E-1061,Client Services,Director,86000,2026-12
+E-1062,Operations,Director,94500,2026-12
+E-1063,Technology,Director,101500,2026-12
+E-1064,Finance,Director,110000,2026-12
