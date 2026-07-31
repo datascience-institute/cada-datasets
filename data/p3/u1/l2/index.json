@@ -1,0 +1,51 @@
+{
+  "code": "P3U1L2",
+  "part": "Part 3 — Data Preparation and Analytics Practice",
+  "unit": "Unit 1 — Excel for Analyst Workflows",
+  "lesson": "L2 — Power Query for Data Preparation",
+  "slug": "depot-deliveries",
+  "datasets": [
+    {
+      "file": "deliveries_apr_north.csv",
+      "role": "practice",
+      "rows": 18,
+      "description": "April deliveries for the North depot.",
+      "columns": [
+        "delivery_id",
+        "dispatch_date",
+        "region",
+        "carrier",
+        "planned_days",
+        "actual_days"
+      ]
+    },
+    {
+      "file": "deliveries_apr_south.csv",
+      "role": "practice",
+      "rows": 16,
+      "description": "April deliveries for the South depot.",
+      "columns": [
+        "delivery_id",
+        "dispatch_date",
+        "region",
+        "carrier",
+        "planned_days",
+        "actual_days"
+      ]
+    },
+    {
+      "file": "deliveries_apr_central.csv",
+      "role": "practice",
+      "rows": 17,
+      "description": "April deliveries for the Central depot.",
+      "columns": [
+        "delivery_id",
+        "dispatch_date",
+        "region",
+        "carrier",
+        "planned_days",
+        "actual_days"
+      ]
+    }
+  ]
+}

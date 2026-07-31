@@ -1,0 +1,31 @@
+{
+  "code": "P2U2L1",
+  "part": "Part 2 — Reporting and Business Intelligence",
+  "unit": "Unit 2 — Power BI for Workplace Reporting",
+  "lesson": "L1 — Building a Simple Power BI Report",
+  "slug": "delivery-performance",
+  "datasets": [
+    {
+      "file": "delivery_log.csv",
+      "role": "practice",
+      "rows": 6000,
+      "description": "Individual deliveries with carrier, planned vs actual days and status.",
+      "columns": [
+        "delivery_id",
+        "order_date",
+        "month",
+        "region",
+        "carrier",
+        "planned_days",
+        "actual_days",
+        "status",
+        "days_late"
+      ]
+    },
+    {
+      "file": "CADA_P2U2L1_delivery_performance_report.pbix",
+      "role": "practice",
+      "description": "Power BI report file (delivery performance report)."
+    }
+  ]
+}

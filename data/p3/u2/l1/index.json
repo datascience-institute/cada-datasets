@@ -1,0 +1,46 @@
+{
+  "code": "P3U2L1",
+  "part": "Part 3 — Data Preparation and Analytics Practice",
+  "unit": "Unit 2 — SQL for Business Reporting",
+  "lesson": "L1 — How Databases Organise Business Data",
+  "slug": "cedar-lane-store",
+  "datasets": [
+    {
+      "file": "customers.csv",
+      "role": "practice",
+      "rows": 40,
+      "description": "Customers table of the lesson's relational sample database.",
+      "columns": [
+        "customer_id",
+        "customer_name",
+        "city",
+        "signup_date"
+      ]
+    },
+    {
+      "file": "orders.csv",
+      "role": "practice",
+      "rows": 200,
+      "description": "Orders table of the lesson's relational sample database.",
+      "columns": [
+        "order_id",
+        "order_date",
+        "customer_id",
+        "product_id",
+        "quantity"
+      ]
+    },
+    {
+      "file": "products.csv",
+      "role": "practice",
+      "rows": 25,
+      "description": "Products table of the lesson's relational sample database.",
+      "columns": [
+        "product_id",
+        "product_name",
+        "category",
+        "unit_price"
+      ]
+    }
+  ]
+}

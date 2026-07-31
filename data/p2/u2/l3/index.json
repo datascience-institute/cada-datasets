@@ -1,0 +1,23 @@
+{
+  "code": "P2U2L3",
+  "part": "Part 2 — Reporting and Business Intelligence",
+  "unit": "Unit 2 — Power BI for Workplace Reporting",
+  "lesson": "L3 — AI and Natural Language in BI Tools",
+  "slug": "category-margins",
+  "datasets": [
+    {
+      "file": "category-margins.csv",
+      "role": "practice",
+      "rows": 132,
+      "description": "Monthly units, revenue and cost by product category.",
+      "columns": [
+        "year",
+        "month",
+        "category",
+        "units",
+        "revenue",
+        "cost"
+      ]
+    }
+  ]
+}

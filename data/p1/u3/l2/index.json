@@ -1,0 +1,24 @@
+{
+  "code": "P1U3L2",
+  "part": "Part 1 — Business Analytics Foundations",
+  "unit": "Unit 3 — Exploring Problems with Data and AI",
+  "lesson": "L2 — Using AI to Explore Possible Explanations",
+  "slug": "appointment-cancellations",
+  "datasets": [
+    {
+      "file": "clinic_appointments.csv",
+      "role": "both",
+      "rows": 8640,
+      "description": "Individual clinic appointments with booking lead time, reminder flag and status.",
+      "columns": [
+        "appointment_id",
+        "week",
+        "clinic",
+        "appointment_type",
+        "booking_lead_days",
+        "reminder_sent",
+        "status"
+      ]
+    }
+  ]
+}

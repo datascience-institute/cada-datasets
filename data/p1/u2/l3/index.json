@@ -1,0 +1,22 @@
+{
+  "code": "P1U2L3",
+  "part": "Part 1 — Business Analytics Foundations",
+  "unit": "Unit 2 — Metrics, KPIs and Business Data",
+  "lesson": "L3 — Numerical Literacy for Business Decisions",
+  "slug": "salary-register",
+  "datasets": [
+    {
+      "file": "staff_salaries.csv",
+      "role": "both",
+      "rows": 124,
+      "description": "Employee salary snapshot by department and grade.",
+      "columns": [
+        "employee_id",
+        "department",
+        "grade",
+        "annual_salary_eur",
+        "snapshot"
+      ]
+    }
+  ]
+}

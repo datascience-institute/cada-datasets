@@ -1,0 +1,22 @@
+{
+  "code": "P1U1L2",
+  "part": "Part 1 — Business Analytics Foundations",
+  "unit": "Unit 1 — Business Problems and the Analyst Role",
+  "lesson": "L2 — From Business Question to Analytics Brief",
+  "slug": "retail-store-sales",
+  "datasets": [
+    {
+      "file": "store-sales-april-may.csv",
+      "role": "both",
+      "rows": 1220,
+      "description": "Daily store sales by category, April–May.",
+      "columns": [
+        "date",
+        "store",
+        "category",
+        "units_sold",
+        "revenue_gbp"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "code": "P1U2L1",
+  "part": "Part 1 — Business Analytics Foundations",
+  "unit": "Unit 2 — Metrics, KPIs and Business Data",
+  "lesson": "L1 — Understanding Business Data",
+  "slug": "delivery-performance",
+  "datasets": [
+    {
+      "file": "bluepine-deliveries.csv",
+      "role": "both",
+      "rows": 1240,
+      "description": "Individual deliveries with promised vs actual days and lateness status.",
+      "columns": [
+        "delivery_id",
+        "delivery_date",
+        "region",
+        "depot",
+        "customer_type",
+        "product_category",
+        "promised_days",
+        "actual_days",
+        "days_late",
+        "status"
+      ]
+    }
+  ]
+}

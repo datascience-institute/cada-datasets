@@ -1,0 +1,26 @@
+{
+  "code": "P3U3L2",
+  "part": "Part 3 — Data Preparation and Analytics Practice",
+  "unit": "Unit 3 — Integrated Analytics Practice",
+  "lesson": "L2 — Building the Reporting Output",
+  "slug": "fulfilment-deliveries",
+  "datasets": [
+    {
+      "file": "delivery_orders.csv",
+      "role": "both",
+      "rows": 1200,
+      "description": "Individual delivery orders with promised vs actual days and delivery status.",
+      "columns": [
+        "order_id",
+        "order_date",
+        "depot",
+        "carrier",
+        "product_type",
+        "order_units",
+        "promised_days",
+        "actual_days",
+        "delivery_status"
+      ]
+    }
+  ]
+}

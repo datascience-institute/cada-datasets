@@ -1,0 +1,25 @@
+{
+  "code": "P3U3L3",
+  "part": "Part 3 — Data Preparation and Analytics Practice",
+  "unit": "Unit 3 — Integrated Analytics Practice",
+  "lesson": "L3 — Presenting the Final Recommendation and CPDA® Bridge",
+  "slug": "late-delivery-orders",
+  "datasets": [
+    {
+      "file": "late_deliveries_q2.csv",
+      "role": "practice",
+      "rows": 72,
+      "description": "Q2 orders flagged late, with days late, by depot, carrier and product type.",
+      "columns": [
+        "order_id",
+        "order_date",
+        "depot",
+        "carrier",
+        "product_type",
+        "order_volume_band",
+        "delivered_late",
+        "days_late"
+      ]
+    }
+  ]
+}

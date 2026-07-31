@@ -1,0 +1,835 @@
+{
+  "name": "cada-datasets",
+  "description": "Synthetic, DSI-authored datasets for the 27 lessons of the CADA certification.",
+  "license": "CC-BY-4.0",
+  "attribution": "Data Science Institute",
+  "generated": "2026-07-31",
+  "lessons": [
+    {
+      "code": "P1U1L1",
+      "path": "data/p1/u1/l1",
+      "part": "Part 1 — Business Analytics Foundations",
+      "unit": "Unit 1 — Business Problems and the Analyst Role",
+      "lesson": "L1 — What Business Problems Do Analysts Solve",
+      "slug": "support-call-resolution",
+      "datasets": [
+        {
+          "file": "support_team_calls.csv",
+          "role": "both",
+          "rows": 24,
+          "description": "Weekly call-handling metrics per support team.",
+          "columns": [
+            "team",
+            "week",
+            "calls_handled",
+            "avg_resolution_minutes",
+            "complex_call_share_pct"
+          ],
+          "bytes": 634,
+          "sha256": "7f6bdc1b2258eb0207546e60de4c6ef14e93895a2f37215598642e9c4c4f8fc7"
+        }
+      ]
+    },
+    {
+      "code": "P1U1L2",
+      "path": "data/p1/u1/l2",
+      "part": "Part 1 — Business Analytics Foundations",
+      "unit": "Unit 1 — Business Problems and the Analyst Role",
+      "lesson": "L2 — From Business Question to Analytics Brief",
+      "slug": "retail-store-sales",
+      "datasets": [
+        {
+          "file": "store-sales-april-may.csv",
+          "role": "both",
+          "rows": 1220,
+          "description": "Daily store sales by category, April–May.",
+          "columns": [
+            "date",
+            "store",
+            "category",
+            "units_sold",
+            "revenue_gbp"
+          ],
+          "bytes": 51999,
+          "sha256": "1fbfac23f6b8187d635b5f2290211272038947dd6c8d1314ecbdc367230ebc0d"
+        }
+      ]
+    },
+    {
+      "code": "P1U1L3",
+      "path": "data/p1/u1/l3",
+      "part": "Part 1 — Business Analytics Foundations",
+      "unit": "Unit 1 — Business Problems and the Analyst Role",
+      "lesson": "L3 — AI as an Analyst Assistant from Day One",
+      "slug": "insurance-claims-rise",
+      "datasets": [
+        {
+          "file": "insurance_claims.csv",
+          "role": "both",
+          "rows": 2616,
+          "description": "Individual insurance claims with date, region, policy type, amount and channel.",
+          "columns": [
+            "claim_id",
+            "claim_date",
+            "region",
+            "policy_type",
+            "claim_amount",
+            "channel"
+          ],
+          "bytes": 137799,
+          "sha256": "6235c5a727bb581d78ba4ad7b44d133458d657f68aae0fe24cb1864134eec25b"
+        }
+      ]
+    },
+    {
+      "code": "P1U2L1",
+      "path": "data/p1/u2/l1",
+      "part": "Part 1 — Business Analytics Foundations",
+      "unit": "Unit 2 — Metrics, KPIs and Business Data",
+      "lesson": "L1 — Understanding Business Data",
+      "slug": "delivery-performance",
+      "datasets": [
+        {
+          "file": "bluepine-deliveries.csv",
+          "role": "both",
+          "rows": 1240,
+          "description": "Individual deliveries with promised vs actual days and lateness status.",
+          "columns": [
+            "delivery_id",
+            "delivery_date",
+            "region",
+            "depot",
+            "customer_type",
+            "product_category",
+            "promised_days",
+            "actual_days",
+            "days_late",
+            "status"
+          ],
+          "bytes": 88005,
+          "sha256": "36184ee8d8ba7ad0829daf5f513dd0dfb9efa970c86a2d3db3a84bdadb0a40c5"
+        }
+      ]
+    },
+    {
+      "code": "P1U2L2",
+      "path": "data/p1/u2/l2",
+      "part": "Part 1 — Business Analytics Foundations",
+      "unit": "Unit 2 — Metrics, KPIs and Business Data",
+      "lesson": "L2 — KPIs, Metrics and Targets",
+      "slug": "factory-performance",
+      "datasets": [
+        {
+          "file": "factory_lines.csv",
+          "role": "both",
+          "rows": 36,
+          "description": "Weekly production metrics per factory line.",
+          "columns": [
+            "line",
+            "week",
+            "hours_run",
+            "units_produced",
+            "defects",
+            "rework_units",
+            "downtime_hours"
+          ],
+          "bytes": 1106,
+          "sha256": "9fefb10f78588a7244f61132bf7575d5cf61bf640bb32248d2d3b9d355c8a0ae"
+        }
+      ]
+    },
+    {
+      "code": "P1U2L3",
+      "path": "data/p1/u2/l3",
+      "part": "Part 1 — Business Analytics Foundations",
+      "unit": "Unit 2 — Metrics, KPIs and Business Data",
+      "lesson": "L3 — Numerical Literacy for Business Decisions",
+      "slug": "salary-register",
+      "datasets": [
+        {
+          "file": "staff_salaries.csv",
+          "role": "both",
+          "rows": 124,
+          "description": "Employee salary snapshot by department and grade.",
+          "columns": [
+            "employee_id",
+            "department",
+            "grade",
+            "annual_salary_eur",
+            "snapshot"
+          ],
+          "bytes": 5109,
+          "sha256": "ce17ebe7fdf8c238f9812796c549c4692944c7bb318575a8b8d23503098ef958"
+        }
+      ]
+    },
+    {
+      "code": "P1U3L1",
+      "path": "data/p1/u3/l1",
+      "part": "Part 1 — Business Analytics Foundations",
+      "unit": "Unit 3 — Exploring Problems with Data and AI",
+      "lesson": "L1 — Asking Better Questions of Data",
+      "slug": "branch-processing-delays",
+      "datasets": [
+        {
+          "file": "branch_requests.csv",
+          "role": "both",
+          "rows": 1181,
+          "description": "Individual branch requests with segment, request type and processing days.",
+          "columns": [
+            "request_id",
+            "week",
+            "branch",
+            "segment",
+            "request_type",
+            "processing_days"
+          ],
+          "bytes": 57351,
+          "sha256": "3c9c7f8493a8ee33e58db8666766f5eee3fabedcb07259affa10f4298efebae8"
+        }
+      ]
+    },
+    {
+      "code": "P1U3L2",
+      "path": "data/p1/u3/l2",
+      "part": "Part 1 — Business Analytics Foundations",
+      "unit": "Unit 3 — Exploring Problems with Data and AI",
+      "lesson": "L2 — Using AI to Explore Possible Explanations",
+      "slug": "appointment-cancellations",
+      "datasets": [
+        {
+          "file": "clinic_appointments.csv",
+          "role": "both",
+          "rows": 8640,
+          "description": "Individual clinic appointments with booking lead time, reminder flag and status.",
+          "columns": [
+            "appointment_id",
+            "week",
+            "clinic",
+            "appointment_type",
+            "booking_lead_days",
+            "reminder_sent",
+            "status"
+          ],
+          "bytes": 415041,
+          "sha256": "83fe028e39b68e91823984fb5733302749cf86a6665cb3c44c8c1dac263601da"
+        }
+      ]
+    },
+    {
+      "code": "P1U3L3",
+      "path": "data/p1/u3/l3",
+      "part": "Part 1 — Business Analytics Foundations",
+      "unit": "Unit 3 — Exploring Problems with Data and AI",
+      "lesson": "L3 — Evidence, Assumptions and Limitations",
+      "slug": "course-completion-rates",
+      "datasets": [
+        {
+          "file": "course-completions.csv",
+          "role": "both",
+          "rows": 16,
+          "description": "Course cohort enrolment and completion counts.",
+          "columns": [
+            "cohort_id",
+            "start_month",
+            "schedule",
+            "enrolled",
+            "completed",
+            "status"
+          ],
+          "bytes": 648,
+          "sha256": "c81b4fa08502fa8b9a28a3cb8075f5239d2ade7675aa0f73cff97151b4140f80"
+        }
+      ]
+    },
+    {
+      "code": "P2U1L1",
+      "path": "data/p2/u1/l1",
+      "part": "Part 2 — Reporting and Business Intelligence",
+      "unit": "Unit 1 — Reporting Visuals and Data Storytelling",
+      "lesson": "L1 — Choosing the Right Visual for the Question",
+      "slug": "retail-channel-sales",
+      "datasets": [
+        {
+          "file": "retail_orders.csv",
+          "role": "both",
+          "rows": 4219,
+          "description": "Individual retail orders by week, channel and category.",
+          "columns": [
+            "order_id",
+            "week",
+            "channel",
+            "category",
+            "order_value"
+          ],
+          "bytes": 151892,
+          "sha256": "4afa74a3ef85c1a39dc400cd863c0d543455105cc5e8587b3b8fd281b45afb15"
+        }
+      ]
+    },
+    {
+      "code": "P2U1L2",
+      "path": "data/p2/u1/l2",
+      "part": "Part 2 — Reporting and Business Intelligence",
+      "unit": "Unit 1 — Reporting Visuals and Data Storytelling",
+      "lesson": "L2 — Clear, Honest and Accessible Visual Design",
+      "slug": "claims-settlement",
+      "datasets": [
+        {
+          "file": "claims_settlement.csv",
+          "role": "both",
+          "rows": 60,
+          "description": "Monthly claims processed and settled on time, by region.",
+          "columns": [
+            "month",
+            "region",
+            "claims_processed",
+            "settled_on_time"
+          ],
+          "bytes": 1226,
+          "sha256": "7f11dba4a03d7071f95498916bebe4dfe69d1b5dcfcf07dac57b29915a4a1dea"
+        }
+      ]
+    },
+    {
+      "code": "P2U1L3",
+      "path": "data/p2/u1/l3",
+      "part": "Part 2 — Reporting and Business Intelligence",
+      "unit": "Unit 1 — Reporting Visuals and Data Storytelling",
+      "lesson": "L3 — Turning Visuals into Business Insight",
+      "slug": "production-line-defects",
+      "datasets": [
+        {
+          "file": "line_defects.csv",
+          "role": "both",
+          "rows": 36,
+          "description": "Weekly units produced and defects per production line, with material batch.",
+          "columns": [
+            "line",
+            "week",
+            "units_produced",
+            "defects",
+            "material_batch"
+          ],
+          "bytes": 802,
+          "sha256": "6b5c8b7ea9022860cf6805308a2a08aeb3b2bcd4c415b3b352ec32af0fe86556"
+        }
+      ]
+    },
+    {
+      "code": "P2U2L1",
+      "path": "data/p2/u2/l1",
+      "part": "Part 2 — Reporting and Business Intelligence",
+      "unit": "Unit 2 — Power BI for Workplace Reporting",
+      "lesson": "L1 — Building a Simple Power BI Report",
+      "slug": "delivery-performance",
+      "datasets": [
+        {
+          "file": "delivery_log.csv",
+          "role": "practice",
+          "rows": 6000,
+          "description": "Individual deliveries with carrier, planned vs actual days and status.",
+          "columns": [
+            "delivery_id",
+            "order_date",
+            "month",
+            "region",
+            "carrier",
+            "planned_days",
+            "actual_days",
+            "status",
+            "days_late"
+          ],
+          "bytes": 353467,
+          "sha256": "95f51a1021b213db24814894758b551a68613cc228dd49deea2f496b955420d7"
+        },
+        {
+          "file": "CADA_P2U2L1_delivery_performance_report.pbix",
+          "role": "practice",
+          "description": "Power BI report file (delivery performance report).",
+          "bytes": 145957,
+          "sha256": "915c0e2ba6d1efb3c5496636a5af01100556992900e228eb4ba10f8677497057"
+        }
+      ]
+    },
+    {
+      "code": "P2U2L2",
+      "path": "data/p2/u2/l2",
+      "part": "Part 2 — Reporting and Business Intelligence",
+      "unit": "Unit 2 — Power BI for Workplace Reporting",
+      "lesson": "L2 — Filters, Slicers, Relationships and Simple Measures",
+      "slug": "call-performance",
+      "datasets": [
+        {
+          "file": "calls_q2.csv",
+          "role": "practice",
+          "rows": 720,
+          "description": "Individual Q2 support calls with team, issue type, handle time and SLA flag.",
+          "columns": [
+            "call_id",
+            "call_date",
+            "week",
+            "team_id",
+            "issue_type_id",
+            "handle_minutes",
+            "met_sla"
+          ],
+          "bytes": 24855,
+          "sha256": "5ff70a530b2222513a10079426ded31582cd5526acc06944bcd278d7c965c638"
+        },
+        {
+          "file": "issue_types.csv",
+          "role": "practice",
+          "rows": 4,
+          "description": "Issue-type lookup table.",
+          "columns": [
+            "issue_type_id",
+            "issue_type"
+          ],
+          "bytes": 96,
+          "sha256": "70f686308a28f2962fb5386d65c9b0e45da744ac4c79228f35507be19170a29a"
+        },
+        {
+          "file": "teams.csv",
+          "role": "practice",
+          "rows": 4,
+          "description": "Team lookup table.",
+          "columns": [
+            "team_id",
+            "team_name"
+          ],
+          "bytes": 83,
+          "sha256": "b15648a19ecb7363d75b23090ecf3d73ebaa1546b680d76fbf04866efe85528a"
+        }
+      ]
+    },
+    {
+      "code": "P2U2L3",
+      "path": "data/p2/u2/l3",
+      "part": "Part 2 — Reporting and Business Intelligence",
+      "unit": "Unit 2 — Power BI for Workplace Reporting",
+      "lesson": "L3 — AI and Natural Language in BI Tools",
+      "slug": "category-margins",
+      "datasets": [
+        {
+          "file": "category-margins.csv",
+          "role": "practice",
+          "rows": 132,
+          "description": "Monthly units, revenue and cost by product category.",
+          "columns": [
+            "year",
+            "month",
+            "category",
+            "units",
+            "revenue",
+            "cost"
+          ],
+          "bytes": 5141,
+          "sha256": "3e7aa30d68950cc41ec44143e01789ccbba26a81c47c26a44c5f87f814f646c9"
+        }
+      ]
+    },
+    {
+      "code": "P2U3L1",
+      "path": "data/p2/u3/l1",
+      "part": "Part 2 — Reporting and Business Intelligence",
+      "unit": "Unit 3 — Stakeholder Communication and Reporting Decisions",
+      "lesson": "L1 — Matching Reports to Stakeholder Needs",
+      "slug": "clinic-capacity-waiting-times",
+      "datasets": [
+        {
+          "file": "clinic_appointments.csv",
+          "role": "both",
+          "rows": 3118,
+          "description": "One row per appointment across six specialty clinics, 12 weeks.",
+          "columns": [
+            "appointment_id",
+            "week",
+            "appointment_date",
+            "specialty",
+            "slot_capacity",
+            "booked",
+            "wait_days",
+            "status"
+          ],
+          "bytes": 166452,
+          "sha256": "eb2a2a16d5bb8f9474e97122874d335176e935757792e4846da5a739f7d166c0"
+        }
+      ]
+    },
+    {
+      "code": "P2U3L2",
+      "path": "data/p2/u3/l2",
+      "part": "Part 2 — Reporting and Business Intelligence",
+      "unit": "Unit 3 — Stakeholder Communication and Reporting Decisions",
+      "lesson": "L2 — Writing Clear Business Recommendations",
+      "slug": "store-performance-dashboard",
+      "datasets": [
+        {
+          "file": "store_sales.csv",
+          "role": "both",
+          "rows": 144,
+          "description": "Weekly store performance: footfall, transactions, sales, staffing and stock availability.",
+          "columns": [
+            "store_id",
+            "store_name",
+            "region",
+            "week",
+            "week_start",
+            "footfall",
+            "transactions",
+            "gross_sales_gbp",
+            "staff_hours",
+            "stock_availability_pct",
+            "promo_active"
+          ],
+          "bytes": 10268,
+          "sha256": "0d364475e501de196ab889c1fc3be5b3f115f6293c5d76ba42c913d70fc032b7"
+        }
+      ]
+    },
+    {
+      "code": "P2U3L3",
+      "path": "data/p2/u3/l3",
+      "part": "Part 2 — Reporting and Business Intelligence",
+      "unit": "Unit 3 — Stakeholder Communication and Reporting Decisions",
+      "lesson": "L3 — Communicating Risk, Uncertainty and Limitations",
+      "slug": "regional-claims-reporting",
+      "datasets": [
+        {
+          "file": "claims_by_region.csv",
+          "role": "both",
+          "rows": 5173,
+          "description": "Individual claims by region, month, type, amount and status.",
+          "columns": [
+            "claim_id",
+            "region",
+            "month",
+            "claim_type",
+            "claim_amount",
+            "status"
+          ],
+          "bytes": 256881,
+          "sha256": "0aeafa5a1695f89902000864e96884f206164078a355be17a6b83fd99941f8d4"
+        }
+      ]
+    },
+    {
+      "code": "P3U1L1",
+      "path": "data/p3/u1/l1",
+      "part": "Part 3 — Data Preparation and Analytics Practice",
+      "unit": "Unit 1 — Excel for Analyst Workflows",
+      "lesson": "L1 — Cleaning and Structuring Data in Excel",
+      "slug": "production-line-quality-log",
+      "datasets": [
+        {
+          "file": "production_log_week3.xlsx",
+          "role": "practice",
+          "description": "Excel workbook: week 3 production log.",
+          "bytes": 7844,
+          "sha256": "16f225e391912c3d207d0db93ce40bdc772153a86cb49cbd8c06391f6a93a541"
+        }
+      ]
+    },
+    {
+      "code": "P3U1L2",
+      "path": "data/p3/u1/l2",
+      "part": "Part 3 — Data Preparation and Analytics Practice",
+      "unit": "Unit 1 — Excel for Analyst Workflows",
+      "lesson": "L2 — Power Query for Data Preparation",
+      "slug": "depot-deliveries",
+      "datasets": [
+        {
+          "file": "deliveries_apr_north.csv",
+          "role": "practice",
+          "rows": 18,
+          "description": "April deliveries for the North depot.",
+          "columns": [
+            "delivery_id",
+            "dispatch_date",
+            "region",
+            "carrier",
+            "planned_days",
+            "actual_days"
+          ],
+          "bytes": 776,
+          "sha256": "7a85bea620cbe75ad0ada115e646adb57df1964ba3265e56254cf783902afc7c"
+        },
+        {
+          "file": "deliveries_apr_south.csv",
+          "role": "practice",
+          "rows": 16,
+          "description": "April deliveries for the South depot.",
+          "columns": [
+            "delivery_id",
+            "dispatch_date",
+            "region",
+            "carrier",
+            "planned_days",
+            "actual_days"
+          ],
+          "bytes": 701,
+          "sha256": "0b5a5776a1407e30b1e770f3118156adaabfa3399ff624a8bdc97a43f02a5ac3"
+        },
+        {
+          "file": "deliveries_apr_central.csv",
+          "role": "practice",
+          "rows": 17,
+          "description": "April deliveries for the Central depot.",
+          "columns": [
+            "delivery_id",
+            "dispatch_date",
+            "region",
+            "carrier",
+            "planned_days",
+            "actual_days"
+          ],
+          "bytes": 775,
+          "sha256": "13925812dd56fe6573102b95fb5b34c056d8d8380a6d25f5930cb266377fe2c5"
+        }
+      ]
+    },
+    {
+      "code": "P3U1L3",
+      "path": "data/p3/u1/l3",
+      "part": "Part 3 — Data Preparation and Analytics Practice",
+      "unit": "Unit 1 — Excel for Analyst Workflows",
+      "lesson": "L3 — Pivot Tables, Lookups and Validation Checks",
+      "slug": "invoices-customers",
+      "datasets": [
+        {
+          "file": "invoices_q2.csv",
+          "role": "practice",
+          "rows": 42,
+          "description": "Q2 invoices with invoice amount and amount paid.",
+          "columns": [
+            "invoice_id",
+            "customer_id",
+            "invoice_amount",
+            "amount_paid"
+          ],
+          "bytes": 1567,
+          "sha256": "3689787c076b1a426fd42ef2be32fe8594013d440ee12d49054e7655726e8b96"
+        },
+        {
+          "file": "customers_q2.csv",
+          "role": "practice",
+          "rows": 12,
+          "description": "Q2 customer lookup with segment.",
+          "columns": [
+            "customer_id",
+            "customer_name",
+            "segment"
+          ],
+          "bytes": 434,
+          "sha256": "76f7da43f422e6b9ac120a351139325ee4a6387c7df1145b542005c506eb5a17"
+        }
+      ]
+    },
+    {
+      "code": "P3U2L1",
+      "path": "data/p3/u2/l1",
+      "part": "Part 3 — Data Preparation and Analytics Practice",
+      "unit": "Unit 2 — SQL for Business Reporting",
+      "lesson": "L1 — How Databases Organise Business Data",
+      "slug": "cedar-lane-store",
+      "datasets": [
+        {
+          "file": "customers.csv",
+          "role": "practice",
+          "rows": 40,
+          "description": "Customers table of the lesson's relational sample database.",
+          "columns": [
+            "customer_id",
+            "customer_name",
+            "city",
+            "signup_date"
+          ],
+          "bytes": 1657,
+          "sha256": "2440fae553303c8400a86cf5cf8052f78d1f874c371dae1107df8ddd70ba02c8"
+        },
+        {
+          "file": "orders.csv",
+          "role": "practice",
+          "rows": 200,
+          "description": "Orders table of the lesson's relational sample database.",
+          "columns": [
+            "order_id",
+            "order_date",
+            "customer_id",
+            "product_id",
+            "quantity"
+          ],
+          "bytes": 7053,
+          "sha256": "7caebb836fc740679d0e296e02db1b2aeda0ded666ce249bff26acd0cb8027e0"
+        },
+        {
+          "file": "products.csv",
+          "role": "practice",
+          "rows": 25,
+          "description": "Products table of the lesson's relational sample database.",
+          "columns": [
+            "product_id",
+            "product_name",
+            "category",
+            "unit_price"
+          ],
+          "bytes": 1126,
+          "sha256": "911887c76aca1708c93f57e456ebbe617e0cf899b510bb1d9c814b9d738fd29d"
+        }
+      ]
+    },
+    {
+      "code": "P3U2L2",
+      "path": "data/p3/u2/l2",
+      "part": "Part 3 — Data Preparation and Analytics Practice",
+      "unit": "Unit 2 — SQL for Business Reporting",
+      "lesson": "L2 — Retrieving and Filtering Data with SQL",
+      "slug": "support-tickets",
+      "datasets": [
+        {
+          "file": "support-tickets.csv",
+          "role": "practice",
+          "rows": 140,
+          "description": "Individual support tickets with tier, channel, issue type and response hours.",
+          "columns": [
+            "ticket_id",
+            "customer_id",
+            "customer_tier",
+            "opened_date",
+            "channel",
+            "issue_type",
+            "response_hours",
+            "status"
+          ],
+          "bytes": 8526,
+          "sha256": "34c2ae9bbf36dfac376d703be92baf3ffa6fb9704257e8828d16704ab9e60550"
+        }
+      ]
+    },
+    {
+      "code": "P3U2L3",
+      "path": "data/p3/u2/l3",
+      "part": "Part 3 — Data Preparation and Analytics Practice",
+      "unit": "Unit 2 — SQL for Business Reporting",
+      "lesson": "L3 — Summarising and Joining Data for Reports",
+      "slug": "policies-claims",
+      "datasets": [
+        {
+          "file": "policies.csv",
+          "role": "practice",
+          "rows": 110,
+          "description": "Insurance policies with type, region and annual premium.",
+          "columns": [
+            "policy_id",
+            "policy_type",
+            "region",
+            "start_date",
+            "annual_premium"
+          ],
+          "bytes": 4351,
+          "sha256": "93041a49c4dcac0bd51777d9d780bba64c3c5f4ff1b1099e29473b6856883d6a"
+        },
+        {
+          "file": "claims.csv",
+          "role": "practice",
+          "rows": 35,
+          "description": "Claims linked to policies by policy_id.",
+          "columns": [
+            "claim_id",
+            "policy_id",
+            "claim_amount",
+            "claim_date",
+            "claim_status"
+          ],
+          "bytes": 1610,
+          "sha256": "2951322000f32b48a8051f9e00f6515970fb27f0b0a018ea2af5857b876b5f41"
+        }
+      ]
+    },
+    {
+      "code": "P3U3L1",
+      "path": "data/p3/u3/l1",
+      "part": "Part 3 — Data Preparation and Analytics Practice",
+      "unit": "Unit 3 — Integrated Analytics Practice",
+      "lesson": "L1 — Preparing the Analysis Workflow",
+      "slug": "factory-output-decline",
+      "datasets": [
+        {
+          "file": "factory-output-decline.csv",
+          "role": "practice",
+          "rows": 36,
+          "description": "Weekly line output with downtime, staffing and defects.",
+          "columns": [
+            "week",
+            "week_start",
+            "line",
+            "units_produced",
+            "downtime_hours",
+            "staff_on_shift",
+            "units_defective"
+          ],
+          "bytes": 1360,
+          "sha256": "dbba5bd9600a7d0b9e3541ecd3f1d01fd15cd4356b6611c3c6474a08ceabf100"
+        }
+      ]
+    },
+    {
+      "code": "P3U3L2",
+      "path": "data/p3/u3/l2",
+      "part": "Part 3 — Data Preparation and Analytics Practice",
+      "unit": "Unit 3 — Integrated Analytics Practice",
+      "lesson": "L2 — Building the Reporting Output",
+      "slug": "fulfilment-deliveries",
+      "datasets": [
+        {
+          "file": "delivery_orders.csv",
+          "role": "both",
+          "rows": 1200,
+          "description": "Individual delivery orders with promised vs actual days and delivery status.",
+          "columns": [
+            "order_id",
+            "order_date",
+            "depot",
+            "carrier",
+            "product_type",
+            "order_units",
+            "promised_days",
+            "actual_days",
+            "delivery_status"
+          ],
+          "bytes": 78873,
+          "sha256": "41945ed037506020b4f5747171bb3a2a325ef96904bbf7b6881d343bda943c82"
+        }
+      ]
+    },
+    {
+      "code": "P3U3L3",
+      "path": "data/p3/u3/l3",
+      "part": "Part 3 — Data Preparation and Analytics Practice",
+      "unit": "Unit 3 — Integrated Analytics Practice",
+      "lesson": "L3 — Presenting the Final Recommendation and CPDA® Bridge",
+      "slug": "late-delivery-orders",
+      "datasets": [
+        {
+          "file": "late_deliveries_q2.csv",
+          "role": "practice",
+          "rows": 72,
+          "description": "Q2 orders flagged late, with days late, by depot, carrier and product type.",
+          "columns": [
+            "order_id",
+            "order_date",
+            "depot",
+            "carrier",
+            "product_type",
+            "order_volume_band",
+            "delivered_late",
+            "days_late"
+          ],
+          "bytes": 4549,
+          "sha256": "d91e1a96701dc5e632738523b94beae278bb950b60d637c03f9a05afdac1d003"
+        }
+      ]
+    }
+  ]
+}

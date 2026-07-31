@@ -1,0 +1,24 @@
+{
+  "code": "P1U2L2",
+  "part": "Part 1 — Business Analytics Foundations",
+  "unit": "Unit 2 — Metrics, KPIs and Business Data",
+  "lesson": "L2 — KPIs, Metrics and Targets",
+  "slug": "factory-performance",
+  "datasets": [
+    {
+      "file": "factory_lines.csv",
+      "role": "both",
+      "rows": 36,
+      "description": "Weekly production metrics per factory line.",
+      "columns": [
+        "line",
+        "week",
+        "hours_run",
+        "units_produced",
+        "defects",
+        "rework_units",
+        "downtime_hours"
+      ]
+    }
+  ]
+}

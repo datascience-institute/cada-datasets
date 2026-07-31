@@ -1,0 +1,25 @@
+{
+  "code": "P2U3L1",
+  "part": "Part 2 — Reporting and Business Intelligence",
+  "unit": "Unit 3 — Stakeholder Communication and Reporting Decisions",
+  "lesson": "L1 — Matching Reports to Stakeholder Needs",
+  "slug": "clinic-capacity-waiting-times",
+  "datasets": [
+    {
+      "file": "clinic_appointments.csv",
+      "role": "both",
+      "rows": 3118,
+      "description": "One row per appointment across six specialty clinics, 12 weeks.",
+      "columns": [
+        "appointment_id",
+        "week",
+        "appointment_date",
+        "specialty",
+        "slot_capacity",
+        "booked",
+        "wait_days",
+        "status"
+      ]
+    }
+  ]
+}

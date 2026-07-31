@@ -1,0 +1,23 @@
+{
+  "code": "P1U3L3",
+  "part": "Part 1 — Business Analytics Foundations",
+  "unit": "Unit 3 — Exploring Problems with Data and AI",
+  "lesson": "L3 — Evidence, Assumptions and Limitations",
+  "slug": "course-completion-rates",
+  "datasets": [
+    {
+      "file": "course-completions.csv",
+      "role": "both",
+      "rows": 16,
+      "description": "Course cohort enrolment and completion counts.",
+      "columns": [
+        "cohort_id",
+        "start_month",
+        "schedule",
+        "enrolled",
+        "completed",
+        "status"
+      ]
+    }
+  ]
+}

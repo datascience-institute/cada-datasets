@@ -1,0 +1,23 @@
+{
+  "code": "P2U3L3",
+  "part": "Part 2 — Reporting and Business Intelligence",
+  "unit": "Unit 3 — Stakeholder Communication and Reporting Decisions",
+  "lesson": "L3 — Communicating Risk, Uncertainty and Limitations",
+  "slug": "regional-claims-reporting",
+  "datasets": [
+    {
+      "file": "claims_by_region.csv",
+      "role": "both",
+      "rows": 5173,
+      "description": "Individual claims by region, month, type, amount and status.",
+      "columns": [
+        "claim_id",
+        "region",
+        "month",
+        "claim_type",
+        "claim_amount",
+        "status"
+      ]
+    }
+  ]
+}

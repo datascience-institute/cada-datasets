@@ -1,0 +1,22 @@
+{
+  "code": "P1U1L1",
+  "part": "Part 1 — Business Analytics Foundations",
+  "unit": "Unit 1 — Business Problems and the Analyst Role",
+  "lesson": "L1 — What Business Problems Do Analysts Solve",
+  "slug": "support-call-resolution",
+  "datasets": [
+    {
+      "file": "support_team_calls.csv",
+      "role": "both",
+      "rows": 24,
+      "description": "Weekly call-handling metrics per support team.",
+      "columns": [
+        "team",
+        "week",
+        "calls_handled",
+        "avg_resolution_minutes",
+        "complex_call_share_pct"
+      ]
+    }
+  ]
+}

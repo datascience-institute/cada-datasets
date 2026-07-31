@@ -1,0 +1,24 @@
+{
+  "code": "P3U3L1",
+  "part": "Part 3 — Data Preparation and Analytics Practice",
+  "unit": "Unit 3 — Integrated Analytics Practice",
+  "lesson": "L1 — Preparing the Analysis Workflow",
+  "slug": "factory-output-decline",
+  "datasets": [
+    {
+      "file": "factory-output-decline.csv",
+      "role": "practice",
+      "rows": 36,
+      "description": "Weekly line output with downtime, staffing and defects.",
+      "columns": [
+        "week",
+        "week_start",
+        "line",
+        "units_produced",
+        "downtime_hours",
+        "staff_on_shift",
+        "units_defective"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "code": "P3U1L1",
+  "part": "Part 3 — Data Preparation and Analytics Practice",
+  "unit": "Unit 1 — Excel for Analyst Workflows",
+  "lesson": "L1 — Cleaning and Structuring Data in Excel",
+  "slug": "production-line-quality-log",
+  "datasets": [
+    {
+      "file": "production_log_week3.xlsx",
+      "role": "practice",
+      "description": "Excel workbook: week 3 production log."
+    }
+  ]
+}

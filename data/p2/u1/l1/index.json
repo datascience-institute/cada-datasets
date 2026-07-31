@@ -1,0 +1,22 @@
+{
+  "code": "P2U1L1",
+  "part": "Part 2 — Reporting and Business Intelligence",
+  "unit": "Unit 1 — Reporting Visuals and Data Storytelling",
+  "lesson": "L1 — Choosing the Right Visual for the Question",
+  "slug": "retail-channel-sales",
+  "datasets": [
+    {
+      "file": "retail_orders.csv",
+      "role": "both",
+      "rows": 4219,
+      "description": "Individual retail orders by week, channel and category.",
+      "columns": [
+        "order_id",
+        "week",
+        "channel",
+        "category",
+        "order_value"
+      ]
+    }
+  ]
+}

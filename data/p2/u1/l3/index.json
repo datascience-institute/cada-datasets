@@ -1,0 +1,22 @@
+{
+  "code": "P2U1L3",
+  "part": "Part 2 — Reporting and Business Intelligence",
+  "unit": "Unit 1 — Reporting Visuals and Data Storytelling",
+  "lesson": "L3 — Turning Visuals into Business Insight",
+  "slug": "production-line-defects",
+  "datasets": [
+    {
+      "file": "line_defects.csv",
+      "role": "both",
+      "rows": 36,
+      "description": "Weekly units produced and defects per production line, with material batch.",
+      "columns": [
+        "line",
+        "week",
+        "units_produced",
+        "defects",
+        "material_batch"
+      ]
+    }
+  ]
+}

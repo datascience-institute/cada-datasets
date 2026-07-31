@@ -1,0 +1,32 @@
+{
+  "code": "P3U1L3",
+  "part": "Part 3 — Data Preparation and Analytics Practice",
+  "unit": "Unit 1 — Excel for Analyst Workflows",
+  "lesson": "L3 — Pivot Tables, Lookups and Validation Checks",
+  "slug": "invoices-customers",
+  "datasets": [
+    {
+      "file": "invoices_q2.csv",
+      "role": "practice",
+      "rows": 42,
+      "description": "Q2 invoices with invoice amount and amount paid.",
+      "columns": [
+        "invoice_id",
+        "customer_id",
+        "invoice_amount",
+        "amount_paid"
+      ]
+    },
+    {
+      "file": "customers_q2.csv",
+      "role": "practice",
+      "rows": 12,
+      "description": "Q2 customer lookup with segment.",
+      "columns": [
+        "customer_id",
+        "customer_name",
+        "segment"
+      ]
+    }
+  ]
+}

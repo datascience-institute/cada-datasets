@@ -1,0 +1,44 @@
+{
+  "code": "P2U2L2",
+  "part": "Part 2 — Reporting and Business Intelligence",
+  "unit": "Unit 2 — Power BI for Workplace Reporting",
+  "lesson": "L2 — Filters, Slicers, Relationships and Simple Measures",
+  "slug": "call-performance",
+  "datasets": [
+    {
+      "file": "calls_q2.csv",
+      "role": "practice",
+      "rows": 720,
+      "description": "Individual Q2 support calls with team, issue type, handle time and SLA flag.",
+      "columns": [
+        "call_id",
+        "call_date",
+        "week",
+        "team_id",
+        "issue_type_id",
+        "handle_minutes",
+        "met_sla"
+      ]
+    },
+    {
+      "file": "issue_types.csv",
+      "role": "practice",
+      "rows": 4,
+      "description": "Issue-type lookup table.",
+      "columns": [
+        "issue_type_id",
+        "issue_type"
+      ]
+    },
+    {
+      "file": "teams.csv",
+      "role": "practice",
+      "rows": 4,
+      "description": "Team lookup table.",
+      "columns": [
+        "team_id",
+        "team_name"
+      ]
+    }
+  ]
+}

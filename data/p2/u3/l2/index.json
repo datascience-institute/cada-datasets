@@ -1,0 +1,28 @@
+{
+  "code": "P2U3L2",
+  "part": "Part 2 — Reporting and Business Intelligence",
+  "unit": "Unit 3 — Stakeholder Communication and Reporting Decisions",
+  "lesson": "L2 — Writing Clear Business Recommendations",
+  "slug": "store-performance-dashboard",
+  "datasets": [
+    {
+      "file": "store_sales.csv",
+      "role": "both",
+      "rows": 144,
+      "description": "Weekly store performance: footfall, transactions, sales, staffing and stock availability.",
+      "columns": [
+        "store_id",
+        "store_name",
+        "region",
+        "week",
+        "week_start",
+        "footfall",
+        "transactions",
+        "gross_sales_gbp",
+        "staff_hours",
+        "stock_availability_pct",
+        "promo_active"
+      ]
+    }
+  ]
+}

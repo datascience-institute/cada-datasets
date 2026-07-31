@@ -1,0 +1,23 @@
+{
+  "code": "P1U3L1",
+  "part": "Part 1 — Business Analytics Foundations",
+  "unit": "Unit 3 — Exploring Problems with Data and AI",
+  "lesson": "L1 — Asking Better Questions of Data",
+  "slug": "branch-processing-delays",
+  "datasets": [
+    {
+      "file": "branch_requests.csv",
+      "role": "both",
+      "rows": 1181,
+      "description": "Individual branch requests with segment, request type and processing days.",
+      "columns": [
+        "request_id",
+        "week",
+        "branch",
+        "segment",
+        "request_type",
+        "processing_days"
+      ]
+    }
+  ]
+}

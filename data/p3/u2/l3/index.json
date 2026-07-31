@@ -1,0 +1,35 @@
+{
+  "code": "P3U2L3",
+  "part": "Part 3 — Data Preparation and Analytics Practice",
+  "unit": "Unit 2 — SQL for Business Reporting",
+  "lesson": "L3 — Summarising and Joining Data for Reports",
+  "slug": "policies-claims",
+  "datasets": [
+    {
+      "file": "policies.csv",
+      "role": "practice",
+      "rows": 110,
+      "description": "Insurance policies with type, region and annual premium.",
+      "columns": [
+        "policy_id",
+        "policy_type",
+        "region",
+        "start_date",
+        "annual_premium"
+      ]
+    },
+    {
+      "file": "claims.csv",
+      "role": "practice",
+      "rows": 35,
+      "description": "Claims linked to policies by policy_id.",
+      "columns": [
+        "claim_id",
+        "policy_id",
+        "claim_amount",
+        "claim_date",
+        "claim_status"
+      ]
+    }
+  ]
+}

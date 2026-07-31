@@ -1,0 +1,21 @@
+{
+  "code": "P2U1L2",
+  "part": "Part 2 — Reporting and Business Intelligence",
+  "unit": "Unit 1 — Reporting Visuals and Data Storytelling",
+  "lesson": "L2 — Clear, Honest and Accessible Visual Design",
+  "slug": "claims-settlement",
+  "datasets": [
+    {
+      "file": "claims_settlement.csv",
+      "role": "both",
+      "rows": 60,
+      "description": "Monthly claims processed and settled on time, by region.",
+      "columns": [
+        "month",
+        "region",
+        "claims_processed",
+        "settled_on_time"
+      ]
+    }
+  ]
+}

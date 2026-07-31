@@ -1,0 +1,25 @@
+{
+  "code": "P3U2L2",
+  "part": "Part 3 — Data Preparation and Analytics Practice",
+  "unit": "Unit 2 — SQL for Business Reporting",
+  "lesson": "L2 — Retrieving and Filtering Data with SQL",
+  "slug": "support-tickets",
+  "datasets": [
+    {
+      "file": "support-tickets.csv",
+      "role": "practice",
+      "rows": 140,
+      "description": "Individual support tickets with tier, channel, issue type and response hours.",
+      "columns": [
+        "ticket_id",
+        "customer_id",
+        "customer_tier",
+        "opened_date",
+        "channel",
+        "issue_type",
+        "response_hours",
+        "status"
+      ]
+    }
+  ]
+}

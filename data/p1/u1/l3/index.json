@@ -1,0 +1,23 @@
+{
+  "code": "P1U1L3",
+  "part": "Part 1 — Business Analytics Foundations",
+  "unit": "Unit 1 — Business Problems and the Analyst Role",
+  "lesson": "L3 — AI as an Analyst Assistant from Day One",
+  "slug": "insurance-claims-rise",
+  "datasets": [
+    {
+      "file": "insurance_claims.csv",
+      "role": "both",
+      "rows": 2616,
+      "description": "Individual insurance claims with date, region, policy type, amount and channel.",
+      "columns": [
+        "claim_id",
+        "claim_date",
+        "region",
+        "policy_type",
+        "claim_amount",
+        "channel"
+      ]
+    }
+  ]
+}
